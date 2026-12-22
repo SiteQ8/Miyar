@@ -1,20 +1,22 @@
 # Notice
 
-This is an independent open source project by Ali AlEnezi, released under the MIT licence.
+Miyar is independent work by Ali AlEnezi. No regulator produced it, endorsed it or is represented by it.
 
-## Frameworks referenced
+## The framework
 
-- The Cyber and Operational Resilience Framework (CORF) belongs to the Central Bank of Kuwait. This project reproduces its structure (identifiers, structural titles and page numbers) so each checklist row can be traced to the official page, and writes its own area summaries and check wording. The official text is the CBK publication and every row links to it.
-- Frameworks for later phases (SAMA, NCA, CBUAE, TDRA, QCB, NCSA, CBB, CBO, NIST, FFIEC, NYDFS, FTC, PCI SSC, CBI, CBE and the European Union) belong to their issuers. Each phase reproduces identifiers and structural titles only, with this project's own wording, and states its pinned version.
+The Cyber and Operational Resilience Framework belongs to the Central Bank of Kuwait. Miyar takes its control numbers, titles and page numbers so that every row can be traced to the official document, and links each one to its page. The text of the controls is not copied. The area summaries and the checks were written for these tools, and where they differ from the document the document is right.
 
-The assignment of controls to checklists, levels and profiles, the approval gate list and the architecture extension checks are this project's own analysis and not an official position of any regulator. This project is not affiliated with or endorsed by any regulator.
+Which checklist, level and profile a control belongs to, the list of approvals and the architecture extensions are the author's own analysis and not a position of the Central Bank of Kuwait.
 
-## Reused work by the same author
+The other frameworks named in `data/jurisdictions.json` belong to the bodies that issue them. Only their names are listed.
 
-- Sadu (https://github.com/SiteQ8/Sadu): the verified CORF structure, the Arabic titles and the area summaries, MIT.
-- Miftah (https://github.com/SiteQ8/miftah): produces the CBOM evidence expected by the cryptographic inventory check.
+## Shared with other tools by the author
 
-## Third party assets
+- [Sadu](https://github.com/SiteQ8/Sadu), MIT: the structure of the framework, the Arabic titles and the area summaries.
+- [Miftah](https://github.com/SiteQ8/miftah), MIT: produces the cryptographic inventory (CBOM) that one of the extension checks asks for.
 
-- Readex Pro typeface, licensed under the SIL Open Font License 1.1. See docs/fonts/OFL.txt.
-- IBM Plex Sans digits (the figures of the interface, subset to the ten digits and the percent sign), copyright IBM Corp., licensed under the SIL Open Font License 1.1. See docs/fonts/OFL-IBM-Plex-Sans.txt.
+## Fonts
+
+- Readex Pro, SIL Open Font License 1.1. See `docs/fonts/OFL.txt`.
+- The digits and the percent sign of IBM Plex Sans, copyright IBM Corp., SIL Open Font License 1.1. See `docs/fonts/OFL-IBM-Plex-Sans.txt`.
+- Alexandria, on the About page, SIL Open Font License 1.1. See `docs/about/fonts/OFL.txt`.

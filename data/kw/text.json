@@ -1,5 +1,5 @@
 {
- "reused_from": "SiteQ8/Sadu data/src/corf-text-*.json (MIT), same author. Titles follow the CBK document; summaries are this project family's own wording, not the official text.",
+ "reused_from": "The titles follow the CBK document. The summaries were written for Sadu (MIT, same author) and are not the official text.",
  "domains": {
   "crb:4": {
    "title_ar": "الحوكمة والمخاطر والالتزام"
@@ -145,7 +145,7 @@
    "title_ar": "استخبارات التهديدات السيبرانية"
   },
   "crb:5.16": {
-   "title_ar": "حماية المخاطر الرقمية"
+   "title_ar": "الحماية من المخاطر الرقمية"
   },
   "crb:6.1": {
    "title_ar": "إدارة مخاطر الأطراف الخارجية"
@@ -202,7 +202,7 @@
    "title_ar": "معالجة المخاطر والتقارير"
   },
   "orb:5.1": {
-   "title_ar": "تحليل أثر الأعمال"
+   "title_ar": "تحليل الأثر على الأعمال"
   },
   "orb:5.2": {
    "title_ar": "استراتيجيات التعافي"
@@ -259,7 +259,7 @@
    "title_ar": "الضمانات التعاقدية"
   },
   "tprm:5.2": {
-   "title_ar": "الاتفاقية الملزمة قانونًا"
+   "title_ar": "الاتفاقية الملزمة قانونا"
   },
   "tprm:5.3": {
    "title_ar": "المراقبة والتقييم المنتظمان"
@@ -310,7 +310,7 @@
    "title_ar": "تحليل السبب الجذري"
   },
   "tprm:9.1": {
-   "title_ar": "تشفير البيانات وإخفاؤها"
+   "title_ar": "تشفير البيانات وتعتيمها"
   },
   "tprm:9.2": {
    "title_ar": "الاحتفاظ بالبيانات والتخلص منها"
@@ -367,313 +367,313 @@
  "areas": {
   "crb:4.1.1": {
    "title_ar": "مجلس الإدارة",
-   "summary_en": "The board approves the cybersecurity strategy and authorizes the cyber resilience policy, keeps ultimate accountability even when it delegates, sets risk appetite, funds the program and receives regular updates on threats and regulatory exposure.",
-   "summary_ar": "يعتمد مجلس الإدارة استراتيجية الأمن السيبراني ويجيز سياسة المرونة السيبرانية ويحتفظ بالمسؤولية النهائية حتى عند التفويض ويحدد شهية المخاطر ويوفر الميزانية ويتلقى تحديثات منتظمة عن التهديدات والتبعات التنظيمية."
+   "summary_en": "The board approves the cybersecurity strategy and authorises the cyber resilience policy, keeps ultimate accountability even when it delegates, sets risk appetite, funds the programme and receives regular updates on threats and regulatory exposure.",
+   "summary_ar": "يعتمد مجلس الإدارة استراتيجية الأمن السيبراني، ويجيز سياسة المرونة السيبرانية، ويبقى المسؤول الأول عنها ولو فوض غيره، ويحدد شهية المخاطر ويوفر الميزانية، وتصله تقارير منتظمة عن التهديدات والمخاطر التنظيمية."
   },
   "crb:4.1.2": {
    "title_ar": "لجنة توجيه الأمن السيبراني",
    "summary_en": "A board mandated steering committee with the information security head and senior executives, chaired by someone with cybersecurity expertise, working under an approved charter with regular meetings and an advisory and oversight role rather than strategic approval.",
-   "summary_ar": "تُنشأ لجنة توجيه بتكليف من المجلس تضم رئيس أمن المعلومات والتنفيذيين ويرأسها شخص ذو خبرة سيبرانية وتعمل وفق ميثاق معتمد باجتماعات منتظمة ويقتصر دورها على الاستشارة والإشراف دون اعتماد القرارات الاستراتيجية."
+   "summary_ar": "تنشأ لجنة توجيه بتكليف من المجلس تضم رئيس أمن المعلومات وكبار التنفيذيين، ويرأسها شخص ذو خبرة سيبرانية، وتعمل وفق ميثاق معتمد، وتجتمع بانتظام، ويقتصر دورها على المشورة والإشراف دون اعتماد القرارات الاستراتيجية."
   },
   "crb:4.1.3": {
    "title_ar": "الإدارة التنفيذية والعليا",
-   "summary_en": "Senior management approves the cyber resilience policy, champions the program across the entity, allocates resources, monitors risk exposure and ensures cybersecurity is embedded in business decisions and reported upward.",
-   "summary_ar": "تعتمد الإدارة التنفيذية سياسة المرونة السيبرانية وتقود البرنامج على مستوى الجهة وتخصص الموارد وتتابع التعرض للمخاطر وتضمن إدماج الأمن السيبراني في قرارات الأعمال ورفع تقاريره للمجلس."
+   "summary_en": "Senior management approves the cyber resilience policy, champions the programme across the entity, allocates resources, monitors risk exposure and ensures cybersecurity is embedded in business decisions and reported upward.",
+   "summary_ar": "تعتمد الإدارة التنفيذية سياسة المرونة السيبرانية، وتقود البرنامج في الجهة كلها، وتخصص الموارد وتتابع التعرض للمخاطر، وتضمن حضور الأمن السيبراني في قرارات الأعمال ورفع تقاريره إلى المجلس."
   },
   "crb:4.1.4": {
    "title_ar": "وظيفة أمن المعلومات",
    "summary_en": "An information security function independent from IT, sized to the entity's complexity, led by a qualified head with a clear mandate, adequate staff and direct reporting lines that preserve its independence.",
-   "summary_ar": "تُنشأ وظيفة لأمن المعلومات مستقلة عن تقنية المعلومات وبحجم يناسب تعقيد الجهة ويقودها رئيس مؤهل بتفويض واضح وكوادر كافية وخطوط رفع تقارير تحفظ استقلاليتها."
+   "summary_ar": "تنشأ وظيفة لأمن المعلومات مستقلة عن تقنية المعلومات وبحجم يناسب الجهة، ويقودها رئيس مؤهل له صلاحيات واضحة وفريق كاف، وترفع تقاريرها مباشرة بما يحفظ استقلالها."
   },
   "crb:4.1.5": {
    "title_ar": "استراتيجية الأمن السيبراني",
    "summary_en": "A cybersecurity strategy that is approved, implemented and reviewed at least annually, aligned with business objectives and sector requirements, with measurable goals, a roadmap and resourcing.",
-   "summary_ar": "تُعتمد استراتيجية للأمن السيبراني وتُنفذ وتُراجع سنويًا على الأقل بما يتوافق مع أهداف الأعمال ومتطلبات القطاع وتتضمن أهدافًا قابلة للقياس وخارطة طريق وموارد."
+   "summary_ar": "تعتمد استراتيجية للأمن السيبراني، وتنفذ وتراجع سنويا على الأقل، وتتوافق مع أهداف الأعمال ومتطلبات القطاع، وفيها أهداف تقاس وخارطة طريق وموارد."
   },
   "crb:4.1.6": {
    "title_ar": "سياسة المرونة السيبرانية",
    "summary_en": "A cyber resilience policy that is approved, communicated, enforced and reviewed annually or on significant change, setting management intent, scope, roles and the supporting standards and procedures.",
-   "summary_ar": "تُعتمد سياسة للمرونة السيبرانية وتُعمم وتُطبق وتُراجع سنويًا أو عند تغيير جوهري وتحدد توجه الإدارة ونطاق السياسة والأدوار والمعايير والإجراءات الداعمة لها."
+   "summary_ar": "تعتمد سياسة للمرونة السيبرانية، وتعمم وتطبق وتراجع سنويا أو عند تغيير جوهري، وتحدد توجه الإدارة ونطاق السياسة والأدوار والمعايير والإجراءات الداعمة لها."
   },
   "crb:4.2.1": {
    "title_ar": "منهجية إدارة مخاطر الأمن السيبراني",
    "summary_en": "A documented cyber risk management methodology owned by the information security function, aligned with enterprise risk management, reviewed periodically and covering identification, assessment, treatment and monitoring.",
-   "summary_ar": "تُوثق منهجية لإدارة المخاطر السيبرانية تتولاها وظيفة أمن المعلومات وتتوافق مع إدارة المخاطر المؤسسية وتُراجع دوريًا وتغطي تحديد المخاطر وتقييمها ومعالجتها ومتابعتها."
+   "summary_ar": "توثق منهجية لإدارة المخاطر السيبرانية تتولاها وظيفة أمن المعلومات، وتتوافق مع إدارة المخاطر في الجهة، وتراجع دوريا، وتشمل تحديد المخاطر وتقييمها ومعالجتها ومتابعتها."
   },
   "crb:4.2.2": {
    "title_ar": "تحديد المخاطر السيبرانية وتقييمها",
    "summary_en": "Risk identification considers internal and external threats and vulnerabilities across assets, processes and third parties, with assessments that weigh likelihood, impact and criticality and are repeated on a defined cycle.",
-   "summary_ar": "يشمل تحديد المخاطر التهديدات ونقاط الضعف الداخلية والخارجية عبر الأصول والعمليات والأطراف الخارجية مع تقييمات تزن الاحتمالية والأثر والحرجية وتتكرر وفق دورة محددة."
+   "summary_ar": "يشمل تحديد المخاطر التهديدات ونقاط الضعف الداخلية والخارجية في الأصول والعمليات ولدى الأطراف الخارجية، ويقيم كل خطر بحسب احتماله وأثره وأهمية ما يمسه، ويعاد التقييم في دورة محددة."
   },
   "crb:4.2.3": {
    "title_ar": "معالجة المخاطر السيبرانية ومتابعتها",
    "summary_en": "Register entries translate into approved treatment plans that are accepted, avoided, mitigated or transferred, tracked to closure and reported to management with residual risk kept within appetite.",
-   "summary_ar": "تتحول بنود سجل المخاطر إلى خطط معالجة معتمدة بالقبول أو التجنب أو التخفيف أو النقل وتُتابع حتى الإغلاق وتُرفع للإدارة مع إبقاء المخاطر المتبقية ضمن الشهية المقررة."
+   "summary_ar": "لكل بند في سجل المخاطر خطة معالجة معتمدة بالقبول أو التجنب أو التخفيف أو النقل، وتتابع الخطة حتى تغلق، وترفع إلى الإدارة مع إبقاء المخاطر المتبقية في حدود شهية المخاطر."
   },
   "crb:4.2.4": {
    "title_ar": "التأمين السيبراني",
    "summary_en": "The need for cyber insurance is formally evaluated and documented, and any policy taken is aligned to the risk profile, with coverage, exclusions and claim conditions understood by management.",
-   "summary_ar": "تُقيَّم الحاجة إلى التأمين السيبراني وتُوثق رسميًا وتتوافق أي وثيقة تأمين مع ملف المخاطر مع فهم الإدارة لنطاق التغطية والاستثناءات وشروط المطالبة."
+   "summary_ar": "تدرس الحاجة إلى التأمين السيبراني رسميا وتوثق، وتكون أي وثيقة تأمين مناسبة لمخاطر الجهة، وتعرف الإدارة ما تغطيه وما تستثنيه وشروط المطالبة."
   },
   "crb:4.2.5": {
    "title_ar": "الأمن السيبراني في إدارة المشاريع",
    "summary_en": "Cybersecurity requirements are built into the project management methodology so that security risk, classification and controls are addressed from initiation through delivery of every project.",
-   "summary_ar": "تُدمج متطلبات الأمن السيبراني في منهجية إدارة المشاريع بحيث تُعالج مخاطر الأمن والتصنيف والضوابط من بداية كل مشروع حتى تسليمه."
+   "summary_ar": "تدخل متطلبات الأمن السيبراني في منهجية إدارة المشاريع، فتعالج المخاطر والتصنيف والضوابط من بداية كل مشروع حتى تسليمه."
   },
   "crb:4.3.1": {
    "title_ar": "الالتزام التنظيمي والقانوني والمعياري",
    "summary_en": "Applicable laws, regulations, contractual obligations and standards are identified, documented and tracked, with compliance demonstrated and the latest versions of adopted practices followed.",
-   "summary_ar": "تُحدد القوانين واللوائح والالتزامات التعاقدية والمعايير المنطبقة وتُوثق وتُتابع مع إثبات الالتزام بها واعتماد أحدث إصدارات الممارسات المتبعة."
+   "summary_ar": "تحصر القوانين واللوائح والالتزامات التعاقدية والمعايير التي تنطبق على الجهة، وتوثق وتتابع، مع إثبات الالتزام بها والعمل بأحدث إصداراتها."
   },
   "crb:4.4.1": {
    "title_ar": "وظيفة التدقيق في الجهة",
    "summary_en": "The internal audit function ensures independent audits evaluate how cyber and operational resilience controls are implemented and whether they operate effectively.",
-   "summary_ar": "تضمن وظيفة التدقيق الداخلي إجراء تدقيقات مستقلة تقيّم تطبيق ضوابط المرونة السيبرانية والتشغيلية ومدى فاعلية عملها."
+   "summary_ar": "تتأكد وظيفة التدقيق الداخلي من إجراء تدقيق مستقل يقيم تطبيق ضوابط المرونة السيبرانية والتشغيلية ومدى فاعليتها."
   },
   "crb:4.4.2": {
    "title_ar": "تخطيط التدقيق وتنفيذه",
    "summary_en": "An audit charter based on accepted auditing standards and a board approved risk based audit plan govern the scope, frequency and execution of cyber resilience audits.",
-   "summary_ar": "يحكم ميثاق تدقيق قائم على معايير التدقيق المعتمدة وخطة تدقيق مبنية على المخاطر يعتمدها المجلس نطاق تدقيقات المرونة السيبرانية وتواترها وتنفيذها."
+   "summary_ar": "يجرى تدقيق المرونة السيبرانية وفق ميثاق مبني على معايير التدقيق المعتمدة وخطة مبنية على المخاطر يعتمدها المجلس، وفيهما نطاق التدقيق وعدد مراته وطريقة تنفيذه."
   },
   "crb:4.4.3": {
-   "title_ar": "التدقيقات المستقلة من طرف خارجي",
+   "title_ar": "التدقيق المستقل من جهة خارجية",
    "summary_en": "Compliance with the CORF is audited by independent third party auditors who meet CBK requirements for independence, qualification and reporting.",
-   "summary_ar": "يُدقق الالتزام بإطار CORF عبر مدققين خارجيين مستقلين يستوفون متطلبات بنك الكويت المركزي من حيث الاستقلالية والتأهيل وإعداد التقارير."
+   "summary_ar": "يدقق الالتزام بإطار CORF مدققون خارجيون مستقلون يستوفون متطلبات بنك الكويت المركزي في الاستقلال والتأهيل وإعداد التقارير."
   },
   "crb:4.4.4": {
    "title_ar": "تقارير التدقيق المستقل",
-   "summary_en": "The board receives periodic feedback on the effectiveness of the program, and audit findings are tracked, remediated and reported with an assessment of progress.",
-   "summary_ar": "يتلقى المجلس تغذية راجعة دورية عن فاعلية البرنامج وتُتابع ملاحظات التدقيق وتُعالج وتُرفع بتقارير تقيّم التقدم."
+   "summary_en": "The board receives periodic feedback on the effectiveness of the programme, and audit findings are tracked, remediated and reported with an assessment of progress.",
+   "summary_ar": "يطلع المجلس دوريا على فاعلية البرنامج، وتتابع ملاحظات التدقيق وتعالج، وترفع بها تقارير تبين ما أنجز منها."
   },
   "crb:4.5.1": {
    "title_ar": "أمن الموظفين",
    "summary_en": "Background screening in line with law and role sensitivity, signed confidentiality agreements, defined responsibilities during employment and a controlled exit that revokes access and returns assets.",
-   "summary_ar": "يُجرى فحص خلفية الموظفين وفق القانون وحساسية الدور وتُوقع اتفاقيات السرية وتُحدد المسؤوليات أثناء العمل ويُدار إنهاء العمل بإلغاء الصلاحيات واسترجاع الأصول."
+   "summary_ar": "يجرى المسح الأمني للعاملين وفق القانون وبحسب حساسية الوظيفة، وتوقع اتفاقيات السرية، وتحدد المسؤوليات أثناء العمل، وعند انتهائه تلغى الصلاحيات وتسترجع الأصول."
   },
   "crb:4.5.2": {
    "title_ar": "التدريب والتوعية",
-   "summary_en": "A security awareness program for all employees, contractors and third parties delivered on hire and at least annually, tailored by role, measured for effectiveness and covering current threats such as phishing.",
-   "summary_ar": "يُقدم برنامج توعية أمنية لجميع الموظفين والمتعاقدين والأطراف الخارجية عند التعيين وسنويًا على الأقل ويُخصص بحسب الدور وتُقاس فاعليته ويغطي التهديدات الراهنة كالتصيد."
+   "summary_en": "A security awareness programme for all employees, contractors and third parties delivered on hire and at least annually, tailored by role, measured for effectiveness and covering current threats such as phishing.",
+   "summary_ar": "يقدم برنامج توعية أمنية للموظفين والمتعاقدين والأطراف الخارجية جميعا عند التعيين وسنويا على الأقل، ويخصص بحسب الدور وتقاس فاعليته، ويشمل التهديدات القائمة كالتصيد."
   },
   "crb:4.5.3": {
    "title_ar": "إدارة المواهب",
    "summary_en": "A professional training and certification plan builds specialist cyber skills, supports retention and succession for key roles and keeps the workforce current with evolving technology and threats.",
-   "summary_ar": "تبني خطة للتدريب المهني والشهادات المهارات السيبرانية التخصصية وتدعم الاحتفاظ بالكفاءات والتعاقب في الأدوار الحرجة وتواكب تطور التقنية والتهديدات."
+   "summary_ar": "توضع خطة للتدريب المهني والشهادات تبني المهارات السيبرانية المتخصصة، وتساعد على الاحتفاظ بالكفاءات وإعداد من يخلفها في الوظائف الأساسية، وتواكب تطور التقنية والتهديدات."
   },
   "crb:5.1.1": {
-   "title_ar": "التقنين والحوكمة",
+   "title_ar": "الاعتماد والحوكمة",
    "summary_en": "A security architecture design approved by the relevant stakeholders and reviewed at least annually or on major change, so that technology decisions follow an agreed security blueprint.",
-   "summary_ar": "يُعتمد تصميم للمعمارية الأمنية من أصحاب المصلحة المعنيين ويُراجع سنويًا على الأقل أو عند تغيير كبير حتى تتبع القرارات التقنية مخططًا أمنيًا متفقًا عليه."
+   "summary_ar": "يعتمد المعنيون تصميما للمعمارية الأمنية، ويراجع سنويا على الأقل أو عند تغيير كبير، حتى تتبع القرارات التقنية مخططا أمنيا متفقا عليه."
   },
   "crb:5.1.2": {
    "title_ar": "المبادئ الأساسية للمعمارية الأمنية",
-   "summary_en": "The architecture protects confidentiality, integrity and availability through principles such as defense in depth, least privilege, segregation and secure defaults.",
-   "summary_ar": "تحمي المعمارية السرية والسلامة والتوافر عبر مبادئ كالدفاع في العمق والحد الأدنى من الصلاحيات والفصل والإعدادات الآمنة افتراضيًا."
+   "summary_en": "The architecture protects confidentiality, integrity and availability through principles such as defence in depth, least privilege, segregation and secure defaults.",
+   "summary_ar": "تحمي المعمارية السرية والسلامة والتوافر بمبادئ مثل الدفاع في العمق والحد الأدنى من الصلاحيات والفصل والإعدادات الآمنة من الأصل."
   },
   "crb:5.1.3": {
    "title_ar": "اعتبارات الأمن بالتصميم",
    "summary_en": "Security by design applies across on premises, cloud and hybrid environments so that new systems and integrations inherit the required controls from the start.",
-   "summary_ar": "يُطبق مبدأ الأمن بالتصميم في البيئات المحلية والسحابية والهجينة بحيث ترث الأنظمة والتكاملات الجديدة الضوابط المطلوبة منذ البداية."
+   "summary_ar": "يطبق مبدأ الأمن بالتصميم في البيئات المحلية والسحابية والهجينة، حتى تبنى الأنظمة الجديدة وعمليات الربط بضوابطها المطلوبة منذ البداية."
   },
   "crb:5.2.1": {
    "title_ar": "حوكمة إدارة الأصول",
    "summary_en": "An asset management and classification process that is approved, implemented, monitored and reviewed, with reviews also triggered by changes in business or technology.",
-   "summary_ar": "تُعتمد عملية لإدارة الأصول وتصنيفها وتُنفذ وتُراقب وتُراجع كما تُطلق المراجعة عند تغيرات الأعمال أو التقنية."
+   "summary_ar": "تعتمد إجراءات لإدارة الأصول وتصنيفها، وتنفذ وتراقب وتراجع، وتعاد المراجعة كلما تغيرت الأعمال أو التقنية."
   },
   "crb:5.2.2": {
    "title_ar": "تحديد الأصول",
    "summary_en": "A complete inventory of information and IT assets recording at least name, description, owner, custodian, location, classification and criticality, kept accurate through regular updates.",
-   "summary_ar": "يُحتفظ بجرد كامل لأصول المعلومات والتقنية يسجل على الأقل الاسم والوصف والمالك والأمين والموقع والتصنيف والحرجية ويُحدّث بانتظام لضمان دقته."
+   "summary_ar": "يحتفظ بجرد كامل لأصول المعلومات والتقنية، يسجل فيه على الأقل الاسم والوصف والمالك والقائم على الأصل والموقع والتصنيف ودرجة الأهمية، ويحدث بانتظام حتى يبقى دقيقا."
   },
   "crb:5.2.3": {
    "title_ar": "تصنيف الأصول ووسمها والتعامل معها",
    "summary_en": "Assets are classified on a risk basis by value, sensitivity and criticality, with labelling and handling rules defined for each classification level.",
-   "summary_ar": "تُصنف الأصول على أساس المخاطر بحسب قيمتها وحساسيتها وحرجيتها وتُحدد قواعد الوسم والتعامل لكل مستوى تصنيف."
+   "summary_ar": "تصنف الأصول بحسب المخاطر ووفق قيمتها وحساسيتها وأهميتها، وتحدد لكل مستوى قواعد الوسم والتعامل."
   },
   "crb:5.2.4": {
    "title_ar": "اقتناء الأصول والاستخدام المقبول والتخلص منها",
    "summary_en": "Acquisition follows procurement and security requirements, an acceptable use policy governs how assets are used, and disposal securely erases data and retires equipment.",
-   "summary_ar": "يتبع الاقتناء متطلبات المشتريات والأمن وتحكم سياسة الاستخدام المقبول كيفية استعمال الأصول ويضمن التخلص المسح الآمن للبيانات وإخراج المعدات من الخدمة."
+   "summary_ar": "يتبع اقتناء الأصول متطلبات المشتريات والأمن، وتبين سياسة الاستخدام المقبول كيف تستعمل، وعند التخلص منها تمحى بياناتها محوا آمنا وتخرج المعدات من الخدمة."
   },
   "crb:5.2.5": {
    "title_ar": "كشف الأصول غير المصرح بها ومراقبتها",
-   "summary_en": "A process and tooling detect and block unauthorized devices and assets on the network so that only approved assets connect.",
-   "summary_ar": "تكشف عملية وأدوات مخصصة الأجهزة والأصول غير المصرح بها على الشبكة وتحظرها بحيث لا يتصل إلا الأصول المعتمدة."
+   "summary_en": "A process and tooling detect and block unauthorised devices and assets on the network so that only approved assets connect.",
+   "summary_ar": "تكشف الأجهزة والأصول غير المصرح بها على الشبكة وتحظر بإجراء وأدوات مخصصة، فلا يتصل إلا ما اعتمد من الأصول."
   },
   "crb:5.3.1": {
    "title_ar": "معايير الإعدادات الأمنية",
-   "summary_en": "Secure configuration standards based on recognized benchmarks are approved, applied to all technology, monitored for drift and reviewed regularly.",
-   "summary_ar": "تُعتمد معايير للإعدادات الآمنة مبنية على مرجعيات معترف بها وتُطبق على جميع التقنيات وتُراقب للكشف عن الانحراف وتُراجع بانتظام."
+   "summary_en": "Secure configuration standards based on recognised benchmarks are approved, applied to all technology, monitored for drift and reviewed regularly.",
+   "summary_ar": "تعتمد معايير للإعدادات الآمنة مبنية على مراجع معترف بها، وتطبق على التقنيات كلها، وتراقب لكشف أي انحراف عنها، وتراجع بانتظام."
   },
   "crb:5.3.2": {
    "title_ar": "أمن الشبكات",
    "summary_en": "A documented and approved network architecture protected by firewalls, segmentation, intrusion prevention and secure management, reviewed at least annually.",
-   "summary_ar": "تُوثق معمارية الشبكة وتُعتمد وتُحمى بجدران الحماية والتجزئة ومنع التسلل والإدارة الآمنة وتُراجع سنويًا على الأقل."
+   "summary_ar": "توثق معمارية الشبكة وتعتمد، وتحمى بجدران الحماية وتجزئة الشبكة ومنع التسلل والإدارة الآمنة، وتراجع سنويا على الأقل."
   },
   "crb:5.3.3": {
    "title_ar": "اتصالات الشبكة وواجهات التطبيقات",
    "summary_en": "Standards govern network connections and application interfaces, and all connections, interfaces and data flows are documented, approved and reviewed.",
-   "summary_ar": "تحكم المعايير اتصالات الشبكة وواجهات التطبيقات وتُوثق جميع الاتصالات والواجهات وتدفقات البيانات وتُعتمد وتُراجع."
+   "summary_ar": "تخضع اتصالات الشبكة وواجهات التطبيقات لمعايير محددة، وتوثق الاتصالات والواجهات وتدفقات البيانات كلها وتعتمد وتراجع."
   },
   "crb:5.4.1": {
    "title_ar": "أمن الأجهزة المحمولة",
-   "summary_en": "A portable device policy with enrollment, encryption, remote wipe, app control and network admission so that laptops and mobiles connect only after meeting security requirements.",
-   "summary_ar": "تُعتمد سياسة للأجهزة المحمولة تشمل التسجيل والتشفير والمسح عن بُعد وضبط التطبيقات والقبول على الشبكة بحيث لا تتصل الحواسيب والهواتف إلا بعد استيفاء المتطلبات الأمنية."
+   "summary_en": "A portable device policy with enrolment, encryption, remote wipe, app control and network admission so that laptops and mobiles connect only after meeting security requirements.",
+   "summary_ar": "تعتمد سياسة للأجهزة المحمولة تشمل التسجيل والتشفير والمسح عن بعد وضبط التطبيقات وشروط دخول الشبكة، فلا تتصل الحواسيب والهواتف إلا بعد استيفاء المتطلبات الأمنية."
   },
   "crb:5.4.2": {
    "title_ar": "الوسائط القابلة للإزالة",
    "summary_en": "Removable media is blocked by default, allowed only with justification and approval, encrypted when used and managed in line with classification and disposal rules.",
-   "summary_ar": "تُحظر الوسائط القابلة للإزالة افتراضيًا ولا يُسمح بها إلا بمبرر وموافقة وتُشفر عند الاستخدام وتُدار وفق قواعد التصنيف والتخلص."
+   "summary_ar": "تحظر الوسائط القابلة للإزالة في الأصل، ولا يسمح بها إلا بمبرر وموافقة، وتشفر عند الاستخدام، وتدار وفق قواعد التصنيف والتخلص."
   },
   "crb:5.5.1": {
    "title_ar": "استخدام البريد الإلكتروني",
    "summary_en": "Documented email usage guidelines reviewed annually, with protections for the email platform against spam, malware and abuse.",
-   "summary_ar": "تُوثق إرشادات لاستخدام البريد الإلكتروني وتُراجع سنويًا مع حماية منصة البريد من الرسائل المزعجة والبرمجيات الخبيثة وسوء الاستخدام."
+   "summary_ar": "توثق إرشادات لاستخدام البريد الإلكتروني، وتراجع سنويا، وتحمى منصة البريد من الرسائل المزعجة والبرمجيات الخبيثة وسوء الاستخدام."
   },
   "crb:5.5.2": {
    "title_ar": "أمن البريد الإلكتروني وتخفيف مخاطره",
    "summary_en": "Digital signatures, encryption, email authentication, filtering and anti phishing tools detect and stop malicious mail and protect sensitive messages.",
-   "summary_ar": "تكشف التواقيع الرقمية والتشفير ومصادقة البريد والترشيح وأدوات مكافحة التصيد الرسائل الخبيثة وتوقفها وتحمي الرسائل الحساسة."
+   "summary_ar": "تستخدم التواقيع الرقمية والتشفير ومصادقة البريد والترشيح وأدوات مكافحة التصيد لكشف الرسائل الخبيثة وإيقافها وحماية الرسائل الحساسة."
   },
   "crb:5.6.1": {
    "title_ar": "إدارة الهويات والتحكم في الوصول",
    "summary_en": "An access management policy covering the full identity lifecycle, least privilege, role based access, privileged account control, segregation of duties and periodic access reviews.",
-   "summary_ar": "تغطي سياسة إدارة الوصول دورة حياة الهوية كاملة والحد الأدنى من الصلاحيات والوصول بحسب الدور وضبط الحسابات ذات الامتيازات وفصل المهام والمراجعات الدورية للصلاحيات."
+   "summary_ar": "تشمل سياسة إدارة الوصول دورة حياة الهوية كاملة والحد الأدنى من الصلاحيات والوصول بحسب الدور وضبط الحسابات ذات الصلاحيات الحساسة وفصل المهام والمراجعة الدورية للصلاحيات."
   },
   "crb:5.6.2": {
-   "title_ar": "إدارة الوصول عن بُعد",
+   "title_ar": "إدارة الوصول عن بعد",
    "summary_en": "A remote access policy that validates business need, uses multi factor authentication and encrypted channels, restricts sessions and monitors and logs all remote activity.",
-   "summary_ar": "تتحقق سياسة الوصول عن بُعد من الحاجة العملية وتفرض المصادقة متعددة العوامل والقنوات المشفرة وتقيد الجلسات وتراقب النشاط عن بُعد وتسجله."
+   "summary_ar": "تشترط سياسة الوصول عن بعد حاجة فعلية إليه، وتفرض المصادقة متعددة العوامل والقنوات المشفرة، وتقيد الجلسات، وتراقب النشاط وتسجله."
   },
   "crb:5.6.3": {
    "title_ar": "إدارة كلمات المرور",
    "summary_en": "A password policy defining complexity, history, lockout, expiry and secure storage, with strong protection for privileged and service accounts.",
-   "summary_ar": "تحدد سياسة كلمات المرور التعقيد والسجل والقفل والانتهاء والتخزين الآمن مع حماية مشددة للحسابات ذات الامتيازات وحسابات الخدمات."
+   "summary_ar": "تحدد سياسة كلمات المرور درجة التعقيد ومنع إعادة الاستخدام وقفل الحساب ومدة الصلاحية والتخزين الآمن، مع حماية أشد للحسابات ذات الصلاحيات الحساسة وحسابات الخدمات."
   },
   "crb:5.7.1": {
    "title_ar": "ضوابط التشفير وإدارة المفاتيح",
    "summary_en": "A cryptographic policy reviewed annually with approved algorithms, key generation, storage, rotation, revocation and hardware protection for the cryptographic setup.",
-   "summary_ar": "تُراجع سياسة التشفير سنويًا وتحدد الخوارزميات المعتمدة وتوليد المفاتيح وتخزينها وتدويرها وإلغاءها والحماية العتادية لمنظومة التشفير."
+   "summary_ar": "تراجع سياسة التشفير سنويا، وتحدد الخوارزميات المعتمدة وتوليد المفاتيح وتخزينها وتدويرها وإلغاءها، وحماية منظومة التشفير بأجهزة مخصصة لها."
   },
   "crb:5.8.1": {
    "title_ar": "دورة حياة تطوير البرمجيات الآمنة",
    "summary_en": "A secure development lifecycle that embeds security and privacy design, threat modelling, secure coding, testing and environment separation across all software the entity builds.",
-   "summary_ar": "تُدمج دورة التطوير الآمن تصميم الأمن والخصوصية ونمذجة التهديدات والبرمجة الآمنة والاختبار وفصل البيئات في جميع البرمجيات التي تطورها الجهة."
+   "summary_ar": "يدخل في دورة التطوير الآمن تصميم الأمن والخصوصية ونمذجة التهديدات والبرمجة الآمنة والاختبار وفصل البيئات، وذلك في كل ما تطوره الجهة من برمجيات."
   },
   "crb:5.8.2": {
    "title_ar": "أمن التطبيقات",
    "summary_en": "Every application undergoes security assessment including vulnerability testing before release and periodically after, with evidence such as assessment certificates retained.",
-   "summary_ar": "يخضع كل تطبيق لتقييم أمني يشمل اختبار الثغرات قبل الإطلاق ودوريًا بعده مع الاحتفاظ بأدلة كشهادات التقييم."
+   "summary_ar": "يخضع كل تطبيق لتقييم أمني يشمل اختبار الثغرات قبل الإطلاق ودوريا بعده، ويحتفظ بما يثبت ذلك كشهادات التقييم."
   },
   "crb:5.8.3": {
    "title_ar": "أمن واجهات برمجة التطبيقات",
-   "summary_en": "APIs follow secure coding practices, are inventoried, authenticated, authorized, rate limited, monitored and tested, with sensitive data protected in transit and at rest.",
-   "summary_ar": "تتبع واجهات API ممارسات البرمجة الآمنة وتُجرد وتُصادق وتُخوّل وتُقيد معدلات استدعائها وتُراقب وتُختبر مع حماية البيانات الحساسة أثناء النقل والتخزين."
+   "summary_en": "APIs follow secure coding practices, are inventoried, authenticated, authorised, rate limited, monitored and tested, with sensitive data protected in transit and at rest.",
+   "summary_ar": "تبنى واجهات API وفق البرمجة الآمنة وتحصر، ولا تستدعى إلا بمصادقة وصلاحية وبمعدل محدد، وتراقب وتختبر، وتحمى البيانات الحساسة أثناء النقل والتخزين."
   },
   "crb:5.9.1": {
    "title_ar": "عملية إدارة التغيير والإصدار",
    "summary_en": "A change and release process with security review, testing, approval, rollback and emergency change handling so that changes reach production safely.",
-   "summary_ar": "تشمل عملية التغيير والإصدار المراجعة الأمنية والاختبار والاعتماد والتراجع ومعالجة التغييرات الطارئة بحيث تصل التغييرات إلى الإنتاج بأمان."
+   "summary_ar": "تشمل إدارة التغيير والإصدار المراجعة الأمنية والاختبار والاعتماد والتراجع ومعالجة التغييرات الطارئة، حتى تصل التغييرات إلى بيئة الإنتاج بأمان."
   },
   "crb:5.10.1": {
    "title_ar": "إدارة السعة والأداء",
    "summary_en": "A capacity management process with monitoring thresholds, forecasting and planning so critical systems keep the performance and headroom the business needs.",
-   "summary_ar": "تشمل عملية إدارة السعة عتبات للمراقبة والتنبؤ والتخطيط حتى تحافظ الأنظمة الحرجة على الأداء والاحتياطي الذي تحتاجه الأعمال."
+   "summary_ar": "تشمل إدارة السعة حدودا للتنبيه وتوقعا للاحتياج وتخطيطا له، حتى تحافظ الأنظمة الحرجة على الأداء والسعة الاحتياطية التي يحتاج إليها العمل."
   },
   "crb:5.11.1": {
    "title_ar": "حماية البيانات",
    "summary_en": "A data protection policy and procedures for identifying and protecting important data, covering processing, storage, retention, disposal, encryption and leakage prevention.",
-   "summary_ar": "تحدد سياسة حماية البيانات وإجراءاتها كيفية تحديد البيانات المهمة وحمايتها وتغطي المعالجة والتخزين والاحتفاظ والتخلص والتشفير ومنع التسرب."
+   "summary_ar": "تبين سياسة حماية البيانات وإجراءاتها كيف تعرف البيانات المهمة وتحمى، وتشمل المعالجة والتخزين والاحتفاظ والتخلص والتشفير ومنع التسرب."
   },
   "crb:5.11.2": {
    "title_ar": "خصوصية البيانات",
    "summary_en": "A data privacy policy aligned with applicable law, privacy by design, consent and purpose limitation, data subject rights and privacy impact assessment.",
-   "summary_ar": "تتوافق سياسة خصوصية البيانات مع القانون المنطبق وتشمل الخصوصية بالتصميم والموافقة وتحديد الغرض وحقوق أصحاب البيانات وتقييم أثر الخصوصية."
+   "summary_ar": "تتوافق سياسة خصوصية البيانات مع القانون الساري، وتشمل مراعاة الخصوصية منذ التصميم والموافقة وتحديد الغرض وحقوق أصحاب البيانات وتقييم أثر الخصوصية."
   },
   "crb:5.12.1": {
    "title_ar": "التسجيل والمراقبة",
-   "summary_en": "A logging and monitoring policy with logs enabled on all critical assets on premises and in the cloud, protected, retained and time synchronized.",
-   "summary_ar": "تفرض سياسة التسجيل والمراقبة تفعيل السجلات على جميع الأصول الحرجة محليًا وفي السحابة مع حمايتها والاحتفاظ بها ومزامنة توقيتها."
+   "summary_en": "A logging and monitoring policy with logs enabled on all critical assets on premises and in the cloud, protected, retained and time synchronised.",
+   "summary_ar": "تلزم سياسة التسجيل والمراقبة بتفعيل السجلات في الأصول الحرجة كلها محليا وفي السحابة، وبحمايتها والاحتفاظ بها ومزامنة توقيتها."
   },
   "crb:5.12.2": {
    "title_ar": "الكشف والتحليل",
-   "summary_en": "A security information and event management process and a structured threat hunting practice identify, track and analyze events and anomalies proactively.",
-   "summary_ar": "تحدد عملية إدارة المعلومات والأحداث الأمنية وممارسة منظمة لتعقب التهديدات الأحداث والشذوذ وتتابعها وتحللها استباقيًا."
+   "summary_en": "A security information and event management process and a structured threat hunting practice identify, track and analyse events and anomalies proactively.",
+   "summary_ar": "ترصد الأحداث الأمنية وما يخرج عن المعتاد، وتتابع وتحلل استباقيا، بعملية لإدارة المعلومات والأحداث الأمنية وبممارسة منظمة لتعقب التهديدات."
   },
   "crb:5.12.3": {
    "title_ar": "الاستجابة والتعافي",
    "summary_en": "An incident response team and a documented plan with roles, escalation, containment, eradication, recovery and lessons learned, tested and available to those who need it.",
-   "summary_ar": "يُشكل فريق للاستجابة للحوادث مع خطة موثقة تحدد الأدوار والتصعيد والاحتواء والاستئصال والتعافي والدروس المستفادة وتُختبر وتُتاح لمن يحتاجها."
+   "summary_ar": "يشكل فريق للاستجابة للحوادث، وتكتب له خطة تحدد الأدوار والتصعيد والاحتواء والاستئصال والتعافي والدروس المستفادة، وتختبر الخطة وتكون في متناول من يحتاج إليها."
   },
   "crb:5.12.4": {
    "title_ar": "التحقيق الجنائي الرقمي وجمع الأدلة",
    "summary_en": "Forensic procedures reviewed annually define roles, evidence handling, chain of custody, tooling and readiness so investigations preserve admissible evidence.",
-   "summary_ar": "تحدد إجراءات التحقيق الجنائي الرقمي المراجعة سنويًا الأدوار والتعامل مع الأدلة وسلسلة العهدة والأدوات والجاهزية حتى تحفظ التحقيقات أدلة مقبولة."
+   "summary_ar": "تراجع إجراءات التحقيق الجنائي الرقمي سنويا، وتحدد الأدوار والتعامل مع الأدلة وسلسلة الحيازة والأدوات والجاهزية، حتى يبقى الدليل مقبولا."
   },
   "crb:5.13.1": {
    "title_ar": "إدارة الثغرات",
-   "summary_en": "A vulnerability management process with regular assessments, risk based prioritization, remediation tracking and reporting across infrastructure and applications.",
-   "summary_ar": "تشمل عملية إدارة الثغرات تقييمات منتظمة وترتيب أولويات مبنيًا على المخاطر ومتابعة المعالجة والتقارير عبر البنية التحتية والتطبيقات."
+   "summary_en": "A vulnerability management process with regular assessments, risk based prioritisation, remediation tracking and reporting across infrastructure and applications.",
+   "summary_ar": "تشمل إدارة الثغرات تقييما منتظما وترتيبا للأولويات بحسب المخاطر ومتابعة للمعالجة وتقارير، في البنية التحتية والتطبيقات."
   },
   "crb:5.13.2": {
    "title_ar": "إدارة التحديثات الأمنية",
    "summary_en": "A security patch process with a risk based schedule, testing, deployment deadlines by severity, exception handling and verification of patch coverage.",
-   "summary_ar": "تشمل عملية التحديثات الأمنية جدولًا مبنيًا على المخاطر والاختبار ومواعيد نشر بحسب الخطورة ومعالجة الاستثناءات والتحقق من شمول التحديثات."
+   "summary_ar": "تشمل إدارة التحديثات الأمنية جدولا مبنيا على المخاطر واختبارا للتحديثات ومواعيد لنشرها بحسب الخطورة ومعالجة للاستثناءات وتحققا من وصولها إلى الأنظمة كلها."
   },
   "crb:5.14.1": {
    "title_ar": "ضوابط الأمن المادي والبيئي",
    "summary_en": "A physical and environmental security policy with defined perimeters and zones, entry controls, visitor handling, monitoring and protection against fire, power and climate hazards.",
-   "summary_ar": "تحدد سياسة الأمن المادي والبيئي المحيطات والمناطق وضوابط الدخول والتعامل مع الزوار والمراقبة والحماية من مخاطر الحريق والطاقة والمناخ."
+   "summary_ar": "تحدد سياسة الأمن المادي والبيئي حدود المواقع ومناطقها وضوابط الدخول والتعامل مع الزوار والمراقبة، والحماية من أخطار الحريق والكهرباء والمناخ."
   },
   "crb:5.14.2": {
    "title_ar": "أمن الأجهزة المتصلة",
-   "summary_en": "IoT and OT networks such as CCTV and building systems are segregated from corporate networks, and every connected device is inventoried, categorized and protected.",
-   "summary_ar": "تُفصل شبكات IoT/OT كأنظمة المراقبة وأنظمة المباني عن الشبكات المؤسسية ويُجرد كل جهاز متصل ويُصنف ويُحمى."
+   "summary_en": "IoT and OT networks such as CCTV and building systems are segregated from corporate networks, and every connected device is inventoried, categorised and protected.",
+   "summary_ar": "تفصل شبكات IoT وOT كأنظمة كاميرات المراقبة وأنظمة المباني عن شبكات الجهة، ويجرد كل جهاز متصل ويصنف ويحمى."
   },
   "crb:5.15.1": {
    "title_ar": "إدارة استخبارات التهديدات السيبرانية",
-   "summary_en": "A process to collect, analyze, prioritize and share threat intelligence from trusted internal and external sources and turn it into action.",
-   "summary_ar": "تُجمع استخبارات التهديدات من مصادر داخلية وخارجية موثوقة وتُحلل وتُرتب أولوياتها وتُشارك وتُحوّل إلى إجراءات."
+   "summary_en": "A process to collect, analyse, prioritise and share threat intelligence from trusted internal and external sources and turn it into action.",
+   "summary_ar": "تجمع استخبارات التهديدات من مصادر داخلية وخارجية موثوقة، وتحلل وترتب أولوياتها وتشارك، ثم تترجم إلى إجراءات."
   },
   "crb:5.15.2": {
    "title_ar": "التعاون في استخبارات التهديدات والتحسين المستمر",
    "summary_en": "Threat intelligence drives proactive mitigation, is communicated to senior management and relevant teams, and is shared with sector and national bodies.",
-   "summary_ar": "تقود استخبارات التهديدات التخفيف الاستباقي وتُبلغ للإدارة العليا والفرق المعنية وتُشارك مع الجهات القطاعية والوطنية."
+   "summary_ar": "يستند التخفيف الاستباقي إلى استخبارات التهديدات، وتبلغ للإدارة العليا والفرق المعنية، وتشارك مع الجهات القطاعية والوطنية."
   },
   "crb:5.16.1": {
-   "title_ar": "حماية المخاطر الرقمية والعلامة التجارية",
+   "title_ar": "الحماية من المخاطر الرقمية وحماية العلامة التجارية",
    "summary_en": "A policy to protect the entity's online presence, monitoring misuse of the brand, domains, social accounts and leaked data, with takedown and response procedures.",
-   "summary_ar": "تحمي سياسة الحضور الرقمي للجهة عبر مراقبة إساءة استخدام العلامة والنطاقات وحسابات التواصل والبيانات المسربة مع إجراءات للإزالة والاستجابة."
+   "summary_ar": "توضع سياسة تحمي حضور الجهة على الإنترنت، فيراقب انتحال علامتها ونطاقاتها وحساباتها في وسائل التواصل وما تسرب من بياناتها، ومعها إجراءات للإزالة والاستجابة."
   },
   "crb:6.1.1": {
    "title_ar": "إدارة مخاطر الأطراف الخارجية",
    "summary_en": "A third party risk management framework covering due diligence, CBK approval for significant outsourcing, contractual security clauses, ongoing monitoring and exit.",
-   "summary_ar": "يغطي إطار إدارة مخاطر الأطراف الخارجية العناية الواجبة وموافقة بنك الكويت المركزي على الإسناد الجوهري والبنود الأمنية التعاقدية والمراقبة المستمرة والخروج."
+   "summary_ar": "يشمل إطار إدارة مخاطر الأطراف الخارجية العناية الواجبة وموافقة بنك الكويت المركزي على الإسناد الجوهري والبنود الأمنية في العقود والمراقبة المستمرة وإنهاء العلاقة."
   },
   "crb:6.2.1": {
    "title_ar": "إدارة مخاطر سلسلة الإمداد",
    "summary_en": "Suppliers and dependencies are mapped to find single points of failure, reliance on single sources is reduced and supply chain risks are assessed and monitored.",
-   "summary_ar": "تُرسم خريطة الموردين والاعتماديات لكشف نقاط الفشل الفردية ويُخفف الاعتماد على المصادر الوحيدة وتُقيّم مخاطر سلسلة الإمداد وتُراقب."
+   "summary_ar": "يحصر الموردون وما يعتمد عليهم لكشف نقاط الفشل الوحيدة، ويقلل الاعتماد على المصدر الواحد، وتقيم مخاطر سلسلة الإمداد وتراقب."
   },
   "crb:7.1.1": {
    "title_ar": "المتطلبات الأمنية العامة",
    "summary_en": "A policy for adopting emerging technologies with risk assessment, CBK approval where required, security requirements and oversight throughout adoption.",
-   "summary_ar": "تحكم سياسة تبني التقنيات الناشئة تقييم المخاطر وموافقة بنك الكويت المركزي عند الحاجة والمتطلبات الأمنية والإشراف طوال مراحل التبني."
+   "summary_ar": "توضع سياسة لتبني التقنيات الناشئة تشمل تقييم المخاطر وموافقة بنك الكويت المركزي عند الحاجة والمتطلبات الأمنية والإشراف في مراحل التبني كلها."
   },
   "crb:7.1.2": {
    "title_ar": "أمن الذكاء الاصطناعي وتعلم الآلة",
    "summary_en": "AI and ML models are protected from tampering and poisoning, defended against adversarial attacks, governed for data use and monitored for drift and misuse.",
-   "summary_ar": "تُحمى نماذج الذكاء الاصطناعي وتعلم الآلة من العبث والتسميم وتُدافع ضد الهجمات العدائية وتُحكم من حيث استخدام البيانات وتُراقب للانحراف وسوء الاستخدام."
+   "summary_ar": "تحمى نماذج الذكاء الاصطناعي وتعلم الآلة من العبث وتسميم البيانات ومن المدخلات المصممة لخداعها، ويضبط استخدامها للبيانات، وتراقب لكشف الانحراف وسوء الاستخدام."
   },
   "crb:7.1.3": {
    "title_ar": "أمن سلسلة الكتل والسجلات الموزعة",
    "summary_en": "Blockchain deployments secure the network and consensus, review smart contracts before deployment, protect keys and wallets and monitor for abuse.",
-   "summary_ar": "تؤمّن تطبيقات سلسلة الكتل الشبكة وآلية الإجماع وتراجع العقود الذكية قبل نشرها وتحمي المفاتيح والمحافظ وتراقب إساءة الاستخدام."
+   "summary_ar": "تؤمن شبكة سلسلة الكتل وآلية الإجماع فيها، وتراجع العقود الذكية قبل نشرها، وتحمى المفاتيح والمحافظ، ويراقب سوء الاستخدام."
   },
   "crb:7.1.4": {
    "title_ar": "أمن التقنيات الناشئة الأخرى",
    "summary_en": "The entity tracks threats from quantum computing, 5G and similar advances, assesses cryptographic readiness for a post quantum world and plans transitions.",
-   "summary_ar": "تتابع الجهة تهديدات الحوسبة الكمومية وشبكات 5G والتقنيات المماثلة وتقيّم جاهزية التشفير لعصر ما بعد الكم وتخطط للانتقال."
+   "summary_ar": "تتابع الجهة تهديدات الحوسبة الكمية وشبكات 5G وما يشبهها من تقنيات، وتقيم جاهزية التشفير لما بعد الحوسبة الكمية، وتخطط للانتقال."
   },
   "crb:7.2.1": {
    "title_ar": "حوكمة الحوسبة السحابية",
@@ -683,497 +683,497 @@
   "crb:7.2.2": {
    "title_ar": "إدارة مخاطر الحوسبة السحابية",
    "summary_en": "Before engaging a cloud provider the entity determines whether CBK approval applies and performs a risk assessment weighing benefits against risks.",
-   "summary_ar": "قبل التعاقد مع مزود سحابي تحدد الجهة ما إذا كانت موافقة بنك الكويت المركزي مطلوبة وتجري تقييمًا للمخاطر يوازن المنافع بالمخاطر."
+   "summary_ar": "قبل التعاقد مع مزود سحابي تحدد الجهة هل تلزمها موافقة بنك الكويت المركزي، وتجري تقييما للمخاطر يوازن بين المنافع والمخاطر."
   },
   "crb:7.2.3": {
    "title_ar": "الإشراف على مزودي السحابة والاتفاقيات",
    "summary_en": "Provider certifications and audit reports are reviewed, contracts secure audit rights, data protection and exit terms, and provider performance is overseen.",
-   "summary_ar": "تُراجع شهادات المزود وتقارير تدقيقه وتضمن العقود حقوق التدقيق وحماية البيانات وشروط الخروج ويُشرف على أداء المزود."
+   "summary_ar": "تراجع شهادات المزود وتقارير تدقيقه، وتنص العقود على حق التدقيق وحماية البيانات وشروط إنهاء الخدمة، ويتابع أداء المزود."
   },
   "crb:7.2.4": {
    "title_ar": "معمارية السحابة الآمنة والالتزام",
    "summary_en": "Cloud environments follow a security first architecture with identity, encryption, network isolation, logging and continuous compliance monitoring.",
-   "summary_ar": "تتبع البيئات السحابية معمارية تقدم الأمن أولًا وتشمل الهوية والتشفير وعزل الشبكة والتسجيل والمراقبة المستمرة للالتزام."
+   "summary_ar": "تبنى البيئات السحابية على معمارية يأتي الأمن فيها أولا، وتشمل الهوية والتشفير وعزل الشبكة والتسجيل والمراقبة المستمرة للالتزام."
   },
   "crb:8.1.1": {
    "title_ar": "السياسة والحوكمة",
    "summary_en": "A board approved policy for securing electronic payment systems, covering scope, roles, controls and periodic independent security audits of those systems.",
-   "summary_ar": "يعتمد المجلس سياسة لتأمين أنظمة الدفع الإلكتروني تغطي النطاق والأدوار والضوابط والتدقيقات الأمنية المستقلة الدورية لتلك الأنظمة."
+   "summary_ar": "يعتمد المجلس سياسة لتأمين أنظمة الدفع الإلكتروني تشمل النطاق والأدوار والضوابط والتدقيق الأمني المستقل الدوري لهذه الأنظمة."
   },
   "crb:8.1.2": {
-   "title_ar": "الانضمام الرقمي",
+   "title_ar": "تسجيل العملاء رقميا",
    "summary_en": "Digital onboarding verifies customer identity robustly, validates identity documents, uses liveness and biometric checks and guards against synthetic and stolen identities.",
-   "summary_ar": "يتحقق الانضمام الرقمي من هوية العميل بصرامة ويصادق على وثائق الهوية ويستخدم فحوصات الحياة والقياسات الحيوية ويحمي من الهويات المزيفة والمسروقة."
+   "summary_ar": "عند تسجيل العميل رقميا يتحقق بدقة من هويته ووثائقها، ويستخدم فحص الحيوية والقياسات الحيوية، وتكشف الهويات المصطنعة والمسروقة."
   },
   "crb:8.1.3": {
    "title_ar": "المصادقة وإدارة الوصول",
    "summary_en": "Payment channels lock accounts after three failed attempts, deliver credentials securely, enforce strong authentication and manage sessions and devices safely.",
-   "summary_ar": "تقفل قنوات الدفع الحساب بعد ثلاث محاولات فاشلة وتسلّم بيانات الاعتماد بأمان وتفرض مصادقة قوية وتدير الجلسات والأجهزة بشكل آمن."
+   "summary_ar": "تقفل قنوات الدفع الحساب بعد ثلاث محاولات فاشلة، وتسلم بيانات الدخول بطريقة آمنة، وتفرض مصادقة قوية، وتدير الجلسات والأجهزة بأمان."
   },
   "crb:8.1.4": {
    "title_ar": "أمن المعاملات",
-   "summary_en": "Safeguards minimize fraud in electronic payments, every transaction carries a unique reference, limits and confirmations apply and integrity is protected end to end.",
-   "summary_ar": "تقلل الضمانات الاحتيال في المدفوعات الإلكترونية ويحمل كل معاملة مرجعًا فريدًا وتُطبق الحدود والتأكيدات وتُحمى سلامة المعاملة من طرف إلى طرف."
+   "summary_en": "Safeguards minimise fraud in electronic payments, every transaction carries a unique reference, limits and confirmations apply and integrity is protected end to end.",
+   "summary_ar": "توضع ضمانات تقلل الاحتيال في المدفوعات الإلكترونية، ويكون لكل معاملة رقم مرجعي لا يتكرر، وتطبق الحدود وطلب التأكيد، وتحمى سلامة المعاملة من أولها إلى آخرها."
   },
   "crb:8.2.1": {
    "title_ar": "مراقبة معاملات الدفع الإلكتروني والتحكم فيها",
-   "summary_en": "Transactions are monitored against risk factors such as value, velocity, geography and behavior, with unusual activity blocked or held and customers notified.",
-   "summary_ar": "تُراقب المعاملات وفق عوامل خطر كالقيمة والسرعة والموقع والسلوك ويُحظر النشاط غير المعتاد أو يُعلق ويُبلغ العملاء."
+   "summary_en": "Transactions are monitored against risk factors such as value, velocity, geography and behaviour, with unusual activity blocked or held and customers notified.",
+   "summary_ar": "تراقب المعاملات بحسب عوامل خطر مثل القيمة والتكرار والموقع والسلوك، ويحظر النشاط غير المعتاد أو يعلق، ويبلغ العملاء."
   },
   "crb:8.2.2": {
    "title_ar": "إدارة الاحتيال",
    "summary_en": "A risk based fraud management framework with real time detection systems, AI assisted analytics, a fraud response playbook and annual review of that playbook.",
-   "summary_ar": "يشمل إطار إدارة الاحتيال المبني على المخاطر أنظمة كشف آنية وتحليلات مدعومة بالذكاء الاصطناعي ودليل استجابة للاحتيال يُراجع سنويًا."
+   "summary_ar": "يشمل إطار إدارة الاحتيال المبني على المخاطر أنظمة تكشف الاحتيال لحظة بلحظة، وتحليلا يستعان فيه بالذكاء الاصطناعي، ودليل استجابة للاحتيال يراجع سنويا."
   },
   "crb:8.3.1": {
    "title_ar": "أمن الخدمات المصرفية عبر الإنترنت والهاتف",
    "summary_en": "Online and mobile banking enforce strong authentication, short lived one time passwords, secure session handling, device binding, app hardening and customer alerts.",
-   "summary_ar": "تفرض الخدمات المصرفية عبر الإنترنت والهاتف مصادقة قوية وكلمات مرور لمرة واحدة قصيرة الأجل وإدارة آمنة للجلسات وربط الأجهزة وتحصين التطبيق وتنبيهات للعملاء."
+   "summary_ar": "تفرض الخدمات المصرفية في الإنترنت والهاتف مصادقة قوية وكلمات مرور لمرة واحدة قصيرة الأجل، وإدارة آمنة للجلسات، وربط الأجهزة، وتحصين التطبيق، وتنبيهات للعملاء."
   },
   "crb:8.3.2": {
    "title_ar": "أمن الخدمات المصرفية المفتوحة",
    "summary_en": "Open banking restricts third party providers through strong access control, shares only essential customer data with explicit consent and secures and monitors the APIs.",
-   "summary_ar": "تقيد الخدمات المصرفية المفتوحة مزودي الطرف الثالث بضوابط وصول قوية وتشارك البيانات الضرورية فقط بموافقة صريحة وتؤمّن واجهات API وتراقبها."
+   "summary_ar": "يقيد وصول المزودين الخارجيين في الخدمات المصرفية المفتوحة بضوابط قوية، ولا يشارك من بيانات العميل إلا الضروري وبموافقته الصريحة، وتؤمن واجهات API وتراقب."
   },
   "crb:8.3.3": {
    "title_ar": "أمن المحافظ الرقمية",
    "summary_en": "Digital wallets require multi factor authentication for registration, first login and critical actions, bind and verify devices and protect stored payment credentials.",
-   "summary_ar": "تشترط المحافظ الرقمية المصادقة متعددة العوامل عند التسجيل وأول دخول والإجراءات الحرجة وتربط الأجهزة وتتحقق منها وتحمي بيانات الدفع المخزنة."
+   "summary_ar": "تشترط المحافظ الرقمية المصادقة متعددة العوامل عند التسجيل وأول دخول وفي الإجراءات الحرجة، وتربط الأجهزة وتتحقق منها، وتحمي بيانات الدفع المخزنة."
   },
   "crb:8.4.1": {
    "title_ar": "حماية بيانات بطاقات الدفع",
-   "summary_en": "Card data is protected in line with applicable regulations and industry standards, full card numbers never appear in customer communications and storage is minimized.",
-   "summary_ar": "تُحمى بيانات البطاقات وفق اللوائح والمعايير الصناعية المنطبقة ولا يظهر رقم البطاقة الكامل في أي تواصل مع العملاء ويُقلل تخزينها إلى الحد الأدنى."
+   "summary_en": "Card data is protected in line with applicable regulations and industry standards, full card numbers never appear in customer communications and storage is minimised.",
+   "summary_ar": "تحمى بيانات البطاقات وفق اللوائح ومعايير القطاع، ولا يظهر رقم البطاقة الكامل في أي مراسلة مع العملاء، ويبقى تخزينها عند الحد الأدنى."
   },
   "crb:8.5.1": {
    "title_ar": "الأمن المادي والبيئي لأجهزة الخدمة الذاتية",
    "summary_en": "Self service machines such as ATMs get physical protection, anti skimming, tamper detection, surveillance and secure siting and maintenance.",
-   "summary_ar": "تحصل أجهزة الخدمة الذاتية كالصرافات الآلية على حماية مادية ومكافحة النسخ وكشف العبث والمراقبة وموقع وصيانة آمنين."
+   "summary_ar": "تحمى أجهزة الخدمة الذاتية كأجهزة الصراف الآلي حماية مادية، مع منع نسخ البطاقات وكشف العبث والمراقبة، واختيار الموقع والصيانة بأمان."
   },
   "crb:8.5.2": {
    "title_ar": "أمن المعاملات وبيانات العملاء",
    "summary_en": "Self service transactions use combined authentication factors, segregation of duties covers card processing, PIN generation and delivery, and customer data is encrypted.",
-   "summary_ar": "تستخدم معاملات الخدمة الذاتية عوامل مصادقة مجتمعة ويشمل فصل المهام معالجة البطاقات وتوليد الرقم السري وتسليمه وتُشفر بيانات العملاء."
+   "summary_ar": "تتطلب معاملات الخدمة الذاتية أكثر من عامل مصادقة، وتفصل المهام في معالجة البطاقات وتوليد الرقم السري وتسليمه، وتشفر بيانات العملاء."
   },
   "crb:8.6.1": {
    "title_ar": "ضوابط أمن الدفع اللاتلامسي",
    "summary_en": "Risks from NFC and contactless payments are assessed, limits on transaction count and value are enforced and customers are informed of protections and responsibilities.",
-   "summary_ar": "تُقيّم مخاطر مدفوعات NFC واللاتلامسية وتُفرض حدود لعدد المعاملات وقيمتها ويُبلغ العملاء بالحماية المتاحة ومسؤولياتهم."
+   "summary_ar": "تقيم مخاطر الدفع بتقنية NFC والدفع اللاتلامسي، وتوضع حدود لعدد المعاملات وقيمتها، ويعرف العملاء ما يحميهم وما عليهم."
   },
   "crb:9.1.1": {
    "title_ar": "تخطيط استمرارية الأعمال والتعافي من الكوارث وإدارتهما",
    "summary_en": "Business impact analysis, threat assessment and approved continuity and disaster recovery plans exist for all critical systems and services, with defined recovery objectives.",
-   "summary_ar": "يُجرى تحليل أثر الأعمال وتقييم التهديدات وتُعتمد خطط للاستمرارية والتعافي لجميع الأنظمة والخدمات الحرجة مع أهداف تعافٍ محددة."
+   "summary_ar": "يجرى تحليل الأثر على الأعمال وتقييم التهديدات، وتعتمد خطط الاستمرارية والتعافي من الكوارث للأنظمة والخدمات الحرجة كلها، وفيها أهداف محددة للتعافي."
   },
   "crb:9.1.2": {
    "title_ar": "إدارة النسخ الاحتياطي والاستعادة",
    "summary_en": "An approved backup strategy reviewed annually, with backups taken, protected, stored and retained according to classification and tested for restoration.",
-   "summary_ar": "تُعتمد استراتيجية للنسخ الاحتياطي وتُراجع سنويًا وتُؤخذ النسخ وتُحمى وتُخزن ويُحتفظ بها وفق التصنيف وتُختبر استعادتها."
+   "summary_ar": "تعتمد استراتيجية للنسخ الاحتياطي، وتراجع سنويا، وتؤخذ النسخ وتحمى وتخزن، ويحتفظ بها بحسب التصنيف، وتختبر استعادتها."
   },
   "crb:9.1.3": {
    "title_ar": "إدارة الخدمات الحرجة واعتمادياتها",
    "summary_en": "All critical services and their dependencies are documented, interdependencies are assessed at least annually to find single points of failure and concentration risk.",
-   "summary_ar": "تُوثق جميع الخدمات الحرجة واعتمادياتها وتُقيّم الاعتماديات المتبادلة سنويًا على الأقل لكشف نقاط الفشل الفردية ومخاطر التركز."
+   "summary_ar": "توثق الخدمات الحرجة واعتمادياتها كلها، ويراجع ترابطها سنويا على الأقل لكشف نقاط الفشل الوحيدة ومخاطر التركز."
   },
   "crb:9.1.4": {
    "title_ar": "الاختبار والتحقق",
    "summary_en": "Restoration tests and annual continuity and disaster recovery exercises validate plans, involve the right teams and feed lessons into plan updates.",
-   "summary_ar": "تتحقق اختبارات الاستعادة وتمارين الاستمرارية والتعافي السنوية من صحة الخطط وتشرك الفرق المعنية وتغذي الدروس المستفادة في تحديث الخطط."
+   "summary_ar": "تثبت اختبارات الاستعادة وتمارين الاستمرارية والتعافي السنوية صحة الخطط، ويشارك فيها المعنيون، وتحدث الخطط بما يستفاد منها."
   },
   "crb:9.2.1": {
    "title_ar": "تخطيط إدارة الأزمات وحوكمتها",
    "summary_en": "Updated crisis management plans support enterprise resilience, with a crisis management team that brings together technical, business and communication roles.",
-   "summary_ar": "تدعم خطط إدارة الأزمات المحدّثة مرونة المؤسسة مع فريق لإدارة الأزمات يجمع الأدوار التقنية والتجارية والاتصالية."
+   "summary_ar": "تدعم خطط إدارة الأزمات المحدثة مرونة الجهة، ومعها فريق لإدارة الأزمات يضم المعنيين بالتقنية والأعمال والتواصل."
   },
   "crb:9.2.2": {
    "title_ar": "الاستجابة للأزمات والتواصل",
    "summary_en": "Tools and threat feeds support crisis response, emergency notification reaches staff and stakeholders quickly and communication with CBK, customers and media is coordinated.",
-   "summary_ar": "تدعم الأدوات وتغذيات التهديدات الاستجابة للأزمات ويصل الإشعار الطارئ إلى الموظفين وأصحاب المصلحة بسرعة ويُنسق التواصل مع بنك الكويت المركزي والعملاء والإعلام."
+   "summary_ar": "تعين الأدوات ومصادر معلومات التهديدات على الاستجابة للأزمات، ويصل الإشعار الطارئ بسرعة إلى الموظفين والمعنيين، وينسق التواصل مع بنك الكويت المركزي والعملاء والإعلام."
   },
   "crb:9.2.3": {
    "title_ar": "التدريب والاختبار والتحسين المستمر",
    "summary_en": "A continuous learning model with crisis training for teams and executives, regular exercises and post exercise reviews that improve crisis capability.",
-   "summary_ar": "يشمل نموذج التعلم المستمر تدريب الفرق والتنفيذيين على الأزمات وتمارين منتظمة ومراجعات بعد كل تمرين ترفع القدرة على إدارة الأزمات."
+   "summary_ar": "يقوم التعلم المستمر على تدريب الفرق والتنفيذيين على الأزمات وعلى تمارين منتظمة ومراجعة بعد كل تمرين، فتزيد القدرة على إدارة الأزمات."
   },
   "orb:3.1.1": {
    "title_ar": "مجلس الإدارة",
    "summary_en": "The board approves the operational resilience strategy and policy, keeps ultimate accountability while delegating oversight, sets tolerance for disruption and receives regular reporting on resilience posture.",
-   "summary_ar": "يعتمد المجلس استراتيجية المرونة التشغيلية وسياستها ويحتفظ بالمسؤولية النهائية مع تفويض الإشراف ويحدد حدود تحمل الانقطاع ويتلقى تقارير منتظمة عن وضع المرونة."
+   "summary_ar": "يعتمد المجلس استراتيجية المرونة التشغيلية وسياستها، ويبقى المسؤول الأول عنها مع تفويض الإشراف، ويضع حدود تحمل الانقطاع، وتصله تقارير منتظمة عن حالة المرونة."
   },
   "orb:3.1.2": {
    "title_ar": "لجنة توجيه المرونة التشغيلية",
-   "summary_en": "A steering committee of senior executives chaired by a designated executive oversees the resilience program under a charter, meets regularly and escalates to the board.",
-   "summary_ar": "تشرف لجنة توجيه من التنفيذيين يرأسها تنفيذي معيّن على برنامج المرونة وفق ميثاق وتجتمع بانتظام وتصعّد إلى المجلس."
+   "summary_en": "A steering committee of senior executives chaired by a designated executive oversees the resilience programme under a charter, meets regularly and escalates to the board.",
+   "summary_ar": "تشرف على برنامج المرونة لجنة توجيه من كبار التنفيذيين يرأسها تنفيذي معين، وتعمل وفق ميثاق وتجتمع بانتظام، وترفع ما يلزم إلى المجلس."
   },
   "orb:3.1.3": {
    "title_ar": "الإدارة التنفيذية والعليا",
-   "summary_en": "Senior management approves the resilience policy, resources the program, embeds resilience in business decisions and ensures critical services meet their tolerances.",
-   "summary_ar": "تعتمد الإدارة التنفيذية سياسة المرونة وتوفر موارد البرنامج وتدمج المرونة في قرارات الأعمال وتضمن التزام الخدمات الحرجة بحدود تحملها."
+   "summary_en": "Senior management approves the resilience policy, resources the programme, embeds resilience in business decisions and ensures critical services meet their tolerances.",
+   "summary_ar": "تعتمد الإدارة التنفيذية سياسة المرونة، وتوفر موارد البرنامج، وتراعي المرونة في قرارات الأعمال، وتضمن بقاء الخدمات الحرجة في حدود التحمل."
   },
   "orb:3.1.4": {
    "title_ar": "وظيفة المرونة التشغيلية",
    "summary_en": "An operational resilience function independent of business lines, sized to the entity, with a qualified head, clear mandate and coordination across continuity, technology and risk teams.",
-   "summary_ar": "تُنشأ وظيفة للمرونة التشغيلية مستقلة عن خطوط الأعمال وبحجم يناسب الجهة ويقودها رئيس مؤهل بتفويض واضح وتنسق بين فرق الاستمرارية والتقنية والمخاطر."
+   "summary_ar": "تنشأ وظيفة للمرونة التشغيلية مستقلة عن قطاعات الأعمال وبحجم يناسب الجهة، ويقودها رئيس مؤهل له صلاحيات واضحة، وتنسق بين فرق الاستمرارية والتقنية والمخاطر."
   },
   "orb:3.2.1": {
    "title_ar": "استراتيجية المرونة التشغيلية",
    "summary_en": "An approved and maintained operational resilience strategy defining critical services, impact tolerances, resilience objectives, roles and the roadmap to reach them.",
-   "summary_ar": "تحدد استراتيجية المرونة التشغيلية المعتمدة والمحدّثة الخدمات الحرجة وحدود تحمل الأثر وأهداف المرونة والأدوار وخارطة الطريق لبلوغها."
+   "summary_ar": "تعتمد استراتيجية للمرونة التشغيلية وتحدث، وفيها الخدمات الحرجة وحدود تحمل الأثر وأهداف المرونة والأدوار وخارطة الطريق إليها."
   },
   "orb:3.3.1": {
    "title_ar": "الالتزام",
    "summary_en": "A compliance register documents all resilience related legal, regulatory and contractual obligations and tracks how each is met.",
-   "summary_ar": "يوثق سجل الالتزام جميع الالتزامات القانونية والتنظيمية والتعاقدية المتعلقة بالمرونة ويتابع كيفية الوفاء بكل منها."
+   "summary_ar": "يوثق سجل الالتزام كل ما على الجهة من التزامات قانونية وتنظيمية وتعاقدية في المرونة، ويتابع كيف يوفى بكل منها."
   },
   "orb:4.1.1": {
    "title_ar": "منهجية تقييم المخاطر",
    "summary_en": "The resilience function defines and maintains a risk assessment methodology that is part of enterprise risk management and aligned with its criteria and cycle.",
-   "summary_ar": "تحدد وظيفة المرونة منهجية لتقييم المخاطر وتحافظ عليها وتكون جزءًا من إدارة المخاطر المؤسسية ومتوافقة مع معاييرها ودورتها."
+   "summary_ar": "تضع وظيفة المرونة منهجية لتقييم المخاطر وتحدثها، وتكون جزءا من إدارة المخاطر في الجهة ومتوافقة مع معاييرها ودورتها."
   },
   "orb:4.2.1": {
    "title_ar": "تحديد المخاطر وتحليلها",
    "summary_en": "Risk identification covers internal and external threats to critical services, including technology failure, third party disruption, people and facilities, with analysis of likelihood and impact.",
-   "summary_ar": "يغطي تحديد المخاطر التهديدات الداخلية والخارجية للخدمات الحرجة بما فيها تعطل التقنية وانقطاع الأطراف الخارجية والأفراد والمرافق مع تحليل الاحتمالية والأثر."
+   "summary_ar": "يشمل تحديد المخاطر ما يهدد الخدمات الحرجة من الداخل والخارج، ومنه تعطل التقنية وانقطاع الأطراف الخارجية وما يصيب الأفراد والمرافق، مع تحليل الاحتمال والأثر."
   },
   "orb:4.3.1": {
    "title_ar": "معالجة المخاطر ومتابعتها",
    "summary_en": "Register entries become treatment plans agreed with the responsible owners, tracked to completion and monitored so that residual risk stays within tolerance.",
-   "summary_ar": "تتحول بنود السجل إلى خطط معالجة يُتفق عليها مع المالكين المسؤولين وتُتابع حتى الإنجاز وتُراقب حتى تبقى المخاطر المتبقية ضمن حدود التحمل."
+   "summary_ar": "يصبح كل بند في السجل خطة معالجة يتفق عليها مع المسؤول عنها، وتتابع حتى تنجز، وتراقب حتى تبقى المخاطر المتبقية في حدود التحمل."
   },
   "orb:4.3.2": {
    "title_ar": "تقارير المخاطر",
    "summary_en": "Consolidated risk assessment results are reported to senior management and the steering committee on a regular cycle with trends and open actions.",
-   "summary_ar": "تُرفع نتائج تقييم المخاطر الموحدة إلى الإدارة العليا ولجنة التوجيه وفق دورة منتظمة مع الاتجاهات والإجراءات المفتوحة."
+   "summary_ar": "ترفع نتائج تقييم المخاطر مجمعة إلى الإدارة العليا ولجنة التوجيه في دورة منتظمة، ومعها الاتجاهات والإجراءات التي لم تغلق بعد."
   },
   "orb:5.1.1": {
-   "title_ar": "منهجية تحليل أثر الأعمال",
+   "title_ar": "منهجية تحليل الأثر على الأعمال",
    "summary_en": "A business impact analysis methodology based on international practice, maintained and applied annually to keep criticality and recovery needs current.",
-   "summary_ar": "تُبنى منهجية تحليل أثر الأعمال على الممارسات الدولية وتُحدّث وتُطبق سنويًا لإبقاء الحرجية واحتياجات التعافي محدّثة."
+   "summary_ar": "توضع منهجية لتحليل الأثر على الأعمال مبنية على الممارسات الدولية، وتحدث وتطبق سنويا حتى تبقى درجات الأهمية واحتياجات التعافي محدثة."
   },
   "orb:5.1.2": {
    "title_ar": "تحديد العمليات والخدمات",
    "summary_en": "A maintained list of services with criticality levels, each with an accountable business service owner responsible for its outcome and resilience.",
-   "summary_ar": "تُحفظ قائمة بالخدمات ومستويات حرجيتها ولكل خدمة مالك أعمال مسؤول عن نتائجها ومرونتها."
+   "summary_ar": "تحفظ قائمة محدثة بالخدمات ودرجة أهمية كل منها، ولكل خدمة مالك من جهة الأعمال مسؤول عن نتائجها ومرونتها."
   },
   "orb:5.1.3": {
    "title_ar": "تحديد موارد التعافي",
    "summary_en": "Recovery resources needed to sustain critical services during disruption are identified, with recovery time and recovery point objectives defined per service.",
-   "summary_ar": "تُحدد موارد التعافي اللازمة لاستمرار الخدمات الحرجة أثناء الانقطاع مع تحديد أهداف زمن التعافي ونقطة التعافي لكل خدمة."
+   "summary_ar": "تحدد الموارد التي تحتاج إليها الخدمات الحرجة لتستمر أثناء الانقطاع، ويحدد لكل خدمة هدف زمن التعافي وهدف نقطة التعافي."
   },
   "orb:5.1.4": {
-   "title_ar": "تحديد نقاط الفشل الفردية والتوحيد",
+   "title_ar": "تحديد نقاط الفشل الوحيدة وتجميع النتائج",
    "summary_en": "Single points of failure across recovery resources are identified, and the resilience function consolidates BIA results and reports them to senior management.",
-   "summary_ar": "تُحدد نقاط الفشل الفردية عبر موارد التعافي وتوحد وظيفة المرونة نتائج تحليل الأثر وترفعها إلى الإدارة العليا."
+   "summary_ar": "تحدد نقاط الفشل الوحيدة في موارد التعافي، وتجمع وظيفة المرونة نتائج تحليل الأثر، وترفعها إلى الإدارة العليا."
   },
   "orb:5.2.1": {
    "title_ar": "تحديد استراتيجيات التعافي",
    "summary_en": "Recovery strategy options are formulated from BIA and risk results and sized to the maximum tolerable disruption, recovery time and recovery point values.",
-   "summary_ar": "تُصاغ خيارات استراتيجيات التعافي من نتائج تحليل الأثر والمخاطر وتُحدد بحسب الحد الأقصى المقبول للانقطاع وقيم زمن التعافي ونقطة التعافي."
+   "summary_ar": "تصاغ خيارات التعافي من نتائج تحليل الأثر والمخاطر، وتقدر بحسب أقصى انقطاع مقبول وزمن التعافي ونقطة التعافي."
   },
   "orb:5.2.2": {
    "title_ar": "اختيار استراتيجيات التعافي ومتابعتها",
    "summary_en": "Strategies are selected by the accountable owners, an action plan implements them and progress is monitored and reported.",
-   "summary_ar": "يختار المالكون المسؤولون الاستراتيجيات وتنفذها خطة عمل ويُراقب التقدم ويُرفع في تقارير."
+   "summary_ar": "يختار أصحاب الخدمات الاستراتيجيات المناسبة، وتنفذ بخطة عمل، ويتابع التقدم وترفع به التقارير."
   },
   "orb:5.3.1": {
    "title_ar": "مكونات الخطة",
    "summary_en": "Each business function keeps an annually maintained continuity plan with activation criteria, roles, recovery procedures, resources and communication steps.",
-   "summary_ar": "تحتفظ كل وظيفة أعمال بخطة استمرارية محدّثة سنويًا تحدد معايير التفعيل والأدوار وإجراءات التعافي والموارد وخطوات التواصل."
+   "summary_ar": "لكل إدارة من إدارات الأعمال خطة استمرارية تحدث سنويا، وفيها متى تفعل والأدوار وإجراءات التعافي والموارد وخطوات التواصل."
   },
   "orb:6.1.1": {
    "title_ar": "إدارة الخدمات",
    "summary_en": "A service catalog covers in house and outsourced services, and resilience by design is embedded in the lifecycle of services and their supporting technology.",
-   "summary_ar": "يغطي دليل الخدمات الخدمات الداخلية والمسندة ويُدمج مبدأ المرونة بالتصميم في دورة حياة الخدمات وتقنيتها الداعمة."
+   "summary_ar": "يشمل فهرس الخدمات ما تقدمه الجهة بنفسها وما تسنده إلى غيرها، وتراعى المرونة منذ التصميم في دورة حياة الخدمات والتقنية التي تقوم عليها."
   },
   "orb:6.2.1": {
    "title_ar": "قدرات النسخ الاحتياطي",
    "summary_en": "An approved backup plan reviewed annually defines scope, frequency, retention, protection, offsite copies and restoration testing.",
-   "summary_ar": "تحدد خطة النسخ الاحتياطي المعتمدة والمراجعة سنويًا النطاق والتواتر والاحتفاظ والحماية والنسخ خارج الموقع واختبار الاستعادة."
+   "summary_ar": "تعتمد خطة للنسخ الاحتياطي، وتراجع سنويا، وتحدد نطاق النسخ وعدد مراته ومدة الاحتفاظ والحماية والنسخ خارج الموقع واختبار الاستعادة."
   },
   "orb:6.3.1": {
    "title_ar": "تصميم التوافر العالي",
    "summary_en": "Critical systems run in high availability configurations on scalable, redundant architecture that removes single points of failure.",
-   "summary_ar": "تعمل الأنظمة الحرجة بإعدادات توافر عالٍ على معمارية قابلة للتوسع ومتكررة تزيل نقاط الفشل الفردية."
+   "summary_ar": "تعمل الأنظمة الحرجة بإعدادات التوافر العالي على معمارية تقبل التوسع، ولها بدائل احتياطية، فلا تبقى فيها نقطة فشل وحيدة."
   },
   "orb:6.4.1": {
    "title_ar": "تحليل الأثر التقني",
    "summary_en": "A technology impact analysis methodology maintained annually identifies the technology resources needed to meet the recovery objectives of critical services.",
-   "summary_ar": "تحدد منهجية تحليل الأثر التقني المحدّثة سنويًا الموارد التقنية اللازمة لتحقيق أهداف تعافي الخدمات الحرجة."
+   "summary_ar": "تحدث منهجية تحليل الأثر التقني سنويا، وتبين الموارد التقنية اللازمة لتحقيق أهداف التعافي للخدمات الحرجة."
   },
   "orb:6.4.2": {
    "title_ar": "تخطيط التعافي",
    "summary_en": "An IT disaster recovery plan defines recovery sites, procedures, sequencing, roles and validation steps for restoring critical technology.",
-   "summary_ar": "تحدد خطة التعافي من الكوارث التقنية مواقع التعافي والإجراءات والتسلسل والأدوار وخطوات التحقق لاستعادة التقنية الحرجة."
+   "summary_ar": "تحدد خطة التعافي من الكوارث لتقنية المعلومات مواقع التعافي وإجراءاته وترتيب خطواته والأدوار وكيف يتحقق من الاستعادة."
   },
   "orb:6.5.1": {
    "title_ar": "قدرات التعافي السيبراني",
    "summary_en": "Critical technology services get logically and physically segregated recovery capabilities such as isolated backups and clean environments for rebuilding after a cyber attack.",
-   "summary_ar": "تحصل الخدمات التقنية الحرجة على قدرات تعافٍ مفصولة منطقيًا وماديًا كالنسخ المعزولة والبيئات النظيفة لإعادة البناء بعد هجوم سيبراني."
+   "summary_ar": "توفر للخدمات التقنية الحرجة قدرات تعاف مفصولة منطقيا وماديا، كالنسخ المعزولة والبيئات النظيفة التي يعاد البناء فيها بعد هجوم سيبراني."
   },
   "orb:6.5.2": {
    "title_ar": "تخطيط التعافي السيبراني",
    "summary_en": "A cyber recovery plan restores critical services after destructive attacks, covering isolation, clean recovery sequencing, integrity validation and decision authority.",
-   "summary_ar": "تستعيد خطة التعافي السيبراني الخدمات الحرجة بعد الهجمات التدميرية وتغطي العزل وتسلسل التعافي النظيف والتحقق من السلامة وصلاحية القرار."
+   "summary_ar": "تستعاد الخدمات الحرجة بعد الهجمات التخريبية وفق خطة للتعافي السيبراني، تشمل العزل وترتيب التعافي النظيف والتحقق من السلامة ومن له قرار التنفيذ."
   },
   "orb:6.5.3": {
    "title_ar": "اختبار التعافي السيبراني",
-   "summary_en": "Cyber recovery is tested at least annually with realistic scenarios, and results are documented, analyzed and reported to senior management.",
-   "summary_ar": "يُختبر التعافي السيبراني سنويًا على الأقل بسيناريوهات واقعية وتُوثق النتائج وتُحلل وتُرفع إلى الإدارة العليا."
+   "summary_en": "Cyber recovery is tested at least annually with realistic scenarios, and results are documented, analysed and reported to senior management.",
+   "summary_ar": "يختبر التعافي السيبراني سنويا على الأقل بسيناريوهات واقعية، وتوثق النتائج وتحلل وترفع إلى الإدارة العليا."
   },
   "orb:8.1.1": {
    "title_ar": "فريق الاستجابة",
-   "summary_en": "A three layered response structure with an incident management team, a crisis management team led by a crisis response lead, a toolkit and a crisis command center.",
-   "summary_ar": "يُبنى هيكل استجابة من ثلاث طبقات يضم فريق إدارة الحوادث وفريق إدارة الأزمات بقيادة قائد للاستجابة وعدة أدوات ومركز قيادة للأزمات."
+   "summary_en": "A three layered response structure with an incident management team, a crisis management team led by a crisis response lead, a toolkit and a crisis command centre.",
+   "summary_ar": "تنظم الاستجابة في ثلاث طبقات، ولها فريق لإدارة الحوادث، وفريق لإدارة الأزمات يقوده مسؤول للاستجابة، وعدة أدوات ومركز قيادة للأزمات."
   },
   "orb:8.1.2": {
    "title_ar": "تطوير الخطط",
    "summary_en": "Incident and crisis management plans are documented, proportionate to the entity, reviewed regularly and integrated with continuity and recovery plans.",
-   "summary_ar": "تُوثق خطط إدارة الحوادث والأزمات بما يتناسب مع حجم الجهة وتُراجع بانتظام وتتكامل مع خطط الاستمرارية والتعافي."
+   "summary_ar": "توثق خطط إدارة الحوادث والأزمات بما يناسب حجم الجهة، وتراجع بانتظام، وترتبط بخطط الاستمرارية والتعافي."
   },
   "orb:8.2.1": {
    "title_ar": "التواصل الداخلي والخارجي",
    "summary_en": "Pre defined communication protocols and mechanisms ensure timely contact with staff, customers, counterparties, regulators and media during incidents and crises.",
-   "summary_ar": "تضمن بروتوكولات وآليات التواصل المحددة مسبقًا الاتصال في الوقت المناسب بالموظفين والعملاء والأطراف المقابلة والجهات التنظيمية والإعلام أثناء الحوادث والأزمات."
+   "summary_ar": "يحدد مسبقا من يتواصل وبأي وسيلة، حتى يبلغ الموظفون والعملاء والأطراف المقابلة والجهات التنظيمية والإعلام في الوقت المناسب أثناء الحوادث والأزمات."
   },
   "orb:8.2.2": {
    "title_ar": "التصعيد والإبلاغ إلى بنك الكويت المركزي",
    "summary_en": "Incidents are reported to CBK within the defined timelines, with progress updates on the required cadence and a closure report when resolved.",
-   "summary_ar": "تُبلغ الحوادث إلى بنك الكويت المركزي ضمن المهل المحددة مع تحديثات عن التقدم بالوتيرة المطلوبة وتقرير إغلاق عند الحل."
+   "summary_ar": "تبلغ الحوادث إلى بنك الكويت المركزي في المهل المحددة، ثم ترسل التحديثات عن سيرها بالوتيرة المطلوبة، ويرفع تقرير إغلاق عند حلها."
   },
   "orb:10.1.1": {
    "title_ar": "تمارين المحاكاة المكتبية",
    "summary_en": "Tabletop exercises run at least annually with realistic, relevant scenarios that test resilience plans and the activation of continuity and crisis arrangements.",
-   "summary_ar": "تُجرى تمارين المحاكاة المكتبية سنويًا على الأقل بسيناريوهات واقعية تختبر خطط المرونة وتفعيل ترتيبات الاستمرارية والأزمات."
+   "summary_ar": "تجرى تمارين المحاكاة المكتبية سنويا على الأقل بسيناريوهات واقعية، تختبر خطط المرونة وتفعيل ترتيبات الاستمرارية والأزمات."
   },
   "orb:10.1.2": {
    "title_ar": "اختبار استمرارية الأعمال والتعافي من الكوارث",
    "summary_en": "Continuity and disaster recovery tests run at least annually and validate recovery objectives, procedures, resources and dependencies.",
-   "summary_ar": "تُجرى اختبارات الاستمرارية والتعافي من الكوارث سنويًا على الأقل وتتحقق من أهداف التعافي والإجراءات والموارد والاعتماديات."
+   "summary_ar": "تجرى اختبارات الاستمرارية والتعافي من الكوارث سنويا على الأقل، ويتحقق بها من أهداف التعافي والإجراءات والموارد والاعتماديات."
   },
   "orb:10.1.3": {
    "title_ar": "محاكاة الأزمات",
    "summary_en": "Full or partial crisis simulations at least annually use high impact scenarios that exercise the crisis teams, decision making and communication.",
-   "summary_ar": "تستخدم محاكاة الأزمات الكاملة أو الجزئية سنويًا على الأقل سيناريوهات عالية الأثر تمرّن فرق الأزمات واتخاذ القرار والتواصل."
+   "summary_ar": "تجرى محاكاة كاملة أو جزئية للأزمات سنويا على الأقل بسيناريوهات شديدة الأثر، تتدرب فيها فرق الأزمات على اتخاذ القرار والتواصل."
   },
   "orb:10.1.4": {
    "title_ar": "المحاكاة على مستوى القطاع",
    "summary_en": "The entity takes part in sector wide simulation exercises coordinated by CBK when invited.",
-   "summary_ar": "تشارك الجهة في تمارين المحاكاة على مستوى القطاع التي ينسقها بنك الكويت المركزي عند دعوتها."
+   "summary_ar": "تشارك الجهة في تمارين المحاكاة التي ينسقها بنك الكويت المركزي للقطاع كله متى دعيت إليها."
   },
   "orb:10.1.5": {
    "title_ar": "التحسين المستمر",
    "summary_en": "Results of all exercises and tests are documented with findings and actions, tracked to closure and reported to senior management.",
-   "summary_ar": "تُوثق نتائج جميع التمارين والاختبارات مع الملاحظات والإجراءات وتُتابع حتى الإغلاق وتُرفع إلى الإدارة العليا."
+   "summary_ar": "توثق نتائج التمارين والاختبارات كلها بملاحظاتها وإجراءاتها، وتتابع حتى الإغلاق، وترفع إلى الإدارة العليا."
   },
   "orb:10.1.6": {
    "title_ar": "التدريب والتوعية",
-   "summary_en": "All staff, contractors and relevant third parties receive resilience awareness, with specialized annual training for those in resilience roles and for top management, and evidence retained.",
-   "summary_ar": "يتلقى جميع الموظفين والمتعاقدين والأطراف الخارجية المعنية توعية بالمرونة مع تدريب تخصصي سنوي لأصحاب أدوار المرونة وللإدارة العليا مع الاحتفاظ بالأدلة."
+   "summary_en": "All staff, contractors and relevant third parties receive resilience awareness, with specialised annual training for those in resilience roles and for top management, and evidence retained.",
+   "summary_ar": "يتلقى الموظفون والمتعاقدون والأطراف الخارجية المعنية توعية بالمرونة، ويتلقى أصحاب الأدوار فيها والإدارة العليا تدريبا متخصصا كل سنة، ويحتفظ بما يثبت ذلك."
   },
   "tprm:3.1.1": {
    "title_ar": "سياسة إدارة مخاطر الأطراف الخارجية",
    "summary_en": "A third party risk management policy that is approved, communicated, enforced and accessible, defining scope, risk appetite, lifecycle stages and responsibilities.",
-   "summary_ar": "تُعتمد سياسة لإدارة مخاطر الأطراف الخارجية وتُعمم وتُطبق وتُتاح وتحدد النطاق وشهية المخاطر ومراحل دورة الحياة والمسؤوليات."
+   "summary_ar": "تعتمد سياسة لإدارة مخاطر الأطراف الخارجية، وتعمم وتطبق وتكون في متناول العاملين، وتحدد النطاق وشهية المخاطر ومراحل دورة الحياة والمسؤوليات."
   },
   "tprm:3.1.2": {
    "title_ar": "استراتيجية إدارة مخاطر الأطراف الخارجية",
-   "summary_en": "An approved strategy aligned with business goals that sets objectives, sourcing principles, risk tolerance and the resources the program needs.",
-   "summary_ar": "تحدد الاستراتيجية المعتمدة المتوافقة مع أهداف الأعمال الأهداف ومبادئ الإسناد وحدود تحمل المخاطر والموارد التي يحتاجها البرنامج."
+   "summary_en": "An approved strategy aligned with business goals that sets objectives, sourcing principles, risk tolerance and the resources the programme needs.",
+   "summary_ar": "تعتمد استراتيجية متوافقة مع أهداف الأعمال، وتحدد الأهداف ومبادئ الإسناد وحدود تحمل المخاطر والموارد التي يحتاج إليها البرنامج."
   },
   "tprm:3.2.1": {
    "title_ar": "الملكية المحددة",
    "summary_en": "Explicit ownership of third party risk is assigned to designated functions and individuals for each stage of the relationship.",
-   "summary_ar": "تُسند ملكية صريحة لمخاطر الأطراف الخارجية إلى وظائف وأفراد معينين في كل مرحلة من العلاقة."
+   "summary_ar": "يحدد بوضوح من يملك مخاطر الأطراف الخارجية من إدارات وأفراد في كل مرحلة من مراحل العلاقة."
   },
   "tprm:3.2.2": {
    "title_ar": "نموذج خطوط الدفاع الثلاثة",
-   "summary_en": "Third party risk governance follows the three lines of defense with business ownership, independent risk oversight and internal audit assurance.",
-   "summary_ar": "تتبع حوكمة مخاطر الأطراف الخارجية نموذج خطوط الدفاع الثلاثة بملكية الأعمال والإشراف المستقل على المخاطر وتأكيد التدقيق الداخلي."
+   "summary_en": "Third party risk governance follows the three lines of defence with business ownership, independent risk oversight and internal audit assurance.",
+   "summary_ar": "تتبع حوكمة مخاطر الأطراف الخارجية نموذج خطوط الدفاع الثلاثة، فالأعمال تملك الخطر، وإدارة المخاطر تشرف عليه باستقلال، والتدقيق الداخلي يتحقق من ذلك كله."
   },
   "tprm:3.2.3": {
    "title_ar": "التوثيق والتواصل",
    "summary_en": "Roles and responsibilities are documented in policies and procedures and communicated to everyone involved in third party engagements.",
-   "summary_ar": "تُوثق الأدوار والمسؤوليات في السياسات والإجراءات وتُبلغ لكل من يشارك في التعاملات مع الأطراف الخارجية."
+   "summary_ar": "توثق الأدوار والمسؤوليات في السياسات والإجراءات، ويبلغ بها كل من يشارك في التعامل مع الأطراف الخارجية."
   },
   "tprm:3.3.1": {
    "title_ar": "مجلس الإدارة",
    "summary_en": "The board is the ultimate approving authority for the third party risk framework, allocates adequate resources and oversees material engagements and their risks.",
-   "summary_ar": "يمثل المجلس جهة الاعتماد النهائية لإطار مخاطر الأطراف الخارجية ويخصص الموارد الكافية ويشرف على التعاملات الجوهرية ومخاطرها."
+   "summary_ar": "المجلس هو جهة الاعتماد النهائية لإطار مخاطر الأطراف الخارجية، ويخصص له الموارد الكافية، ويشرف على التعاملات الجوهرية ومخاطرها."
   },
   "tprm:3.3.2": {
    "title_ar": "لجنة الإشراف على مخاطر الأطراف الخارجية",
    "summary_en": "An oversight committee chaired by a senior executive with third party risk expertise and drawn from risk, compliance, procurement, technology and business, meeting on a defined cadence.",
-   "summary_ar": "تُشكل لجنة إشراف يرأسها تنفيذي ذو خبرة في مخاطر الأطراف الخارجية وتضم المخاطر والالتزام والمشتريات والتقنية والأعمال وتجتمع بوتيرة محددة."
+   "summary_ar": "تشكل لجنة إشراف يرأسها تنفيذي ذو خبرة في مخاطر الأطراف الخارجية، وتضم ممثلين عن المخاطر والالتزام والمشتريات والتقنية والأعمال، وتجتمع في مواعيد محددة."
   },
   "tprm:3.3.3": {
    "title_ar": "الإدارة التنفيذية والعليا",
    "summary_en": "Senior management executes the framework effectively, allocates financial, technical and human resources and reports material third party risks upward.",
-   "summary_ar": "تنفذ الإدارة العليا الإطار بفاعلية وتخصص الموارد المالية والتقنية والبشرية وترفع مخاطر الأطراف الخارجية الجوهرية إلى المجلس."
+   "summary_ar": "تنفذ الإدارة العليا الإطار بفاعلية، وتخصص الموارد المالية والتقنية والبشرية، وترفع إلى المجلس ما كان جوهريا من مخاطر الأطراف الخارجية."
   },
   "tprm:3.3.4": {
    "title_ar": "وظيفة إدارة مخاطر الأطراف الخارجية",
    "summary_en": "A dedicated function with a head accountable for defining and reviewing the framework, clear responsibilities, adequate staffing and independence from procurement decisions.",
-   "summary_ar": "تُنشأ وظيفة مخصصة يتولى رئيسها تحديد الإطار ومراجعته بمسؤوليات واضحة وكوادر كافية واستقلالية عن قرارات المشتريات."
+   "summary_ar": "تنشأ وظيفة مخصصة يتولى رئيسها وضع الإطار ومراجعته، ولها مسؤوليات واضحة وعدد كاف من العاملين، وتستقل عن قرارات المشتريات."
   },
   "tprm:3.4.1": {
    "title_ar": "المراجعة والاعتماد السنوي",
    "summary_en": "The policy and strategy are reviewed and formally approved by senior management at least annually.",
-   "summary_ar": "تُراجع السياسة والاستراتيجية وتعتمدهما الإدارة العليا رسميًا سنويًا على الأقل."
+   "summary_ar": "تراجع الإدارة العليا السياسة والاستراتيجية، وتعتمدهما رسميا سنويا على الأقل."
   },
   "tprm:3.4.2": {
    "title_ar": "المراجعات الدورية لتقييم المخاطر",
    "summary_en": "Third party risk assessments including due diligence outcomes and control effectiveness are reviewed periodically, and mitigating controls are re evaluated to stay effective.",
-   "summary_ar": "تُراجع تقييمات مخاطر الأطراف الخارجية بما فيها نتائج العناية الواجبة وفاعلية الضوابط دوريًا ويُعاد تقييم الضوابط المخففة لتبقى فعالة."
+   "summary_ar": "تراجع تقييمات مخاطر الأطراف الخارجية دوريا، ومنها نتائج العناية الواجبة وفاعلية الضوابط، ويعاد تقييم الضوابط التي تخفف المخاطر حتى تبقى فعالة."
   },
   "tprm:4.1.1": {
    "title_ar": "الأثر على خدمات الأعمال الحرجة",
    "summary_en": "The extent to which a third party supports essential business services is evaluated to decide its criticality.",
-   "summary_ar": "يُقيّم مدى دعم الطرف الخارجي لخدمات الأعمال الأساسية لتحديد حرجيته."
+   "summary_ar": "يقيم مقدار اعتماد خدمات الأعمال الأساسية على الطرف الخارجي لتحديد درجة أهميته."
   },
   "tprm:4.1.2": {
    "title_ar": "حساسية البيانات وحجمها",
    "summary_en": "The nature and volume of data shared with or processed by each third party is assessed as a criticality factor.",
-   "summary_ar": "تُقيّم طبيعة البيانات المشاركة مع كل طرف خارجي أو المعالجة لديه وحجمها كعامل من عوامل الحرجية."
+   "summary_ar": "تقيم طبيعة البيانات التي تشارك مع كل طرف خارجي أو يعالجها وحجمها، لأنها من عوامل تحديد أهميته."
   },
   "tprm:4.1.3": {
    "title_ar": "الاعتماديات التنظيمية والتشغيلية",
    "summary_en": "Dependencies arising from regulatory obligations, licensing and operational reliance on a third party are weighed in criticality decisions.",
-   "summary_ar": "تُوزن الاعتماديات الناشئة عن الالتزامات التنظيمية والترخيص والاعتماد التشغيلي على الطرف الخارجي عند تحديد الحرجية."
+   "summary_ar": "يراعى عند تحديد الأهمية ما تعتمد فيه الجهة على الطرف الخارجي بسبب الالتزامات التنظيمية والتراخيص والتشغيل."
   },
   "tprm:4.1.4": {
-   "title_ar": "الجرد المركزي المحدّث باستمرار",
-   "summary_en": "A centralized inventory of all third parties maintained by the TPRM function, updated at least annually and on change, recording services, criticality, data and owners.",
-   "summary_ar": "تحتفظ وظيفة مخاطر الأطراف الخارجية بجرد مركزي لجميع الأطراف يُحدّث سنويًا على الأقل وعند التغيير ويسجل الخدمات والحرجية والبيانات والمالكين."
+   "title_ar": "الجرد المركزي المحدث باستمرار",
+   "summary_en": "A centralised inventory of all third parties maintained by the TPRM function, updated at least annually and on change, recording services, criticality, data and owners.",
+   "summary_ar": "تحتفظ وظيفة مخاطر الأطراف الخارجية بجرد مركزي لهذه الأطراف كلها، ويحدث سنويا على الأقل وعند كل تغيير، ويسجل الخدمات ودرجة الأهمية والبيانات والمالكين."
   },
   "tprm:4.2.1": {
    "title_ar": "تقييم المخاطر متعدد الأبعاد",
    "summary_en": "Third party risk is evaluated across dimensions such as cyber, operational, financial, legal, reputational, concentration and geopolitical risk.",
-   "summary_ar": "تُقيّم مخاطر الأطراف الخارجية عبر أبعاد كالمخاطر السيبرانية والتشغيلية والمالية والقانونية والسمعة والتركز والجيوسياسية."
+   "summary_ar": "تقيم مخاطر الأطراف الخارجية من جوانب عدة، منها السيبراني والتشغيلي والمالي والقانوني والجيوسياسي، ومنها مخاطر السمعة والتركز."
   },
   "tprm:4.2.2": {
    "title_ar": "تسجيل المخاطر وترتيب الأولويات",
    "summary_en": "Quantitative and qualitative scoring classifies third parties into tiers that drive the depth of oversight.",
-   "summary_ar": "يصنف التسجيل الكمي والنوعي الأطراف الخارجية في فئات تحدد عمق الإشراف عليها."
+   "summary_ar": "تحسب لكل طرف خارجي درجة كمية ونوعية تضعه في فئة، والفئة هي التي تحدد عمق الإشراف عليه."
   },
   "tprm:4.2.3": {
    "title_ar": "العناية الواجبة والمراقبة المستمرة",
    "summary_en": "Thorough due diligence at onboarding followed by periodic monitoring proportionate to the third party's tier.",
-   "summary_ar": "تُجرى عناية واجبة شاملة عند الانضمام تليها مراقبة دورية تتناسب مع فئة الطرف الخارجي."
+   "summary_ar": "تجرى عناية واجبة وافية عند بدء التعامل، ثم مراقبة دورية بحسب فئة الطرف الخارجي."
   },
   "tprm:4.3.1": {
-   "title_ar": "تحديد نقاط الفشل الفردية ومخاطر التركز",
+   "title_ar": "تحديد نقاط الفشل الوحيدة ومخاطر التركز",
    "summary_en": "Reliance on a single third party or service that could disrupt critical processes is highlighted, and concentration exposure across providers is identified.",
-   "summary_ar": "يُبرز الاعتماد على طرف خارجي أو خدمة واحدة قد يعطل العمليات الحرجة ويُحدد التعرض لمخاطر التركز عبر المزودين."
+   "summary_ar": "يبين الاعتماد على طرف خارجي واحد أو خدمة واحدة يعطل توقفها العمليات الحرجة، ويحدد مقدار التركز لدى المزودين."
   },
   "tprm:4.3.2": {
    "title_ar": "الاعتماديات المتبادلة والتكامل مع خطط الاستمرارية",
    "summary_en": "Interconnections between third parties and internal processes are documented, and dependency mapping informs continuity and disaster recovery strategies.",
-   "summary_ar": "تُوثق الترابطات بين الأطراف الخارجية والعمليات الداخلية وتغذي خريطة الاعتماديات استراتيجيات الاستمرارية والتعافي من الكوارث."
+   "summary_ar": "توثق الصلات بين الأطراف الخارجية والعمليات الداخلية، وتبنى على خريطتها استراتيجيات الاستمرارية والتعافي من الكوارث."
   },
   "tprm:5.1.1": {
    "title_ar": "نطاق الخدمة وبنود الإنهاء وحق التدقيق",
    "summary_en": "Contracts define scope of service, termination rights and the right to audit, and third parties must obtain, maintain and evidence all required licenses and certifications.",
-   "summary_ar": "تحدد العقود نطاق الخدمة وحقوق الإنهاء وحق التدقيق ويلتزم الطرف الخارجي بالحصول على التراخيص والشهادات المطلوبة والحفاظ عليها وإثباتها."
+   "summary_ar": "تحدد العقود نطاق الخدمة وحقوق الإنهاء وحق التدقيق، ويلتزم الطرف الخارجي بالحصول على التراخيص والشهادات المطلوبة والمحافظة عليها وإثباتها."
   },
   "tprm:5.2.1": {
    "title_ar": "مستودع العقود",
    "summary_en": "A consolidated repository holds all third party contracts, and every engagement is governed by a legally binding agreement.",
-   "summary_ar": "يحفظ مستودع موحد جميع عقود الأطراف الخارجية ويحكم كل تعامل اتفاق ملزم قانونًا."
+   "summary_ar": "تحفظ عقود الأطراف الخارجية كلها في مستودع واحد، ويحكم كل تعامل اتفاق ملزم قانونا."
   },
   "tprm:5.2.2": {
    "title_ar": "تنفيذ العقود وقابليتها للإنفاذ",
    "summary_en": "Contractual arrangements are governed by written agreements that are verified as enforceable under applicable law and jurisdiction.",
-   "summary_ar": "تُحكم الترتيبات التعاقدية باتفاقيات مكتوبة يُتحقق من قابليتها للإنفاذ بموجب القانون والاختصاص القضائي المنطبقين."
+   "summary_ar": "تكتب الترتيبات التعاقدية في اتفاقيات، ويتحقق من إمكان إنفاذها وفق القانون والاختصاص القضائي الساريين."
   },
   "tprm:5.3.1": {
    "title_ar": "الإشراف المستمر على الالتزام التعاقدي",
    "summary_en": "A structured process monitors compliance with contractual obligations, documents monitoring activity and escalates deviations and risks.",
-   "summary_ar": "تراقب عملية منظمة الالتزام بالبنود التعاقدية وتوثق نشاط المراقبة وتصعّد الانحرافات والمخاطر."
+   "summary_ar": "يراقب الالتزام بالبنود التعاقدية بإجراء منظم، وتوثق أعمال المراقبة، وتصعد المخالفات والمخاطر."
   },
   "tprm:5.4.1": {
    "title_ar": "كفاية البنود التعاقدية",
    "summary_en": "Contracts explicitly include health, safety and environmental obligations appropriate to the services provided.",
-   "summary_ar": "تتضمن العقود صراحة التزامات الصحة والسلامة والبيئة المناسبة للخدمات المقدمة."
+   "summary_ar": "تنص العقود صراحة على التزامات الصحة والسلامة والبيئة بما يناسب الخدمات المقدمة."
   },
   "tprm:5.5.1": {
    "title_ar": "تقييم المؤشرات المالية",
    "summary_en": "A risk based approach assesses the financial viability of third parties using indicators such as financial statements, ratings and market signals.",
-   "summary_ar": "يقيّم نهج مبني على المخاطر الملاءة المالية للأطراف الخارجية بمؤشرات كالقوائم المالية والتصنيفات وإشارات السوق."
+   "summary_ar": "تقيم الملاءة المالية للأطراف الخارجية بحسب المخاطر، وبمؤشرات مثل القوائم المالية والتصنيفات وأحوال السوق."
   },
   "tprm:5.6.1": {
    "title_ar": "سياسة مكافحة الرشوة والفساد",
    "summary_en": "A documented anti bribery and anti corruption policy communicated to employees, contractors and agents and reflected in third party obligations.",
-   "summary_ar": "تُوثق سياسة لمكافحة الرشوة والفساد وتُبلغ للموظفين والمتعاقدين والوكلاء وتنعكس في التزامات الأطراف الخارجية."
+   "summary_ar": "توثق سياسة لمكافحة الرشوة والفساد، ويبلغ بها الموظفون والمتعاقدون والوكلاء، وتدرج في التزامات الأطراف الخارجية."
   },
   "tprm:5.6.2": {
    "title_ar": "تحديد التشريعات والمتطلبات التعاقدية المنطبقة",
    "summary_en": "Third parties identify, document and track all legal, regulatory and contractual requirements that apply to the services they deliver.",
-   "summary_ar": "يحدد الطرف الخارجي جميع المتطلبات القانونية والتنظيمية والتعاقدية المنطبقة على خدماته ويوثقها ويتابعها."
+   "summary_ar": "يحدد الطرف الخارجي المتطلبات القانونية والتنظيمية والتعاقدية التي تنطبق على خدماته كلها، ويوثقها ويتابعها."
   },
   "tprm:5.6.3": {
    "title_ar": "التقاضي والتعرض القانوني",
    "summary_en": "Third parties disclose litigation involving allegations that could affect their integrity or ability to deliver.",
-   "summary_ar": "يفصح الطرف الخارجي عن أي دعاوى قضائية تتضمن ادعاءات قد تمس نزاهته أو قدرته على التنفيذ."
+   "summary_ar": "يفصح الطرف الخارجي عن أي دعوى قضائية فيها ادعاءات قد تمس نزاهته أو قدرته على التنفيذ."
   },
   "tprm:5.7.1": {
    "title_ar": "التحقيقات",
    "summary_en": "Third parties disclose investigations or audits conducted by regulators or authorities that bear on the engagement.",
-   "summary_ar": "يفصح الطرف الخارجي عن التحقيقات أو التدقيقات التي تجريها الجهات التنظيمية أو السلطات وتؤثر في التعامل."
+   "summary_ar": "يفصح الطرف الخارجي عن أي تحقيق أو تدقيق تجريه الجهات التنظيمية أو السلطات وله أثر في التعامل."
   },
   "tprm:6.1.1": {
    "title_ar": "إعادة التقييم الدورية",
    "summary_en": "Third party risks are reassessed at intervals defined by risk tier and after significant changes.",
-   "summary_ar": "يُعاد تقييم مخاطر الأطراف الخارجية على فترات تحددها فئة المخاطر وبعد التغييرات الجوهرية."
+   "summary_ar": "يعاد تقييم مخاطر الأطراف الخارجية في مواعيد تحددها فئة المخاطر وبعد كل تغيير جوهري."
   },
   "tprm:6.1.2": {
    "title_ar": "تحديد المخاطر الناشئة",
    "summary_en": "New risk vectors including legal, geopolitical, technological and financial changes affecting third parties are monitored continuously.",
-   "summary_ar": "تُراقب باستمرار مسارات المخاطر الجديدة بما فيها التغيرات القانونية والجيوسياسية والتقنية والمالية التي تمس الأطراف الخارجية."
+   "summary_ar": "تراقب مصادر المخاطر الجديدة باستمرار، ومنها التغيرات القانونية والجيوسياسية والتقنية والمالية التي تمس الأطراف الخارجية."
   },
   "tprm:6.1.3": {
    "title_ar": "تخطيط التخفيف",
    "summary_en": "Targeted treatment plans are developed and implemented for identified third party risks with owners and timelines.",
-   "summary_ar": "تُعد خطط معالجة مستهدفة للمخاطر المحددة لدى الأطراف الخارجية وتُنفذ بمالكين ومهل زمنية."
+   "summary_ar": "تعد خطط لمعالجة المخاطر المحددة لدى الأطراف الخارجية وتنفذ، ولكل خطة مسؤول وموعد."
   },
   "tprm:6.2.1": {
    "title_ar": "التصنيف بحسب المخاطر الكامنة والمتبقية",
    "summary_en": "Third parties are classified by the inherent risk of the service and the residual risk after controls.",
-   "summary_ar": "تُصنف الأطراف الخارجية بحسب المخاطر الكامنة في الخدمة والمخاطر المتبقية بعد الضوابط."
+   "summary_ar": "تصنف الأطراف الخارجية بحسب المخاطر الكامنة في الخدمة والمخاطر التي تبقى بعد الضوابط."
   },
   "tprm:6.2.2": {
-   "title_ar": "تحديد كثافة الإشراف",
+   "title_ar": "تحديد مقدار الإشراف",
    "summary_en": "Classification outcomes set the frequency and depth of due diligence, monitoring and review for each third party.",
-   "summary_ar": "تحدد نتائج التصنيف تواتر العناية الواجبة والمراقبة والمراجعة وعمقها لكل طرف خارجي."
+   "summary_ar": "تحدد نتائج التصنيف لكل طرف خارجي كم مرة تجرى العناية الواجبة والمراقبة والمراجعة وبأي عمق."
   },
   "tprm:6.2.3": {
    "title_ar": "التوافق مع التوقعات التنظيمية",
    "summary_en": "Classification methods and oversight practices stay consistent with CBK expectations and applicable regulation.",
-   "summary_ar": "تبقى منهجيات التصنيف وممارسات الإشراف متسقة مع توقعات بنك الكويت المركزي واللوائح المنطبقة."
+   "summary_ar": "تبقى طرق التصنيف وممارسات الإشراف متوافقة مع توقعات بنك الكويت المركزي واللوائح السارية."
   },
   "tprm:6.3.1": {
    "title_ar": "مراقبة الأداء واتفاقيات مستوى الخدمة",
    "summary_en": "Service delivery is tracked regularly against agreed service levels and key performance indicators.",
-   "summary_ar": "يُتابع تقديم الخدمة بانتظام مقابل مستويات الخدمة المتفق عليها ومؤشرات الأداء الرئيسية."
+   "summary_ar": "يقاس تقديم الخدمة بانتظام على مستويات الخدمة المتفق عليها ومؤشرات الأداء الرئيسية."
   },
   "tprm:6.3.2": {
    "title_ar": "مراقبة الالتزام والمخاطر",
    "summary_en": "Compliance with contractual obligations, regulatory requirements and risk indicators is monitored throughout the relationship.",
-   "summary_ar": "يُراقب الالتزام بالبنود التعاقدية والمتطلبات التنظيمية ومؤشرات المخاطر طوال العلاقة."
+   "summary_ar": "يراقب الالتزام بالبنود التعاقدية والمتطلبات التنظيمية ومؤشرات المخاطر طوال العلاقة."
   },
   "tprm:6.3.3": {
    "title_ar": "أدوات استخبارات المخاطر الآلية",
    "summary_en": "Technology platforms may provide real time alerts and external risk intelligence on third parties to strengthen monitoring.",
-   "summary_ar": "يمكن للمنصات التقنية تقديم تنبيهات آنية واستخبارات مخاطر خارجية عن الأطراف الخارجية لتعزيز المراقبة."
+   "summary_ar": "قد تستخدم منصات تقنية تنبه لحظة بلحظة، وتجمع معلومات المخاطر عن الأطراف الخارجية، فتقوى المراقبة."
   },
   "tprm:7.1.1": {
    "title_ar": "خطط استمرارية الأعمال والتعافي من الكوارث",
-   "summary_en": "Third parties maintain comprehensive continuity and disaster recovery plans covering the services delivered to the entity.",
-   "summary_ar": "يحتفظ الطرف الخارجي بخطط شاملة للاستمرارية والتعافي من الكوارث تغطي الخدمات المقدمة للجهة."
+   "summary_en": "Third parties keep full continuity and disaster recovery plans for the services they deliver to the entity.",
+   "summary_ar": "يحتفظ الطرف الخارجي بخطط كاملة للاستمرارية والتعافي من الكوارث تشمل الخدمات التي يقدمها للجهة."
   },
   "tprm:7.2.1": {
    "title_ar": "مراجعة السياسة وصيانتها",
    "summary_en": "Third parties periodically review and update their backup policy and procedures.",
-   "summary_ar": "يراجع الطرف الخارجي سياسة النسخ الاحتياطي وإجراءاتها دوريًا ويحدّثها."
+   "summary_ar": "يراجع الطرف الخارجي سياسة النسخ الاحتياطي وإجراءاتها دوريا ويحدثها."
   },
   "tprm:7.2.2": {
    "title_ar": "النسخ الاحتياطي للمعلومات",
@@ -1183,22 +1183,22 @@
   "tprm:7.2.3": {
    "title_ar": "بيئات الطوارئ وإدارة التغيير",
    "summary_en": "Third party providers apply formal change management so that contingency environments stay consistent with production.",
-   "summary_ar": "يطبق مزودو الخدمة إدارة تغيير رسمية بحيث تبقى بيئات الطوارئ متسقة مع الإنتاج."
+   "summary_ar": "يطبق مزودو الخدمة إدارة تغيير رسمية حتى تبقى بيئات الطوارئ مطابقة لبيئة الإنتاج."
   },
   "tprm:7.3.1": {
    "title_ar": "توافر البنية التحتية الرئيسية",
    "summary_en": "Providers maintain a disaster recovery site and deploy key infrastructure in high availability mode to avoid interruption.",
-   "summary_ar": "يحتفظ المزود بموقع للتعافي من الكوارث وينشر البنية التحتية الرئيسية بوضع التوافر العالي لتجنب الانقطاع."
+   "summary_ar": "يحتفظ المزود بموقع للتعافي من الكوارث، ويشغل بنيته التحتية الرئيسية بالتوافر العالي حتى لا تنقطع الخدمة."
   },
   "tprm:7.3.2": {
    "title_ar": "اختبار المرونة",
    "summary_en": "Third parties test continuity and recovery periodically against documented recovery time and recovery point objectives and share results.",
-   "summary_ar": "يختبر الطرف الخارجي الاستمرارية والتعافي دوريًا مقابل أهداف موثقة لزمن التعافي ونقطة التعافي ويشارك النتائج."
+   "summary_ar": "يختبر الطرف الخارجي الاستمرارية والتعافي دوريا على أهداف موثقة لزمن التعافي ونقطة التعافي، ويشارك النتائج."
   },
   "tprm:7.4.1": {
    "title_ar": "اختبار الاستعادة",
    "summary_en": "Third parties perform periodic restoration tests of backups and report discrepancies promptly to stakeholders.",
-   "summary_ar": "يجري الطرف الخارجي اختبارات استعادة دورية للنسخ الاحتياطية ويبلغ الجهات المعنية فورًا بأي تباين."
+   "summary_ar": "يجري الطرف الخارجي اختبارات دورية لاستعادة النسخ الاحتياطية، ويبلغ المعنيين فورا بأي اختلاف."
   },
   "tprm:7.5.1": {
    "title_ar": "الضمانات التعاقدية",
@@ -1208,157 +1208,157 @@
   "tprm:8.1.1": {
    "title_ar": "قدرة كشف التهديدات",
    "summary_en": "Third parties apply the applicable detection controls of the Cyber Resilience Baselines and run real time security monitoring on the services they provide.",
-   "summary_ar": "يطبق الطرف الخارجي ضوابط الكشف المنطبقة من الضوابط الأساسية للمرونة السيبرانية ويشغل مراقبة أمنية آنية على الخدمات التي يقدمها."
+   "summary_ar": "يطبق الطرف الخارجي ما ينطبق عليه من ضوابط الكشف في الضوابط الأساسية للمرونة السيبرانية، ويراقب أمن الخدمات التي يقدمها لحظة بلحظة."
   },
   "tprm:8.1.2": {
    "title_ar": "التسجيل والمراقبة",
-   "summary_en": "Third parties keep centralized tamper resistant logs with heightened monitoring and alerting for the entity's systems and data.",
-   "summary_ar": "يحتفظ الطرف الخارجي بسجلات مركزية مقاومة للعبث مع مراقبة وتنبيه مشددين لأنظمة الجهة وبياناتها."
+   "summary_en": "Third parties keep centralised tamper resistant logs with heightened monitoring and alerting for the entity's systems and data.",
+   "summary_ar": "يحتفظ الطرف الخارجي بسجلات مركزية تقاوم العبث، ويشدد المراقبة والتنبيه على أنظمة الجهة وبياناتها."
   },
   "tprm:8.2.1": {
    "title_ar": "معايير الإبلاغ الداخلي والخارجي",
    "summary_en": "An incident escalation matrix and notification protocols define when and how third parties inform the entity and how the entity informs CBK.",
-   "summary_ar": "تحدد مصفوفة تصعيد الحوادث وبروتوكولات الإبلاغ متى وكيف يبلغ الطرف الخارجي الجهة وكيف تبلغ الجهة بنك الكويت المركزي."
+   "summary_ar": "تحدد مصفوفة تصعيد الحوادث وبروتوكولات الإبلاغ متى يبلغ الطرف الخارجي الجهة وكيف، وكيف تبلغ الجهة بنك الكويت المركزي."
   },
   "tprm:8.2.2": {
    "title_ar": "قنوات التواصل الآمنة",
    "summary_en": "Secure redundant communication channels are available and communication trees and escalation paths are tested periodically.",
-   "summary_ar": "تتوفر قنوات تواصل آمنة ومتكررة وتُختبر شجرات التواصل ومسارات التصعيد دوريًا."
+   "summary_ar": "تتوفر قنوات تواصل آمنة، ولها بدائل، ويختبر تسلسل الاتصال ومسارات التصعيد دوريا."
   },
   "tprm:8.3.1": {
    "title_ar": "معيار تحليل السبب الجذري وتوثيقه",
    "summary_en": "Third parties perform and document formal root cause analysis with background, causes, impact and corrective actions.",
-   "summary_ar": "يجري الطرف الخارجي تحليلًا رسميًا للسبب الجذري ويوثقه بالخلفية والأسباب والأثر والإجراءات التصحيحية."
+   "summary_ar": "يحلل الطرف الخارجي السبب الجذري تحليلا رسميا، ويوثق خلفية الحادث وأسبابه وأثره والإجراءات التصحيحية."
   },
   "tprm:8.3.2": {
    "title_ar": "جمع الأدلة والاحتفاظ بها",
    "summary_en": "Relevant forensic evidence is collected and retained and incident timelines are reconstructed from detection to closure.",
-   "summary_ar": "تُجمع الأدلة الجنائية الرقمية ذات الصلة ويُحتفظ بها ويُعاد بناء الجدول الزمني للحادث من الكشف حتى الإغلاق."
+   "summary_ar": "تجمع الأدلة الجنائية الرقمية ذات الصلة، ويحتفظ بها، ويعاد ترتيب أحداث الحادث زمنيا من الكشف حتى الإغلاق."
   },
   "tprm:8.3.3": {
    "title_ar": "توثيق الحوادث",
    "summary_en": "Past incidents are reviewed for trends and recurring causes and a central repository of lessons learned is maintained.",
-   "summary_ar": "تُراجع الحوادث السابقة لرصد الاتجاهات والأسباب المتكررة ويُحتفظ بمستودع مركزي للدروس المستفادة."
+   "summary_ar": "تراجع الحوادث السابقة لرصد الاتجاهات والأسباب المتكررة، ويحتفظ بمستودع مركزي للدروس المستفادة."
   },
   "tprm:9.1.1": {
    "title_ar": "التشفير وإدارة المفاتيح",
-   "summary_en": "Third parties run a comprehensive encryption policy with centralized key management, strong algorithms, key rotation and protection of data in transit and at rest.",
-   "summary_ar": "يطبق الطرف الخارجي سياسة تشفير شاملة مع إدارة مركزية للمفاتيح وخوارزميات قوية وتدوير للمفاتيح وحماية للبيانات أثناء النقل والتخزين."
+   "summary_en": "Third parties run an encryption policy that covers centralised key management, strong algorithms, key rotation and the protection of data in transit and at rest.",
+   "summary_ar": "يطبق الطرف الخارجي سياسة تشفير تشمل الإدارة المركزية للمفاتيح والخوارزميات القوية وتدوير المفاتيح وحماية البيانات أثناء النقل والتخزين."
   },
   "tprm:9.2.1": {
    "title_ar": "الاحتفاظ بالبيانات والأرشفة",
    "summary_en": "Third parties implement a data retention policy that maps retention periods per data type, archives securely and disposes data at end of life.",
-   "summary_ar": "يطبق الطرف الخارجي سياسة احتفاظ بالبيانات تحدد مدد الاحتفاظ لكل نوع وتؤرشف بأمان وتتخلص من البيانات عند انتهاء عمرها."
+   "summary_ar": "يطبق الطرف الخارجي سياسة للاحتفاظ بالبيانات تحدد مدة كل نوع، وتحفظها في أرشيف آمن، ثم تتلف عند انتهاء مدتها."
   },
   "tprm:9.2.2": {
    "title_ar": "التوعية والتدريب",
    "summary_en": "Data retention and secure disposal requirements are part of third party staff training.",
-   "summary_ar": "تُدرج متطلبات الاحتفاظ بالبيانات والتخلص الآمن منها في تدريب موظفي الطرف الخارجي."
+   "summary_ar": "تدخل متطلبات الاحتفاظ بالبيانات والتخلص الآمن منها في تدريب موظفي الطرف الخارجي."
   },
   "tprm:9.3.1": {
    "title_ar": "تصنيف البيانات وجردها",
-   "summary_en": "Third parties keep a centralized inventory of the entity's data and enforce a classification policy consistent with the entity's scheme.",
-   "summary_ar": "يحتفظ الطرف الخارجي بجرد مركزي لبيانات الجهة ويطبق سياسة تصنيف متسقة مع نظام الجهة."
+   "summary_en": "Third parties keep a centralised inventory of the entity's data and enforce a classification policy consistent with the entity's scheme.",
+   "summary_ar": "يحتفظ الطرف الخارجي بجرد مركزي لبيانات الجهة، ويطبق سياسة تصنيف متوافقة مع تصنيف الجهة."
   },
   "tprm:9.3.2": {
    "title_ar": "التعامل مع البيانات",
    "summary_en": "Handling procedures exist for each classification level and all cross border personal data flows are identified and mapped.",
-   "summary_ar": "تُوثق إجراءات التعامل لكل مستوى تصنيف وتُحدد تدفقات البيانات الشخصية العابرة للحدود وتُرسم خرائطها."
+   "summary_ar": "توجد إجراءات للتعامل مع كل مستوى تصنيف، وتحصر تدفقات البيانات الشخصية العابرة للحدود كلها وترسم خرائطها."
   },
   "tprm:9.3.3": {
    "title_ar": "التوعية بالتصنيف",
    "summary_en": "Third party staff are trained on the classification scheme and how to handle each level.",
-   "summary_ar": "يُدرب موظفو الطرف الخارجي على نظام التصنيف وكيفية التعامل مع كل مستوى."
+   "summary_ar": "يدرب موظفو الطرف الخارجي على مستويات التصنيف وكيف يتعاملون مع كل منها."
   },
   "tprm:10.1.1": {
    "title_ar": "الإفصاح والموافقة",
    "summary_en": "Third parties identify subcontracting, obtain the entity's approval before using subcontractors, maintain a vendor risk policy and identify nth parties.",
-   "summary_ar": "يفصح الطرف الخارجي عن التعاقد من الباطن ويحصل على موافقة الجهة قبل الاستعانة بمقاولين من الباطن ويحتفظ بسياسة لمخاطر الموردين ويحدد الأطراف اللاحقة."
+   "summary_ar": "يفصح الطرف الخارجي عن التعاقد من الباطن، ويحصل على موافقة الجهة قبل الاستعانة بمقاولين من الباطن، ويحتفظ بسياسة لمخاطر الموردين، ويعرف من يليهم في السلسلة."
   },
   "tprm:10.2.1": {
    "title_ar": "مراقبة التعاقد من الباطن والإشراف عليه",
    "summary_en": "A signed subcontracting agreement flows down the entity's requirements and the subcontractor is monitored through the primary third party.",
-   "summary_ar": "تنقل اتفاقية تعاقد من الباطن موقعة متطلبات الجهة إلى المقاول من الباطن ويُراقب عبر الطرف الخارجي الرئيسي."
+   "summary_ar": "تلزم اتفاقية موقعة المقاول من الباطن بمتطلبات الجهة، ويراقبه الطرف الخارجي الرئيسي."
   },
   "tprm:11.1.1": {
    "title_ar": "خطة الخروج وعمليته",
    "summary_en": "A process and checklist govern off boarding, deactivation or blacklisting of third parties, covering data return or destruction, access revocation and transition.",
-   "summary_ar": "تحكم عملية وقائمة تحقق إنهاء التعامل مع الأطراف الخارجية أو تعطيلها أو حظرها وتغطي إعادة البيانات أو إتلافها وإلغاء الصلاحيات والانتقال."
+   "summary_ar": "ينهى التعامل مع الأطراف الخارجية أو يعطل أو يحظر وفق إجراء وقائمة تحقق، ويشمل ذلك إعادة البيانات أو إتلافها وإلغاء الصلاحيات والانتقال."
   },
   "tprm:12.1.1": {
    "title_ar": "الوصول إلى التخزين وتجزئته",
    "summary_en": "Third parties enforce role based access to storage and logically or physically segregate the entity's data from other customers.",
-   "summary_ar": "يفرض الطرف الخارجي وصولًا بحسب الدور إلى التخزين ويفصل بيانات الجهة منطقيًا أو ماديًا عن بيانات العملاء الآخرين."
+   "summary_ar": "يقيد الطرف الخارجي الوصول إلى التخزين بحسب الدور، ويفصل بيانات الجهة منطقيا أو ماديا عن بيانات عملائه الآخرين."
   },
   "tprm:12.1.2": {
    "title_ar": "إدارة إعدادات التخزين",
    "summary_en": "Baseline configurations secure storage systems, and cloud storage is configured with encryption and without public exposure.",
-   "summary_ar": "تؤمّن الإعدادات الأساسية أنظمة التخزين ويُضبط التخزين السحابي بالتشفير ودون تعريض عام."
+   "summary_ar": "تضبط أنظمة التخزين على إعدادات أساسية آمنة، ويضبط التخزين السحابي بالتشفير ولا يعرض للعموم."
   },
   "tprm:12.2.1": {
    "title_ar": "الاحتفاظ بالبيانات",
    "summary_en": "Automated retention mechanisms within storage systems enforce periods and securely delete data using approved methods.",
-   "summary_ar": "تفرض آليات احتفاظ آلية داخل أنظمة التخزين المدد وتحذف البيانات بأمان بطرق معتمدة."
+   "summary_ar": "تطبق أنظمة التخزين مدد الاحتفاظ آليا، وتحذف البيانات بأمان وبطرق معتمدة."
   },
   "tprm:12.2.2": {
    "title_ar": "الأرشفة والحذف النهائي",
    "summary_en": "Archival policies cover inactive data, and scheduled reviews purge what is no longer needed.",
-   "summary_ar": "تغطي سياسات الأرشفة البيانات غير النشطة وتحذف المراجعات المجدولة ما لم يعد لازمًا حذفًا نهائيًا."
+   "summary_ar": "تشمل سياسات الأرشفة البيانات غير النشطة، ويحذف نهائيا في مراجعات مجدولة ما لم يعد لازما."
   },
   "tprm:12.3.1": {
    "title_ar": "النسخ الاحتياطي والاستعادة",
    "summary_en": "Third parties establish and test backup and recovery for stored data with automated integrity checks.",
-   "summary_ar": "ينشئ الطرف الخارجي النسخ الاحتياطي والاستعادة للبيانات المخزنة ويختبرهما مع فحوصات سلامة آلية."
+   "summary_ar": "ينشئ الطرف الخارجي نسخا احتياطية للبيانات المخزنة، ويختبر استعادتها، مع فحص آلي لسلامتها."
   },
   "tprm:13.1.1": {
    "title_ar": "الضوابط على المعاملات",
    "summary_en": "Cross border payments route only through licensed payment systems and full supporting documentation is retained for each transaction.",
-   "summary_ar": "تمر المدفوعات العابرة للحدود حصرًا عبر أنظمة دفع مرخصة ويُحتفظ بالوثائق الداعمة الكاملة لكل معاملة."
+   "summary_ar": "لا تمر المدفوعات العابرة للحدود إلا في أنظمة دفع مرخصة، ويحتفظ بالوثائق الكاملة لكل معاملة."
   },
   "tprm:13.2.1": {
    "title_ar": "عملية العناية الواجبة",
-   "summary_en": "Comprehensive know your customer checks including beneficial ownership, with risk based due diligence that weighs jurisdiction and transaction risk.",
-   "summary_ar": "تُجرى فحوصات شاملة لمعرفة العميل تشمل المستفيد الحقيقي مع عناية واجبة مبنية على المخاطر توزن مخاطر الاختصاص والمعاملة."
+   "summary_en": "Full know your customer checks including beneficial ownership, with risk based due diligence that weighs jurisdiction and transaction risk.",
+   "summary_ar": "يتحقق تحققا كاملا من هوية العميل ومن المستفيد الحقيقي، مع عناية واجبة مبنية على المخاطر تراعي مخاطر البلد والمعاملة."
   },
   "tprm:13.3.1": {
    "title_ar": "تقليل البيانات والنقل الآمن",
    "summary_en": "Cross border data is limited to what is necessary and proportionate and payment data is transmitted through encrypted channels.",
-   "summary_ar": "تقتصر البيانات العابرة للحدود على الضروري والمتناسب وتُنقل بيانات الدفع عبر قنوات مشفرة."
+   "summary_ar": "تقتصر البيانات العابرة للحدود على الضروري وبقدر الحاجة، وتنقل بيانات الدفع في قنوات مشفرة."
   },
   "tprm:13.4.1": {
    "title_ar": "مراقبة المعاملات والتنبيهات",
    "summary_en": "Real time anti money laundering systems detect unusual cross border patterns and tamper evident logs record every transaction workflow step.",
-   "summary_ar": "تكشف أنظمة مكافحة غسل الأموال الآنية الأنماط غير المعتادة للمعاملات العابرة للحدود وتسجل سجلات واضحة العبث كل خطوة في مسار المعاملة."
+   "summary_ar": "تكشف أنظمة مكافحة غسل الأموال لحظة بلحظة ما هو غير معتاد في المعاملات العابرة للحدود، وتحفظ كل خطوة في مسار المعاملة في سجلات تكشف أي عبث."
   },
   "tprm:13.4.2": {
    "title_ar": "متطلبات التقارير التنظيمية",
    "summary_en": "Required cross border reports are submitted to the authorities and compliance controls are audited internally or externally.",
-   "summary_ar": "تُقدم التقارير المطلوبة عن المعاملات العابرة للحدود إلى السلطات وتُدقق ضوابط الالتزام داخليًا أو خارجيًا."
+   "summary_ar": "تقدم التقارير المطلوبة عن المعاملات العابرة للحدود إلى السلطات، وتدقق ضوابط الالتزام داخليا أو خارجيا."
   },
   "tprm:14.1.1": {
    "title_ar": "ضمانات أمن الحوسبة السحابية",
    "summary_en": "Applicable cloud controls from the Cyber Resilience Baselines are evaluated for each provider, with a record of provider details, data locations and services used.",
-   "summary_ar": "تُقيّم ضوابط السحابة المنطبقة من الضوابط الأساسية للمرونة السيبرانية لكل مزود مع سجل بتفاصيل المزود ومواقع البيانات والخدمات المستخدمة."
+   "summary_ar": "تقيم لكل مزود ضوابط السحابة التي تنطبق عليه من الضوابط الأساسية للمرونة السيبرانية، مع سجل ببيانات المزود ومواقع البيانات والخدمات المستخدمة."
   },
   "tprm:15.1.1": {
    "title_ar": "مراقبة الشركات التابعة والإشراف عليها",
    "summary_en": "Due diligence scope and service agreements cover affiliates, and CBK approval is sought before material or high risk intra group arrangements.",
-   "summary_ar": "يشمل نطاق العناية الواجبة واتفاقيات الخدمة الشركات التابعة وتُطلب موافقة بنك الكويت المركزي قبل الترتيبات الجوهرية أو عالية المخاطر داخل المجموعة."
+   "summary_ar": "يشمل نطاق العناية الواجبة واتفاقيات الخدمة الشركات التابعة والشقيقة، وتطلب موافقة بنك الكويت المركزي قبل الترتيبات الجوهرية أو عالية المخاطر داخل المجموعة."
   },
   "tprm:15.2.1": {
    "title_ar": "موافقة العميل على مشاركة البيانات",
    "summary_en": "A customer consent procedure applies whenever customer data is shared with affiliates.",
-   "summary_ar": "يُطبق إجراء لموافقة العميل كلما شوركت بياناته مع الشركات التابعة."
+   "summary_ar": "تطلب موافقة العميل بإجراء محدد كلما شاركت الجهة بياناته مع الشركات التابعة والشقيقة."
   },
   "tprm:15.3.1": {
    "title_ar": "الشركات التابعة الأجنبية",
    "summary_en": "Foreign affiliates are held to the same controls and governance as domestic arrangements.",
-   "summary_ar": "تخضع الشركات التابعة الأجنبية للضوابط والحوكمة نفسها المطبقة على الترتيبات المحلية."
+   "summary_ar": "تخضع الشركات التابعة الأجنبية للضوابط والحوكمة المطبقة على الترتيبات المحلية نفسها."
   },
   "tprm:15.4.1": {
    "title_ar": "استمرارية الأعمال",
    "summary_en": "Resource planning and availability ensure services delivered through affiliates remain viable.",
-   "summary_ar": "يضمن تخطيط الموارد وتوافرها استمرار جدوى الخدمات المقدمة عبر الشركات التابعة."
+   "summary_ar": "تخطط الموارد وتوفر حتى تستمر الخدمات التي تقدم عن طريق الشركات التابعة والشقيقة."
   }
  },
  "baselines": {

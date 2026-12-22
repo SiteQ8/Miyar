@@ -1,5 +1,5 @@
-// Build: expand the assignment rules for every active jurisdiction, validate, then write
-// docs/data/bundle.js for the site and checklists/<jurisdiction>/<list>.<lang>.md for GitHub.
+// Applies the rules of each active jurisdiction to its controls, checks the result, then writes
+// docs/data/bundle.js for the page and checklists/<jurisdiction>/<list>.<lang>.md.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -115,28 +115,28 @@ function markdown({ jur, j, rows, list, lang, ui, profiles, bundle }) {
   const out = [];
   if (ar) out.push('<div dir="rtl" lang="ar">', '');
   out.push(`# ${L(listKey[list])}: ${ar ? jur.ar : jur.en}`, '');
-  out.push(ar ? jur.frameworks.map((f) => f.ar).join(' و') : jur.frameworks.map((f) => f.en).join(', '), '');
+  out.push(ar ? jur.frameworks.map((f) => f.ar).join('، ') : jur.frameworks.map((f) => f.en).join(', '), '');
   out.push(`## ${L('cover_title')}`, '');
-  out.push(`| ${ar ? 'الحقل' : 'Field'} | ${ar ? 'القيمة' : 'Value'} |`, '| --- | --- |');
+  out.push(`| ${L('field')} | ${L('value')} |`, '| --- | --- |');
   for (const k of ['cover_name', 'cover_desc', 'cover_owner', 'cover_techowner', 'cover_assessor', 'cover_date', 'cover_golive', 'cover_criticality', 'cover_data', 'cover_users']) out.push(`| ${L(k)} | |`);
   out.push('', `### ${L('cover_flags')}`, '');
   for (const k of ['flag_major_change', 'flag_significant', 'flag_new_otp', 'flag_foreign_branch']) out.push(`- [ ] ${L(k)}`);
   out.push('', `### ${L('cover_coverage')}`, '', L('md_cover_score_note'), '');
-  out.push(`| ${ar ? 'الضوابط الأساسية' : 'Baseline'} | ${L('score_applicable')} | ${L('status_compliant')} | ${L('status_noncompliant')} | ${L('status_na')} | ${L('status_exception')} | % |`, '| --- | --- | --- | --- | --- | --- | --- |');
+  out.push(`| ${L('baseline')} | ${L('score_applicable')} | ${L('status_compliant')} | ${L('status_noncompliant')} | ${L('status_na')} | ${L('status_exception')} | % |`, '| --- | --- | --- | --- | --- | --- | --- |');
   for (const b of j.structure.baselines) {
     const n = inList.filter((r) => r.baseline === b.id && r.lists[list].level !== 'entity').length;
     if (n) out.push(`| ${ar ? bundle.baselines.find((x) => x.id === b.id).title_ar : b.title_en} | ${n} | | | | | |`);
   }
   out.push(`| ${L('score_overall')} | ${inList.filter((r) => r.lists[list].level !== 'entity').length} | | | | | |`);
   out.push('', `### ${L('cover_gates')}`, '');
-  for (const g of j.gates.gates.filter((g) => !g.when.lists || g.when.lists.includes(list))) out.push(`- [ ] ${g.ref}: ${ar ? g.ar : g.en}`);
+  for (const g of j.gates.gates.filter((g) => !g.when.lists || g.when.lists.includes(list))) out.push(`- [ ] ${(ar && g.ref_ar) || g.ref}: ${ar ? g.ar : g.en}`);
   out.push('', `### ${L('cover_signoff')}`, '');
-  out.push(`| ${ar ? 'الدور' : 'Role'} | ${ar ? 'الاسم' : 'Name'} | ${ar ? 'التاريخ' : 'Date'} | ${ar ? 'التوقيع' : 'Signature'} |`, '| --- | --- | --- | --- |');
+  out.push(`| ${L('role')} | ${L('signoff_name')} | ${L('signoff_date')} | ${L('signoff_sign')} |`, '| --- | --- | --- | --- |');
   for (const k of ['signoff_business', 'signoff_security', 'signoff_risk']) out.push(`| ${L(k)} | | | |`);
   out.push('', `## ${L('md_profiles_legend')}`, '');
-  for (const id of [...used].sort()) out.push(`- **${id}**: ${name(pmap[id])}. ${ar ? pmap[id].desc_ar : pmap[id].desc_en}`);
+  for (const id of [...used].sort()) out.push(`- **${id}**: ${name(pmap[id])}${ar ? '، ' : '. '}${ar ? pmap[id].desc_ar : pmap[id].desc_en}`);
   out.push('', `## ${L('guide_levels_title')}`, '');
-  for (const lv of LEVELS) out.push(`- **${lv}**: ${L('level_' + lv)}. ${L('level_' + lv + '_desc')}`);
+  for (const lv of LEVELS) out.push(`- **${L('level_' + lv)}**: ${L('level_' + lv + '_desc')}`);
   out.push('', L('md_how'), '');
   const areas = Object.fromEntries(bundle.areas.map((a) => [a.id, a]));
   const subs = Object.fromEntries(bundle.subdomains.map((s) => [s.id, s]));
@@ -149,11 +149,11 @@ function markdown({ jur, j, rows, list, lang, ui, profiles, bundle }) {
     if (r.subdomain !== lastS) { out.push('', `#### ${s.ref} ${name(s)}`); lastS = r.subdomain; lastA = ''; }
     if (r.area !== lastA) {
       out.push('', `**${a.ref} ${name(a)}** (${L('page')} ${a.page})`, '', ar ? a.summary_ar : a.summary_en, '');
-      out.push(`| ${ar ? 'المرجع' : 'Ref'} | ${L('page')} | ${ar ? 'المستوى' : 'Level'} | ${ar ? 'الأنماط' : 'Profiles'} | ${L('check')} | ${ar ? 'الحالة' : 'Status'} | ${ar ? 'الدليل' : 'Evidence'} |`, '| --- | --- | --- | --- | --- | --- | --- |');
+      out.push(`| ${L('ref')} | ${L('page_col')} | ${L('level')} | ${L('profiles_col')} | ${L('check')} | ${L('status')} | ${L('evidence')} |`, '| --- | --- | --- | --- | --- | --- | --- |');
       lastA = r.area;
     }
     const pl = r.lists[list];
-    out.push(`| ${r.ref} | [${r.page}](${bundle.pdf}#page=${r.page}) | ${pl.level} | ${pl.profiles.length ? pl.profiles.join(' ') : L('base')} | ${r.check ? (ar ? r.check.ar : r.check.en) : ''} | [ ] | |`);
+    out.push(`| ${r.ref} | [${r.page}](${bundle.pdf}#page=${r.page}) | ${L('level_' + pl.level)} | ${pl.profiles.length ? pl.profiles.join(' ') : L('base')} | ${r.check ? (ar ? r.check.ar : r.check.en) : ''} | [ ] | |`);
   }
   out.push('', `## ${L('extensions_title')}`, '', L('extensions_note'), '');
   for (const g of j.extensions.groups) {

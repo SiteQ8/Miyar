@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { root, read, arabicSentence, arabicLabel, pair, DASHES, FORBIDDEN, textFiles } from './helpers.mjs';
+import { root, read, arabicSentence, arabicLabel, pair, DASHES, VOWELS, RETIRED, textFiles } from './helpers.mjs';
 import { build, LISTS, LEVELS } from '../scripts/build.mjs';
 
 const { bundle, files } = build({ write: false });
@@ -28,12 +28,12 @@ test('every control sits in at least one checklist with a valid level and known 
       for (const p of c.lists[l].profiles) assert.ok(profiles.has(p), `${c.id}: unknown profile ${p}`);
     }
   }
-  // Post quantum controls are base in every checklist, never hidden behind a profile.
+  // The post quantum controls belong to every checklist and to no profile.
   for (const ref of ['7.1.4.1', '7.1.4.2', '7.1.4.4']) {
     const c = kw.controls.find((x) => x.id === 'crb:' + ref);
     for (const l of LISTS) assert.deepEqual(c.lists[l].profiles, [], `${ref} must be base in ${l}`);
   }
-  // Cloud only areas never leak into the on-premises checklist.
+  // The cloud areas stay out of the on-premises checklist.
   for (const c of kw.controls.filter((x) => x.area.startsWith('crb:7.2'))) assert.ok(!c.lists.onprem, `${c.id} is cloud only`);
 });
 
@@ -93,15 +93,16 @@ test('profiles, interface strings and jurisdictions are bilingual', () => {
   assert.deepEqual(active, ['kw']);
 });
 
-test('no dashes, no forbidden names, no attribution anywhere in the repo', () => {
-  for (const f of textFiles()) {
+test('plain writing: no long dashes, no vowel signs, none of the retired wordings', () => {
+  for (const f of textFiles().filter((x) => x !== join('test', 'helpers.mjs'))) {
     const s = readFileSync(join(root, f), 'utf8');
-    assert.ok(!DASHES.test(s), `${f}: contains a dash`);
-    for (const re of FORBIDDEN) assert.ok(!re.test(s), `${f}: matches ${re}`);
+    assert.ok(!DASHES.test(s), `${f}: contains a long dash`);
+    assert.ok(!VOWELS.test(s), `${f}: contains a vowel sign`);
+    for (const w of RETIRED) assert.ok(!s.includes(w), `${f}: contains "${w.trim()}"`);
   }
 });
 
-test('generated files on disk match a fresh build byte for byte', () => {
+test('the built files on disk match a fresh build byte for byte', () => {
   for (const [p, content] of Object.entries(files)) {
     assert.equal(readFileSync(join(root, p), 'utf8'), content, `${p} is stale: run npm run build`);
   }

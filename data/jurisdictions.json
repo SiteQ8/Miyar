@@ -3,7 +3,7 @@
  "jurisdictions": [
   {"id": "kw", "order": 1, "status": "active", "en": "Kuwait", "ar": "الكويت",
    "frameworks": [
-    {"id": "corf", "en": "CBK Cyber and Operational Resilience Framework v1.0 (3 Dec 2025)", "ar": "إطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي الإصدار 1.0 بتاريخ 3 ديسمبر 2025", "url": "https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf", "role": "register"}
+    {"id": "corf", "en": "CBK Cyber and Operational Resilience Framework v1.0 (3 Dec 2025)", "ar": "إطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي، الإصدار 1.0 بتاريخ 3 ديسمبر 2025", "url": "https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf", "role": "register"}
    ]},
   {"id": "sa", "order": 2, "status": "planned", "en": "Saudi Arabia", "ar": "السعودية",
    "frameworks": [
@@ -13,7 +13,7 @@
     {"id": "nca-dcc", "en": "NCA Data Cybersecurity Controls (DCC)", "ar": "ضوابط الأمن السيبراني للبيانات من الهيئة الوطنية للأمن السيبراني", "url": "https://nca.gov.sa/", "role": "data"},
     {"id": "sa-pdpl", "en": "Personal Data Protection Law and its implementing regulations", "ar": "نظام حماية البيانات الشخصية ولوائحه التنفيذية", "url": "https://sdaia.gov.sa/", "role": "privacy"}
    ]},
-  {"id": "gcc", "order": 3, "status": "planned", "en": "Rest of the GCC", "ar": "بقية دول الخليج",
+  {"id": "gcc", "order": 3, "status": "planned", "en": "Rest of the GCC", "ar": "بقية دول الخليج العربي",
    "members": [
     {"id": "ae", "en": "United Arab Emirates", "ar": "الإمارات", "frameworks": [
      {"id": "cbuae", "en": "CBUAE cyber and technology risk requirements", "ar": "متطلبات المخاطر السيبرانية والتقنية الصادرة عن مصرف الإمارات المركزي", "url": "https://www.centralbank.ae/", "role": "register"},
@@ -29,14 +29,14 @@
      {"id": "cbb-om", "en": "CBB Rulebook cyber security module", "ar": "وحدة الأمن السيبراني في كتاب قواعد مصرف البحرين المركزي", "url": "https://cbben.thomsonreuters.com/", "role": "register"},
      {"id": "bh-pdpl", "en": "Law No. 30 of 2018 on personal data protection", "ar": "القانون رقم 30 لسنة 2018 بشأن حماية البيانات الشخصية", "url": "https://www.pdp.gov.bh/", "role": "privacy"}
     ]},
-    {"id": "om", "en": "Oman", "ar": "عُمان", "frameworks": [
-     {"id": "cbo", "en": "Central Bank of Oman cyber security requirements", "ar": "متطلبات الأمن السيبراني الصادرة عن البنك المركزي العُماني", "url": "https://cbo.gov.om/", "role": "register"},
+    {"id": "om", "en": "Oman", "ar": "عمان", "frameworks": [
+     {"id": "cbo", "en": "Central Bank of Oman cyber security requirements", "ar": "متطلبات الأمن السيبراني الصادرة عن البنك المركزي العماني", "url": "https://cbo.gov.om/", "role": "register"},
      {"id": "om-pdpl", "en": "Royal Decree No. 6 of 2022 on personal data protection", "ar": "المرسوم السلطاني رقم 6 لسنة 2022 بشأن حماية البيانات الشخصية", "url": "https://www.mtcit.gov.om/", "role": "privacy"}
     ]}
    ]},
   {"id": "us", "order": 4, "status": "planned", "en": "United States", "ar": "الولايات المتحدة",
    "frameworks": [
-    {"id": "nist-csf", "en": "NIST Cybersecurity Framework 2.0", "ar": "إطار الأمن السيبراني من NIST الإصدار 2.0", "url": "https://www.nist.gov/cyberframework", "role": "register"},
+    {"id": "nist-csf", "en": "NIST Cybersecurity Framework 2.0", "ar": "إطار الأمن السيبراني من NIST، الإصدار 2.0", "url": "https://www.nist.gov/cyberframework", "role": "register"},
     {"id": "nist-80053", "en": "NIST SP 800-53 Rev. 5", "ar": "منشور NIST SP 800-53 المراجعة 5", "url": "https://csrc.nist.gov/", "role": "register"},
     {"id": "ffiec", "en": "FFIEC IT Examination Handbook", "ar": "دليل فحص تقنية المعلومات من FFIEC", "url": "https://ithandbook.ffiec.gov/", "role": "register"},
     {"id": "nydfs-500", "en": "NYDFS 23 NYCRR Part 500", "ar": "لائحة NYDFS 23 NYCRR الجزء 500", "url": "https://www.dfs.ny.gov/", "role": "register"},
@@ -57,7 +57,7 @@
    "frameworks": [
     {"id": "gdpr", "en": "Regulation (EU) 2016/679", "ar": "اللائحة الأوروبية 2016/679", "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj", "role": "privacy"}
    ]},
-  {"id": "all", "order": 8, "status": "planned", "en": "All jurisdictions", "ar": "كل الجهات",
+  {"id": "all", "order": 8, "status": "planned", "en": "All jurisdictions", "ar": "كل ما سبق",
    "frameworks": []}
  ]
 }

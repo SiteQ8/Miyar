@@ -3,21 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Miyar | معيار: security architecture checklists</title>
+<title>Miyar معيار: security architecture checklists</title>
 <link rel="canonical" href="https://miyar.3li.info/">
-<meta name="description" content="Miyar. Bilingual security architecture checklists for applications, cloud services and vendors against banking regulation, with a cover page that scores regulatory coverage.">
+<meta name="description" content="Checklists for an application, a cloud service or a vendor against the controls of the Central Bank of Kuwait, with a cover page that shows the coverage.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://miyar.3li.info/">
+<meta property="og:title" content="Miyar معيار: security architecture checklists">
+<meta property="og:description" content="Assess an application, a cloud service or a vendor against the controls of the Central Bank of Kuwait, in Arabic or English.">
+<meta property="og:image" content="https://miyar.3li.info/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#e4e8ec">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
+<noscript><p class="noscript">This page needs JavaScript. The checklists are also plain files in the checklists folder on GitHub. تحتاج هذه الصفحة إلى JavaScript، والقوائم موجودة أيضا في ملفات على GitHub.</p></noscript>
 <a class="skip" href="#main" data-t="nav_controls">Controls</a>
 <header class="topbar">
   <button class="btn" id="menu-toggle" type="button" aria-controls="sidebar" aria-expanded="false" data-a="menu">
     <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/></svg>
   </button>
-  <div class="wordmark"><span class="wm-first" id="wm-first-top"></span></div>
+  <div class="wordmark"><img src="favicon.svg" alt="" width="24" height="24"><span class="wm-first" id="wm-first-top"></span></div>
+  <button type="button" class="btn sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
   <button class="btn" id="lang-switch-top" type="button" data-a="lang"></button>
 </header>
 <div class="strip">
@@ -29,7 +38,7 @@
   <aside class="sidebar" id="sidebar" data-a="sidebar_label">
     <div class="side-close"><button class="btn" id="menu-close" type="button" data-t="close"></button></div>
     <div class="side-brand">
-      <div class="wordmark"><span class="wm-first" id="wm-first"></span><span class="wm-second" id="wm-second"></span></div>
+      <div class="wordmark"><img src="favicon.svg" alt="" width="28" height="28"><span class="wm-first" id="wm-first"></span><span class="wm-second" id="wm-second"></span></div>
       <p class="wordmark-tag" id="wm-tag"></p>
     </div>
     <div>
@@ -57,6 +66,7 @@
       <div class="of" id="side-of"></div>
     </div>
     <div class="side-foot">
+      <button type="button" class="btn sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
       <button class="btn" id="lang-switch" type="button"></button>
       <p class="saved" id="saved" aria-live="polite"></p>
     </div>
@@ -129,17 +139,50 @@
 
     <section id="sources" class="view" hidden>
       <ul class="sources-list" id="sources-list"></ul>
-      <p class="muted small" id="counts-note" style="margin-top:16px"></p>
+      <p class="counts-note" id="counts-note"></p>
     </section>
 
     <footer class="foot">
-      <p data-t="footer_author"></p>
       <p data-t="footer_disclaimer"></p>
       <p id="version"></p>
+      <p class="foot-links"><a class="sq-l" href="about/"><span data-l="ar" lang="ar">معيار والكتاب</span><span data-l="en" lang="en">Miyar and the book</span></a> <a href="https://github.com/SiteQ8/Miyar" data-t="footer_code"></a></p>
     </footer>
   </main>
 </div>
 <script src="data/bundle.js"></script>
 <script src="assets/app.js"></script>
+<!-- guide -->
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
+  <div class="sq-in">
+    <img src="about/mark.svg" width="52" height="52" alt="">
+    <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">معيار عمل مستقل لعلي العنزي ولا يمثل بنك الكويت المركزي ولا أي جهة تنظيمية، والمرجع هو نص الإطار الصادر عن البنك، أما نسبة التغطية فمن إجاباتك أنت ولا تغني عن تدقيق مستقل.</span><span data-l="en" lang="en" dir="ltr">Miyar is independent work by Ali AlEnezi and represents neither the Central Bank of Kuwait nor any other regulator. The text that counts is the framework the bank issued. The coverage is worked out from what you enter and does not replace an independent audit.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#list-picker, #menu-toggle" hidden><h2><span data-l="ar" lang="ar" dir="rtl">نوع القائمة</span><span data-l="en" lang="en" dir="ltr">Which checklist</span></h2><p><span data-l="ar" lang="ar" dir="rtl">ابدأ من هنا، فاختر قائمة لتطبيق داخل المنشأة أو لتطبيق سحابي أو لمورد.</span><span data-l="en" lang="en" dir="ltr">Start here. Choose a checklist for an on-premises application, a cloud application or a vendor.</span></p></div>
+      <div class="sq-step" data-at="#views [data-view=cover]" hidden><h2><span data-l="ar" lang="ar" dir="rtl">صفحة الغلاف</span><span data-l="en" lang="en" dir="ltr">The cover page</span></h2><p><span data-l="ar" lang="ar" dir="rtl">فيها بيانات التطبيق وتغطيته والموافقات المطلوبة ومكان الاعتماد، وتطبعها كما هي.</span><span data-l="en" lang="en" dir="ltr">The details of the application, its coverage, the approvals it needs and a place to sign. It prints as it is.</span></p></div>
+      <div class="sq-step" data-at="#views [data-view=profiles]" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الخصائص</span><span data-l="en" lang="en" dir="ltr">The profiles</span></h2><p><span data-l="ar" lang="ar" dir="rtl">حدد ما ينطبق مثل المدفوعات أو البيانات الشخصية، فتظهر الضوابط المرتبطة به.</span><span data-l="en" lang="en" dir="ltr">Switch on what fits, such as payments or personal data, and the controls tied to it appear.</span></p></div>
+      <div class="sq-step" data-at="#views [data-view=controls]" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الضوابط</span><span data-l="en" lang="en" dir="ltr">The controls</span></h2><p><span data-l="ar" lang="ar" dir="rtl">مع كل ضابط رقمه وصفحته في وثيقة البنك، فاختر حالته واكتب دليله.</span><span data-l="en" lang="en" dir="ltr">Each control carries its number and its page in the bank’s document. Set its status and write down the evidence.</span></p></div>
+      <div class="sq-step" data-at="#side-coverage, .strip" hidden><h2><span data-l="ar" lang="ar" dir="rtl">التغطية</span><span data-l="en" lang="en" dir="ltr">The coverage</span></h2><p><span data-l="ar" lang="ar" dir="rtl">نسبة الضوابط الملتزمة إلى المنطبقة، وتتغير مع كل حالة تختارها.</span><span data-l="en" lang="en" dir="ltr">The share of applicable controls marked compliant. It moves with every status you set.</span></p></div>
+      <div class="sq-step" data-at="#guide-steps" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الخطوات</span><span data-l="en" lang="en" dir="ltr">The steps</span></h2><p><span data-l="ar" lang="ar" dir="rtl">العمل من أوله إلى آخره في ست خطوات، وترجع إليها متى شئت من طريقة الاستخدام.</span><span data-l="en" lang="en" dir="ltr">The whole job in six steps. You can come back to them from How to use.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="miyar-notice" defer></script>
+<!-- /guide -->
 </body>
 </html>

@@ -6,7 +6,7 @@
   const STATUSES = ['unassessed', 'compliant', 'noncompliant', 'na', 'exception', 'inherited'];
   const VIEWS = ['guide', 'cover', 'profiles', 'controls', 'score', 'export', 'sources'];
   const VIEW_TITLE = { guide: 'nav_guide', cover: 'cover_title', profiles: 'profiles_title', controls: 'controls_title', score: 'score_title', export: 'export_title', sources: 'sources_title' };
-  // Title block cells: [id, label key, control, options, column span, phone span]
+  // The cells of the cover page: id, label, control, options, width
   const COVER_FIELDS = [
     ['name', 'cover_name', 'text', null, 'c-3'], ['desc', 'cover_desc', 'textarea', null, 'c-3 r-2'],
     ['owner', 'cover_owner', 'text', null, 'half'], ['techowner', 'cover_techowner', 'text', null, 'half'], ['assessor', 'cover_assessor', 'text', null, 'half'],
@@ -25,7 +25,7 @@
     for (const k of kids) if (k != null) n.append(k);
     return n;
   };
-  // A drafting revision triangle: outlined ink at one device pixel with the gate's number inside
+  // The numbered triangle beside each approval
   const tri = (n) => {
     const NS = 'http://www.w3.org/2000/svg';
     const s = document.createElementNS(NS, 'svg');
@@ -59,6 +59,9 @@
   const key = () => `checklists:v1:${state.jur}:${state.list}`;
   const pctText = (n) => `${n}%`;
   const ofText = (a, b) => `${a} ${T('of_total')} ${b}`;
+  const line = (k, a, b) => T(k).replace('{A}', a).replace('{B}', b);
+  const comma = () => (state.lang === 'ar' ? '، ' : ', ');
+  const gateRef = (g) => (state.lang === 'ar' && g.ref_ar) || g.ref;
   let A = null;
 
   function blank() {
@@ -70,11 +73,11 @@
     return blank();
   }
   let saveTimer = null;
-  function savedStamp() { return A.updated ? `${T('saved_local')} \u2068${A.updated.slice(0, 16).replace('T', ' ')}\u2069` : ''; }
+  function showSaved() { $('#saved').replaceChildren(...(A.updated ? [T('saved_local') + ' ', el('bdi', { text: A.updated.slice(0, 16).replace('T', ' ') })] : [])); }
   function save(now) {
     A.updated = new Date().toISOString();
     clearTimeout(saveTimer);
-    const doSave = () => { if (store.set(key(), JSON.stringify(A))) $('#saved').textContent = savedStamp(); };
+    const doSave = () => { if (store.set(key(), JSON.stringify(A))) showSaved(); };
     if (now) doSave(); else saveTimer = setTimeout(doSave, 300);
   }
 
@@ -150,7 +153,7 @@
     }));
     const js = $('#jur-select');
     js.replaceChildren(...D.jurisdictions.jurisdictions.map((j) => {
-      const o = el('option', { value: j.id, text: `${N(j)}, ${T('phase')} ${j.order}${j.status === 'active' ? '' : ' (' + T('planned') + ')'}` });
+      const o = el('option', { value: j.id, text: j.status === 'active' ? N(j) : `${N(j)} (${T('planned')})` });
       if (j.status !== 'active') o.disabled = true;
       if (j.id === state.jur) o.selected = true;
       return o;
@@ -159,7 +162,8 @@
     lp.replaceChildren(...LISTS.map((l) => el('label', {}, el('input', { type: 'radio', name: 'list', value: l, ...(l === state.list ? { checked: '' } : {}), onchange: () => switchList(l) }), T('list_' + l))));
     $('#sources-list').replaceChildren(...J().sources.sources.map((s) => el('li', {}, el('a', { href: s.url, target: '_blank', rel: 'noopener', text: N(s) }), `: ${state.lang === 'ar' ? s.use_ar : s.use_en}`)));
     $('#counts-note').textContent = state.lang === 'ar' ? J().sources.counts_note_ar : J().sources.counts_note_en;
-    $('#version').textContent = T('version_line').replace('{V}', D.project.version).replace('{N}', String(J().controls_total)).replace('{C}', String(J().checks_written));
+    $('#version').textContent = T('version_line').replace('{V}', D.project.version).replace('{N}', String(J().controls_total));
+    $('meta[name=description]').content = T('page_desc');
   }
 
   // The title block
@@ -233,7 +237,7 @@
     const j = J();
     const tabs = $('#baseline-tabs');
     tabs.replaceChildren(el('button', { type: 'button', role: 'tab', 'aria-selected': String(state.baseline === 'all'), text: T('all'), onclick: () => { state.baseline = 'all'; renderLedger(); } }),
-      ...j.baselines.map((b) => el('button', { type: 'button', role: 'tab', 'aria-selected': String(state.baseline === b.id), text: N(b), onclick: () => { state.baseline = b.id; renderLedger(); } })));
+      ...j.baselines.map((b) => el('button', { type: 'button', role: 'tab', 'aria-selected': String(state.baseline === b.id), text: UI['tab_' + b.id] ? T('tab_' + b.id) : N(b), onclick: () => { state.baseline = b.id; renderLedger(); } })));
     const areas = Object.fromEntries(j.areas.map((a) => [a.id, a]));
     const subs = Object.fromEntries(j.subdomains.map((s) => [s.id, s]));
     const doms = Object.fromEntries(j.domains.map((d) => [d.id, d]));
@@ -272,7 +276,7 @@
       const det = el('details', {}, el('summary', { text: T('note') }));
       det.addEventListener('toggle', () => { if (det.open && det.childElementCount === 1) det.append(evidenceBlock(rec, [['note', 'note']])); });
       row.append(mark, el('div', { class: 'ref', text: c.id }),
-        el('div', { class: 'txt' }, el('p', { class: 'check', text: state.lang === 'ar' ? c.ar : c.en }), el('div', { class: 'meta' }, el('span', { text: `${T('relates')} ${c.relates.join(state.lang === 'ar' ? ' و' : ', ')}${c.profiles.length ? ' · ' + profileNames(c.profiles) : ''}` }), det)),
+        el('div', { class: 'txt' }, el('p', { class: 'check', text: state.lang === 'ar' ? c.ar : c.en }), el('div', { class: 'meta' }, el('span', { text: `${T('relates')} ${c.relates.join(state.lang === 'ar' ? ' و' : ', ')}` }), c.profiles.length ? el('span', { text: profileNames(c.profiles) }) : null, det)),
         statusSelect(st, `${T('status')} ${c.id}`, (v) => { rec.status = v; mark.className = 'mark m-' + v; row.className = 'row' + (v === 'noncompliant' || v === 'unassessed' ? ' gap' : ''); save(true); renderScore(); }));
       eo.push(row);
     }
@@ -286,8 +290,8 @@
     const mark = el('span', { class: 'mark m-' + st, 'aria-hidden': 'true' });
     const row = el('div', { class: rowClass(r), 'data-id': r.id });
     const check = r.check ? el('p', { class: 'check', text: state.lang === 'ar' ? r.check.ar : r.check.en }) : el('p', { class: 'check muted', text: T('see_official') });
-    const meta = `${T('level_' + p.level)} · ${p.profiles.length ? profileNames(p.profiles) : T('base')}`;
-    const det = el('details', {}, el('summary', { text: `${T('evidence_design')} / ${T('evidence_effect')}` }));
+    const meta = T('level_' + p.level) + comma() + (p.profiles.length ? profileNames(p.profiles) : T('base'));
+    const det = el('details', {}, el('summary', { text: T('evidence_open') }));
     det.addEventListener('toggle', () => { if (det.open && det.childElementCount === 1) det.append(evidenceBlock(rec, [['design', 'evidence_design'], ['effect', 'evidence_effect'], ['justification', 'justification'], ['note', 'note']])); });
     row.append(
       mark,
@@ -299,7 +303,7 @@
   }
 
   function bar(label, t) {
-    return el('div', { class: 'bar' }, el('span', { text: label }), el('div', { class: 'track' }, el('div', { class: 'fill', style: `width:${t.pct}%` })), el('span', { class: 'num', text: t.denom ? `${ofText(t.compliant, t.denom)} · ${pctText(t.pct)}` : ofText(0, 0) }));
+    return el('div', { class: 'bar' }, el('span', { text: label }), el('div', { class: 'track' }, el('div', { class: 'fill', style: `width:${t.pct}%` })), el('span', { class: 'num', text: ofText(t.compliant, t.denom) }), el('span', { class: 'pct', text: pctText(t.pct) }));
   }
   function renderScore() {
     const j = J();
@@ -309,24 +313,24 @@
     const of = ofText(t.compliant, t.denom);
     $('#side-fig').textContent = pctText(t.pct);
     $('#side-fill').style.width = t.pct + '%';
-    $('#side-of').textContent = `${of} ${T('compliant_short')}`;
+    $('#side-of').textContent = line('compliant_line', t.compliant, t.denom);
     $('#strip-fig').textContent = pctText(t.pct);
     $('#strip-fill').style.width = t.pct + '%';
     $('#strip-of').textContent = of;
     if ($('#file-block').childElementCount) renderFile();
-    const byB = j.baselines.map((b) => [N(b), tally(rows.filter((r) => r.baseline === b.id))]).filter(([, x]) => x.counted);
+    const byB = j.baselines.map((b) => [UI['base_' + b.id] ? T('base_' + b.id) : N(b), tally(rows.filter((r) => r.baseline === b.id))]).filter(([, x]) => x.counted);
     const cs = $('#cover-score');
     if (cs) cs.replaceChildren(
       el('div', { class: 'fig', text: pctText(t.pct) }),
-      el('div', { class: 'of', text: `${of} ${T('coverage_of')}` }),
+      el('div', { class: 'of', text: line('coverage_line', t.compliant, t.denom) }),
       el('div', { class: 'track' }, el('div', { class: 'fill', style: `width:${t.pct}%` })),
       el('div', { class: 'ends' }, el('span', { text: '0' }), el('span', { text: String(t.denom) })),
-      el('table', { class: 'by-baseline' }, el('tbody', {}, ...byB.map(([n, x]) => el('tr', {}, el('td', { text: n }), el('td', { class: 'n', text: `${ofText(x.compliant, x.denom)} · ${pctText(x.pct)}` }))),
-        el('tr', {}, el('td', { text: T('extensions_title') }), el('td', { class: 'n', text: ofText(e.compliant, e.total) }))))
+      el('table', { class: 'by-baseline' }, el('tbody', {}, ...byB.map(([n, x]) => el('tr', {}, el('td', { text: n }), el('td', { class: 'n', text: ofText(x.compliant, x.denom) }), el('td', { class: 'n', text: pctText(x.pct) }))),
+        el('tr', {}, el('td', { text: T('extensions_title') }), el('td', { class: 'n', text: ofText(e.compliant, e.total) }), el('td', { class: 'n', text: pctText(e.pct) }))))
     );
     const gates = j.gates.filter(gateActive);
     const gl = $('#cover-gates');
-    if (gl) gl.replaceChildren(...(gates.length ? gates.map((g, i) => el('li', {}, tri(i + 1), el('div', {}, el('span', { class: 'ref', text: g.ref }), state.lang === 'ar' ? g.ar : g.en))) : [el('li', { class: 'none', text: T('gates_none') })]));
+    if (gl) gl.replaceChildren(...(gates.length ? gates.map((g, i) => el('li', {}, tri(i + 1), el('div', {}, el('span', { class: 'ref', text: gateRef(g) }), state.lang === 'ar' ? g.ar : g.en))) : [el('li', { class: 'none', text: T('gates_none') })]));
     const domBlocks = j.baselines.map((b) => {
       const ds = j.domains.filter((d) => d.baseline === b.id).map((d) => [d, tally(rows.filter((r) => r.domain === d.id))]).filter(([, x]) => x.denom > 0);
       return ds.length ? el('div', { class: 'bars' }, el('p', { class: 'bar-group', text: N(b) }), ...ds.map(([d, x]) => bar(`${d.ref}. ${N(d)}`, x))) : null;
@@ -373,20 +377,20 @@
     const o = [];
     if (ar) o.push('<div dir="rtl" lang="ar">', '');
     o.push(`# ${T('list_' + state.list)}: ${N(jurMeta())}`, '', `## ${T('cover_title')}`, '', '| | |', '| --- | --- |');
-    for (const [id, label] of COVER_FIELDS) o.push(`| ${T(label)} | ${(A.cover[id] || '').replace(/\n/g, ' ')} |`);
-    o.push(`| ${T('cover_flags')} | ${FLAGS.filter((f) => A.flags[f]).map((f) => T('flag_' + f)).join('; ')} |`);
-    o.push(`| ${T('profiles_title')} | ${A.profiles.join(', ')} |`);
+    for (const [id, label, type] of COVER_FIELDS) { const v = A.cover[id] || ''; o.push(`| ${T(label)} | ${(type === 'select' && v ? T(v) : v).replace(/\n/g, ' ')} |`); }
+    o.push(`| ${T('cover_flags')} | ${FLAGS.filter((f) => A.flags[f]).map((f) => T('flag_' + f)).join(comma())} |`);
+    o.push(`| ${T('profiles_title')} | ${profileNames(A.profiles)} |`);
     o.push(`| ${T('cover_coverage')} | ${t.pct}% (${t.compliant} / ${t.denom}) |`, '');
     o.push(`## ${T('cover_gates')}`, '');
     const gates = j.gates.filter(gateActive);
-    o.push(...(gates.length ? gates.map((g) => `- ${g.ref}: ${ar ? g.ar : g.en}`) : [`- ${T('gates_none')}`]), '');
-    o.push(`## ${T('controls_title')}`, '', `| ${T('ref')} | ${T('page')} | ${T('level')} | ${T('status')} | ${T('evidence_design')} | ${T('evidence_effect')} | ${T('note')} |`, '| --- | --- | --- | --- | --- | --- | --- |');
+    o.push(...(gates.length ? gates.map((g) => `- ${gateRef(g)}: ${ar ? g.ar : g.en}`) : [`- ${T('gates_none')}`]), '');
+    o.push(`## ${T('controls_title')}`, '', `| ${T('ref')} | ${T('page_col')} | ${T('level')} | ${T('status')} | ${T('evidence_design')} | ${T('evidence_effect')} | ${T('note')} |`, '| --- | --- | --- | --- | --- | --- | --- |');
     let last = '';
     for (const r of rows) {
       if (r.area !== last) { o.push(`| **${areas[r.area].ref} ${N(areas[r.area])}** | | | | | | |`); last = r.area; }
       const rec = A.controls[r.id] || {}; const p = perList(r);
       const cell = (v) => String(v || '').replace(/\|/g, '/').replace(/\n/g, ' ');
-      o.push(`| ${r.ref} | ${r.page} | ${p.level} | ${T('status_' + statusOf(r))} | ${cell(rec.design)} | ${cell(rec.effect)} | ${cell(rec.justification ? rec.justification + ' ' : '')}${cell(rec.note)} |`);
+      o.push(`| ${r.ref} | ${r.page} | ${T('level_' + p.level)} | ${T('status_' + statusOf(r))} | ${cell(rec.design)} | ${cell(rec.effect)} | ${cell(rec.justification ? rec.justification + ' ' : '')}${cell(rec.note)} |`);
     }
     o.push('', `## ${T('extensions_title')}`, '');
     for (const c of extApplicable()) { const rec = A.extensions[c.id] || {}; o.push(`- ${c.id}: ${T('status_' + (rec.status || 'unassessed'))}. ${ar ? c.ar : c.en}${rec.note ? ' ' + rec.note : ''}`); }
@@ -421,7 +425,7 @@
       el('h2', { text: T('file_title') }),
       el('div', { class: 'block' },
         cell('file_name', `${stem()}.json`),
-        cell('file_lists', `${T('list_' + state.list)}, ${N(jurMeta())}`),
+        cell('file_lists', T('list_' + state.list) + comma() + N(jurMeta())),
         cell('file_assessed', assessed + ext ? `${assessed + ext} ${T('of_total')} ${t.counted + e.total}` : T('file_none')),
         cell('file_profiles', A.profiles.length ? profileNames(A.profiles) : T('base')),
         cell('file_updated', A.updated ? '\u2068' + A.updated.slice(0, 16).replace('T', ' ') + '\u2069' : T('file_none')),
@@ -433,7 +437,7 @@
     renderStatic();
     $('#include-entity').checked = !!A.includeEntity;
     renderCover(); renderProfiles(); renderLedger(); renderScore(); renderFile();
-    $('#saved').textContent = savedStamp();
+    showSaved();
     showView(state.view, false);
   }
 
@@ -456,6 +460,9 @@
   $('#btn-csv').addEventListener('click', exportCsv);
   $('#btn-md').addEventListener('click', exportMd);
   $('#btn-print').addEventListener('click', () => window.print());
+  // the paper always starts with the cover page, whichever view is open
+  window.addEventListener('beforeprint', () => { $('#view-title').textContent = T('cover_title'); growAll(); });
+  window.addEventListener('afterprint', () => { $('#view-title').textContent = T(VIEW_TITLE[state.view]); });
   let growTimer = null;
   window.addEventListener('resize', () => { clearTimeout(growTimer); growTimer = setTimeout(growAll, 120); });
   $('#btn-clear').addEventListener('click', () => { if (window.confirm(T('clear_confirm'))) { store.del(key()); A = blank(); renderAll(); $('#export-status').textContent = T('cleared'); } });

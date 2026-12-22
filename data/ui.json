@@ -3,6 +3,10 @@
   "en": "Security architecture checklists",
   "ar": "قوائم التحقق للمعمارية الأمنية"
  },
+ "page_desc": {
+  "en": "Checklists for an application, a cloud service or a vendor against the controls of the Central Bank of Kuwait, with a cover page that shows the coverage.",
+  "ar": "قوائم تحقق لتطبيق أو خدمة سحابية أو مورد وفق ضوابط بنك الكويت المركزي، وفيها صفحة غلاف تبين التغطية."
+ },
  "lang_switch": {
   "en": "العربية",
   "ar": "English"
@@ -17,7 +21,7 @@
  },
  "nav_profiles": {
   "en": "Profiles",
-  "ar": "الأنماط"
+  "ar": "الخصائص"
  },
  "nav_controls": {
   "en": "Controls",
@@ -37,15 +41,11 @@
  },
  "jurisdiction": {
   "en": "Jurisdiction",
-  "ar": "الجهة التنظيمية"
+  "ar": "النطاق التنظيمي"
  },
  "planned": {
-  "en": "planned",
-  "ar": "قادم"
- },
- "phase": {
-  "en": "Phase",
-  "ar": "المرحلة"
+  "en": "later",
+  "ar": "لاحقا"
  },
  "checklist": {
   "en": "Checklist",
@@ -61,36 +61,36 @@
  },
  "list_vendor": {
   "en": "Vendor or third party",
-  "ar": "مورد أو طرف خارجي"
+  "ar": "مورد أو جهة خارجية"
  },
  "guide_intro": {
-  "en": "One checklist is one application or one vendor engagement assessed against the regulator's controls. Work through the steps in order.",
-  "ar": "قائمة التحقق الواحدة هي تطبيق واحد أو تعاقد واحد مع مورد يُقيّم وفق ضوابط الجهة التنظيمية فاتبع الخطوات بالترتيب."
+  "en": "One checklist covers one application or one vendor engagement, assessed against the regulator's controls. Take the steps in order.",
+  "ar": "كل قائمة تحقق لتطبيق واحد أو لتعاقد واحد مع مورد، ويقيم فيها وفق ضوابط الجهة التنظيمية، فاتبع الخطوات بالترتيب."
  },
  "guide_steps": [
   {
-   "en": "Pick the jurisdiction and the checklist type: an application hosted on your premises, an application hosted in the cloud, or a vendor engagement.",
-   "ar": "اختر الجهة التنظيمية ونوع قائمة التحقق سواء كان تطبيقاً مستضافاً داخل منشأتك أو تطبيقاً مستضافاً في السحابة أو تعاقداً مع مورد."
+   "en": "Pick the jurisdiction and the type of checklist: an application on your premises, an application in the cloud, or a vendor engagement.",
+   "ar": "اختر النطاق التنظيمي ونوع القائمة، أي تطبيق داخل المنشأة أو تطبيق في السحابة أو تعاقد مع مورد."
   },
   {
-   "en": "Fill the cover page: the name, a short business description, the owners, the criticality and the data it handles.",
-   "ar": "املأ صفحة الغلاف بالاسم ووصف موجز للأعمال والمالكين ودرجة الحرج والبيانات التي يتعامل معها."
+   "en": "Fill in the cover page: the name, a short business description, the owners, the criticality and the data it handles.",
+   "ar": "املأ صفحة الغلاف بالاسم ووصف العمل والمالكين ودرجة الأهمية والبيانات التي يتعامل معها."
   },
   {
-   "en": "Switch on every profile that describes it, such as payments, a customer channel, AI or personal data. Profiles add the controls that apply and hide the ones that do not.",
-   "ar": "فعّل كل نمط ينطبق عليه مثل المدفوعات أو قناة العملاء أو الذكاء الاصطناعي أو البيانات الشخصية فالأنماط تضيف الضوابط المنطبقة وتخفي ما لا ينطبق."
+   "en": "Switch on every profile that fits, such as payments, a customer channel, AI or personal data. Each profile brings in its own controls, and the ones that do not apply stay hidden.",
+   "ar": "حدد كل خاصية تنطبق عليه مثل المدفوعات أو قناة العملاء أو الذكاء الاصطناعي أو البيانات الشخصية، فكل خاصية تضيف ضوابطها ويبقى ما لا ينطبق مخفيا."
   },
   {
-   "en": "Assess each applicable control: set its status and record the design evidence and the effectiveness evidence, the two tests the regulator applies.",
-   "ar": "قيّم كل ضابط منطبق بتحديد حالته وتسجيل دليل التصميم ودليل الفعالية وهما الاختباران اللذان تطبقهما الجهة التنظيمية."
+   "en": "Assess each control that applies: set its status, then note the design evidence and the effectiveness evidence, the two tests the regulator uses.",
+   "ar": "قيم كل ضابط منطبق، فحدد حالته وسجل دليل التصميم ودليل الفاعلية، وهما الاختباران اللذان تعتمدهما الجهة التنظيمية."
   },
   {
-   "en": "Read the coverage score and the approval gates on the cover page, then close the gaps before go-live.",
-   "ar": "اقرأ نتيجة التغطية وبوابات الموافقة في صفحة الغلاف ثم أغلق الفجوات قبل الإطلاق."
+   "en": "Read the coverage and the approvals on the cover page, then close the gaps before go-live.",
+   "ar": "اقرأ التغطية والموافقات المطلوبة في صفحة الغلاف، ثم أغلق الفجوات قبل الإطلاق."
   },
   {
-   "en": "Save the assessment as a file to resume later, export it for the assessor, or print the cover page.",
-   "ar": "احفظ التقييم ملفاً لاستئنافه لاحقاً أو صدّره للمقيّم أو اطبع صفحة الغلاف."
+   "en": "Save the assessment as a file to pick it up later, export it for the assessor, or print the cover page.",
+   "ar": "احفظ التقييم في ملف لتكمله لاحقا، أو صدره لمن يراجعه، أو اطبع صفحة الغلاف."
   }
  ],
  "guide_levels_title": {
@@ -110,24 +110,24 @@
   "ar": "الجهة"
  },
  "level_app_desc": {
-  "en": "Evidenced by this application or engagement itself. These controls make up the score.",
-  "ar": "يُثبت بهذا التطبيق أو التعاقد نفسه وهذه الضوابط هي التي تكوّن النتيجة."
+  "en": "Shown by this application or engagement itself. These controls make up the score.",
+  "ar": "دليله من التطبيق أو التعاقد ذاته، ومن هذه الضوابط تحسب النتيجة."
  },
  "level_hosting_desc": {
-  "en": "Evidenced by the environment that hosts it: data centre, network, endpoints. Counted in the score.",
-  "ar": "يُثبت بالبيئة التي تستضيفه من مركز البيانات والشبكة والأجهزة الطرفية ويُحتسب في النتيجة."
+  "en": "Shown by the environment that hosts it: the data centre, the network and the endpoints. It counts in the score.",
+  "ar": "دليله من البيئة المستضيفة، أي مركز البيانات والشبكة ونقاط النهاية، ويحسب في النتيجة."
  },
  "level_entity_desc": {
-  "en": "Owned by the entity wide programme such as the board, policies, audit and workforce. Shown as inherited and left out of the score unless you include it.",
-  "ar": "تملكه برامج الجهة على مستواها كله مثل المجلس والسياسات والتدقيق والقوى العاملة ويُعرض موروثاً ويُستثنى من النتيجة ما لم تُدرجه."
+  "en": "Owned by programmes that cover the whole entity, such as the board, policies, audit and workforce. It shows as inherited and stays out of the score unless you include it.",
+  "ar": "دليله من برامج الجهة كلها مثل المجلس والسياسات والتدقيق والقوى العاملة، ويظهر موروثا ولا يدخل في النتيجة ما لم تضفه."
  },
  "guide_score_title": {
   "en": "How the score works",
-  "ar": "كيف تُحتسب النتيجة"
+  "ar": "كيف تحسب النتيجة"
  },
  "guide_score": {
-  "en": "The regulator assesses every control as compliant or non-compliant with no partial credit, so the score is the share of applicable controls marked compliant after removing the ones justified as not applicable. Unassessed controls count against you until you assess them.",
-  "ar": "تقيّم الجهة التنظيمية كل ضابط بأنه ملتزم أو غير ملتزم دون درجات جزئية لذا فالنتيجة هي نسبة الضوابط المنطبقة المصنفة ملتزمة بعد استبعاد ما بُرر بأنه غير منطبق أما الضوابط غير المقيّمة فتُحتسب ضدك حتى تقيّمها."
+  "en": "The regulator marks a control compliant or non-compliant, with no partial credit. The score is therefore the share of applicable controls marked compliant, after taking out the ones justified as not applicable. A control you have not assessed counts against you until you assess it.",
+  "ar": "الضابط عند الجهة التنظيمية ملتزم أو غير ملتزم بلا درجات جزئية، لذلك تكون النتيجة نسبة الضوابط الملتزمة إلى المنطبقة بعد استبعاد ما برر بأنه غير منطبق، أما ما لم تقيمه فيحسب عليك حتى تقيمه."
  },
  "guide_statuses_title": {
   "en": "Statuses",
@@ -135,7 +135,7 @@
  },
  "status_unassessed": {
   "en": "Not assessed",
-  "ar": "لم يُقيّم"
+  "ar": "لم يقيم"
  },
  "status_compliant": {
   "en": "Compliant",
@@ -151,7 +151,7 @@
  },
  "status_exception": {
   "en": "Exception requested",
-  "ar": "استثناء مطلوب"
+  "ar": "طلب استثناء"
  },
  "status_inherited": {
   "en": "Inherited",
@@ -163,11 +163,11 @@
  },
  "status_exception_desc": {
   "en": "A formal exception request with compensating controls is pending or approved.",
-  "ar": "طلب استثناء رسمي مع ضوابط تعويضية قيد الانتظار أو معتمد."
+  "ar": "قدم طلب استثناء رسمي مع ضوابط تعويضية، وهو قيد النظر أو معتمد."
  },
  "status_inherited_desc": {
-  "en": "Covered by the entity wide programme rather than this application.",
-  "ar": "تغطيه برامج الجهة على مستواها كله لا هذا التطبيق."
+  "en": "Covered by a programme for the whole entity, not by this application.",
+  "ar": "تغطيه برامج الجهة كلها لا هذا التطبيق."
  },
  "cover_title": {
   "en": "Cover page",
@@ -179,11 +179,11 @@
  },
  "cover_desc": {
   "en": "Business description",
-  "ar": "وصف الأعمال"
+  "ar": "وصف العمل"
  },
  "cover_desc_hint": {
-  "en": "What it does, for whom, and which business service depends on it.",
-  "ar": "ما يقوم به ولمن وأي خدمة أعمال تعتمد عليه."
+  "en": "What it does, who it serves and which business service depends on it.",
+  "ar": "ماذا يؤدي ولمن، وأي خدمة تعتمد عليه."
  },
  "cover_owner": {
   "en": "Business owner",
@@ -191,11 +191,11 @@
  },
  "cover_techowner": {
   "en": "Technology owner",
-  "ar": "مالك التقنية"
+  "ar": "المالك التقني"
  },
  "cover_assessor": {
   "en": "Assessor",
-  "ar": "المقيّم"
+  "ar": "القائم بالتقييم"
  },
  "cover_date": {
   "en": "Assessment date",
@@ -203,11 +203,11 @@
  },
  "cover_golive": {
   "en": "Planned go-live",
-  "ar": "موعد الإطلاق المخطط"
+  "ar": "موعد الإطلاق"
  },
  "cover_criticality": {
   "en": "Criticality",
-  "ar": "درجة الحرج"
+  "ar": "درجة الأهمية"
  },
  "crit_high": {
   "en": "High",
@@ -258,20 +258,20 @@
   "ar": "العملاء والموظفون"
  },
  "cover_flags": {
-  "en": "Regulator triggers",
-  "ar": "محفزات الجهة التنظيمية"
+  "en": "What calls for approval",
+  "ar": "ما يستدعي الموافقة"
  },
  "flag_major_change": {
   "en": "This is a major change to core business services or customers",
-  "ar": "هذا تغيير جوهري في الخدمات الأساسية أو للعملاء"
+  "ar": "هذا تغيير جوهري يمس الخدمات الأساسية أو العملاء"
  },
  "flag_significant": {
-  "en": "This is a significant IT third party agreement",
-  "ar": "هذا اتفاق جوهري مع طرف خارجي في تقنية المعلومات"
+  "en": "This is a significant IT agreement with a third party",
+  "ar": "هذه اتفاقية جوهرية في تقنية المعلومات مع جهة خارجية"
  },
  "flag_new_otp": {
   "en": "It introduces a new OTP delivery technology",
-  "ar": "يقدم تقنية جديدة لإيصال كلمة المرور لمرة واحدة"
+  "ar": "فيه تقنية جديدة لإيصال كلمة المرور لمرة واحدة"
  },
  "flag_foreign_branch": {
   "en": "The entity is a branch of a foreign bank",
@@ -281,17 +281,13 @@
   "en": "Coverage",
   "ar": "التغطية"
  },
- "coverage_of": {
-  "en": "of applicable controls compliant",
-  "ar": "من الضوابط المنطبقة ملتزمة"
- },
  "cover_gates": {
-  "en": "Approval gates",
-  "ar": "بوابات الموافقة"
+  "en": "Approvals needed",
+  "ar": "الموافقات المطلوبة"
  },
  "gates_none": {
-  "en": "No regulator approval gate is triggered by the current answers.",
-  "ar": "لا تنطبق أي بوابة موافقة تنظيمية على الإجابات الحالية."
+  "en": "The current answers call for no approval from the regulator.",
+  "ar": "لا تستدعي الإجابات الحالية موافقة من الجهة التنظيمية."
  },
  "cover_signoff": {
   "en": "Sign-off",
@@ -311,35 +307,63 @@
  },
  "profiles_title": {
   "en": "Profiles",
-  "ar": "الأنماط"
+  "ar": "الخصائص"
  },
  "profiles_intro": {
-  "en": "Switch on everything that describes it. Base controls apply regardless.",
-  "ar": "فعّل كل ما ينطبق عليه أما الضوابط الأساسية فتنطبق في كل الأحوال."
+  "en": "Switch on everything that fits. The base controls apply in any case.",
+  "ar": "حدد كل ما ينطبق، أما الضوابط الأساسية فتنطبق في كل الأحوال."
  },
  "controls_title": {
   "en": "Controls",
   "ar": "الضوابط"
  },
+ "tab_crb": {
+  "en": "Cyber",
+  "ar": "السيبرانية"
+ },
+ "tab_orb": {
+  "en": "Operational",
+  "ar": "التشغيلية"
+ },
+ "tab_tprm": {
+  "en": "Third parties",
+  "ar": "الأطراف الخارجية"
+ },
+ "base_crb": {
+  "en": "Cyber resilience",
+  "ar": "المرونة السيبرانية"
+ },
+ "base_orb": {
+  "en": "Operational resilience",
+  "ar": "المرونة التشغيلية"
+ },
+ "base_tprm": {
+  "en": "Third party risk",
+  "ar": "مخاطر الأطراف الخارجية"
+ },
  "search": {
-  "en": "Search by id or text",
-  "ar": "ابحث بالمعرف أو النص"
+  "en": "Search by number or text",
+  "ar": "ابحث بالرقم أو النص"
  },
  "show_inherited": {
   "en": "Show inherited",
-  "ar": "إظهار الموروث"
+  "ar": "إظهار الموروثة"
  },
  "only_gaps": {
   "en": "Only gaps",
   "ar": "الفجوات فقط"
  },
  "include_entity": {
-  "en": "Include entity level controls in the score",
-  "ar": "إدراج ضوابط مستوى الجهة في النتيجة"
+  "en": "Count entity controls in the score",
+  "ar": "احتساب ضوابط الجهة في النتيجة"
  },
  "page": {
   "en": "page",
   "ar": "صفحة"
+ },
+ "page_col": {
+  "en": "Page",
+  "ar": "الصفحة"
  },
  "check": {
   "en": "Check",
@@ -351,7 +375,11 @@
  },
  "evidence_effect": {
   "en": "Effectiveness evidence",
-  "ar": "دليل الفعالية"
+  "ar": "دليل الفاعلية"
+ },
+ "evidence_open": {
+  "en": "Evidence and notes",
+  "ar": "الأدلة والملاحظات"
  },
  "note": {
   "en": "Note",
@@ -360,14 +388,6 @@
  "justification": {
   "en": "Justification",
   "ar": "التبرير"
- },
- "area_summary": {
-  "en": "What the area requires",
-  "ar": "ما يتطلبه المجال"
- },
- "official_text": {
-  "en": "Official text",
-  "ar": "النص الرسمي"
  },
  "base": {
   "en": "base",
@@ -378,8 +398,8 @@
   "ar": "إضافات المعمارية"
  },
  "extensions_note": {
-  "en": "This project's own checks. They are not regulator controls and they are scored separately.",
-  "ar": "ضوابط هذا المشروع نفسه وهي ليست ضوابط الجهة التنظيمية وتُحتسب على حدة."
+  "en": "Checks added by this project. They are not the regulator's controls, and they are scored on their own.",
+  "ar": "ضوابط أضافها هذا المشروع، وهي ليست من ضوابط الجهة التنظيمية ولها نتيجة مستقلة."
  },
  "score_title": {
   "en": "Score",
@@ -391,11 +411,11 @@
  },
  "score_by_baseline": {
   "en": "By baseline",
-  "ar": "حسب الضوابط الأساسية"
+  "ar": "بحسب مجموعة الضوابط"
  },
  "score_by_domain": {
   "en": "By domain",
-  "ar": "حسب المجال"
+  "ar": "بحسب المجال"
  },
  "score_applicable": {
   "en": "Applicable",
@@ -415,7 +435,7 @@
  },
  "export_intro": {
   "en": "Your work stays in this browser until you clear it. Save a file to keep it or to move it to another device.",
-  "ar": "يبقى عملك في هذا المتصفح حتى تمسحه فاحفظ ملفاً للاحتفاظ به أو لنقله إلى جهاز آخر."
+  "ar": "يبقى عملك في هذا المتصفح حتى تمسحه، فاحفظ ملفا إن أردت الاحتفاظ به أو نقله إلى جهاز آخر."
  },
  "save_json": {
   "en": "Save assessment file",
@@ -443,15 +463,15 @@
  },
  "clear_confirm": {
   "en": "Clear every answer in this checklist? Save a file first if you need it.",
-  "ar": "هل تريد مسح كل الإجابات في قائمة التحقق هذه؟ احفظ ملفاً أولاً إن كنت تحتاجه."
+  "ar": "هل تريد مسح كل الإجابات في هذه القائمة؟ احفظ ملفا أولا إن كنت تحتاج إليها."
  },
  "loaded": {
-  "en": "Assessment opened.",
-  "ar": "فُتح التقييم."
+  "en": "The assessment is open.",
+  "ar": "التقييم معروض الآن."
  },
  "load_error": {
   "en": "That file is not an assessment saved by this tool.",
-  "ar": "هذا الملف ليس تقييماً محفوظاً من هذه الأداة."
+  "ar": "هذا الملف ليس تقييما محفوظا من هذه الأداة."
  },
  "saved_local": {
   "en": "Saved in this browser",
@@ -461,53 +481,45 @@
   "en": "Sources",
   "ar": "المصادر"
  },
- "footer_author": {
-  "en": "An open source project by Ali AlEnezi",
-  "ar": "مشروع مفتوح المصدر من علي العنزي"
+ "footer_code": {
+  "en": "Code on GitHub",
+  "ar": "الشيفرة على GitHub"
  },
  "footer_disclaimer": {
-  "en": "Not affiliated with or endorsed by any regulator. The official text is the regulator's publication.",
-  "ar": "غير مرتبط بأي جهة تنظيمية ولا معتمد منها والنص الرسمي هو ما تنشره الجهة التنظيمية."
+  "en": "Independent work by Ali AlEnezi. No regulator has endorsed it, and the official text is the one the regulator publishes.",
+  "ar": "عمل مستقل لعلي العنزي لا تعتمده أي جهة تنظيمية، والنص الرسمي هو ما تنشره الجهة."
  },
  "md_cover_score_note": {
   "en": "Fill in the counts after assessing every applicable row.",
   "ar": "املأ الأعداد بعد تقييم كل صف منطبق."
  },
  "md_profiles_legend": {
-  "en": "Profile legend",
-  "ar": "دليل الأنماط"
+  "en": "What the profile codes mean",
+  "ar": "معاني رموز الخصائص"
  },
  "md_how": {
   "en": "Tick a row only when both the design and the effectiveness evidence exist.",
-  "ar": "لا تضع علامة على الصف إلا عند وجود دليل التصميم ودليل الفعالية معاً."
+  "ar": "لا تضع علامة على الصف إلا بوجود دليل التصميم ودليل الفاعلية معا."
  },
  "see_official": {
-  "en": "Assess against the official control text on the linked page.",
-  "ar": "قيّم وفق نص الضابط الرسمي في الصفحة المرتبطة."
- },
- "controls_count": {
-  "en": "controls",
-  "ar": "ضابطاً"
- },
- "with_checks": {
-  "en": "with control level checks written",
-  "ar": "منها بنص تحقق على مستوى الضابط"
+  "en": "Assess against the official text on the linked page.",
+  "ar": "قيم وفق النص الرسمي للضابط في الصفحة المرتبطة."
  },
  "no_rows": {
-  "en": "No control matches the current filters.",
-  "ar": "لا يوجد ضابط يطابق عوامل التصفية الحالية."
+  "en": "No control matches these filters.",
+  "ar": "لا ضابط يطابق هذه الاختيارات."
  },
  "relates": {
   "en": "Relates to",
   "ar": "يتصل بالضوابط"
  },
  "exported": {
-  "en": "File downloaded.",
-  "ar": "نُزّل الملف."
+  "en": "The file is in your downloads.",
+  "ar": "الملف في مجلد التنزيلات."
  },
  "cleared": {
-  "en": "Assessment cleared.",
-  "ar": "مُسح التقييم."
+  "en": "The assessment is empty now.",
+  "ar": "التقييم فارغ الآن."
  },
  "menu": {
   "en": "Menu",
@@ -520,6 +532,14 @@
  "of_total": {
   "en": "of",
   "ar": "من"
+ },
+ "compliant_line": {
+  "en": "{A} of {B} compliant",
+  "ar": "الملتزم {A} من {B}"
+ },
+ "coverage_line": {
+  "en": "{A} of {B} applicable controls compliant",
+  "ar": "الملتزم {A} من أصل {B} من الضوابط المنطبقة"
  },
  "all": {
   "en": "All",
@@ -555,7 +575,7 @@
  },
  "profiles_col": {
   "en": "Profiles",
-  "ar": "الأنماط"
+  "ar": "الخصائص"
  },
  "status": {
   "en": "Status",
@@ -571,15 +591,15 @@
  },
  "baseline": {
   "en": "Baseline",
-  "ar": "الضوابط الأساسية"
- },
- "compliant_short": {
-  "en": "compliant",
-  "ar": "ملتزمة"
+  "ar": "مجموعة الضوابط"
  },
  "sidebar_label": {
   "en": "Checklist and views",
   "ar": "قائمة التحقق والأقسام"
+ },
+ "lang": {
+  "en": "Language",
+  "ar": "اللغة"
  },
  "views_label": {
   "en": "Views",
@@ -590,12 +610,12 @@
   "ar": "قوائم التحقق للمعمارية الأمنية"
  },
  "version_line": {
-  "en": "Version {V} with {N} controls, {C} of them carrying a control level check.",
-  "ar": "الإصدار {V} ويضم {N} ضابطاً منها {C} بنص تحقق على مستوى الضابط."
+  "en": "Version {V} with {N} controls, each with a check of its own",
+  "ar": "الإصدار {V} وفيه {N} ضابطا، ولكل منها بند تحقق"
  },
  "file_title": {
   "en": "What the file holds",
-  "ar": "ما يحمله الملف"
+  "ar": "ما في الملف"
  },
  "file_name": {
   "en": "File name",
@@ -603,11 +623,11 @@
  },
  "file_assessed": {
   "en": "Controls assessed",
-  "ar": "الضوابط المقيّمة"
+  "ar": "عدد ما قيم من الضوابط"
  },
  "file_profiles": {
   "en": "Profiles on",
-  "ar": "الأنماط المفعلة"
+  "ar": "الخصائص المحددة"
  },
  "file_updated": {
   "en": "Last change",
@@ -615,7 +635,7 @@
  },
  "file_none": {
   "en": "Nothing assessed yet",
-  "ar": "لا شيء مقيّم بعد"
+  "ar": "لم يقيم شيء بعد"
  },
  "file_lists": {
   "en": "Checklist",
