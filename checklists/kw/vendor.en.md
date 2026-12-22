@@ -1716,6 +1716,6 @@ Checks added by this project. They are not the regulator's controls, and they ar
 - [Sadu, the CORF working register by the same author](https://github.com/SiteQ8/Sadu): The verified structure of the three baselines and the Arabic titles and area summaries, reused under the MIT licence.
 - [Miftah, the cryptographic inventory and post quantum readiness tool by the same author](https://github.com/SiteQ8/miftah): Produces the CBOM evidence asked for by the cryptographic inventory check.
 
-The document body holds 199 control areas and 875 controls, while the CBK summary tables state 200 and 876, and the difference is stated here as it is.
+The document body holds 199 control areas and 875 controls, while the figures in the CBK summary tables add up to 200 and 876. The checklists follow the body.
 
 Independent work by Ali AlEnezi. No regulator has endorsed it, and the official text is the one the regulator publishes.
