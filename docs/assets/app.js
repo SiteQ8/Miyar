@@ -236,8 +236,9 @@
   function renderLedger() {
     const j = J();
     const tabs = $('#baseline-tabs');
-    tabs.replaceChildren(el('button', { type: 'button', role: 'tab', 'aria-selected': String(state.baseline === 'all'), text: T('all'), onclick: () => { state.baseline = 'all'; renderLedger(); } }),
-      ...j.baselines.map((b) => el('button', { type: 'button', role: 'tab', 'aria-selected': String(state.baseline === b.id), text: UI['tab_' + b.id] ? T('tab_' + b.id) : N(b), onclick: () => { state.baseline = b.id; renderLedger(); } })));
+    // the tabs are drawn again with the list, so the one just pressed takes the focus back
+    const tab = (id, text) => el('button', { type: 'button', role: 'tab', 'aria-selected': String(state.baseline === id), text, onclick: () => { state.baseline = id; renderLedger(); $('#baseline-tabs [aria-selected=true]').focus(); } });
+    tabs.replaceChildren(tab('all', T('all')), ...j.baselines.map((b) => tab(b.id, UI['tab_' + b.id] ? T('tab_' + b.id) : N(b))));
     const areas = Object.fromEntries(j.areas.map((a) => [a.id, a]));
     const subs = Object.fromEntries(j.subdomains.map((s) => [s.id, s]));
     const doms = Object.fromEntries(j.domains.map((d) => [d.id, d]));

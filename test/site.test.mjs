@@ -38,3 +38,9 @@ test('the app reads and writes browser storage only inside try blocks', () => {
     assert.match(before, /try \{/, `unguarded storage call near ${m.index}`);
   }
 });
+
+test('the keyboard stays on the tab that was just pressed', () => {
+  // the list and its tabs are drawn again, which would throw the focus back to the top of the page
+  const js = readFileSync(join(root, 'docs/assets/app.js'), 'utf8');
+  assert.match(js, /state\.baseline = id; renderLedger\(\); \$\('#baseline-tabs \[aria-selected=true\]'\)\.focus\(\)/);
+});
