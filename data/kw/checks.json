@@ -669,7 +669,7 @@
  },
  "crb:5.5.2.4": {
   "en": "Data loss prevention monitors and blocks unauthorised transmission of sensitive data by email.",
-  "ar": "يراقب نظام منع تسرب البيانات إرسال البيانات الحساسة بالبريد دون تصريح ويحظره."
+  "ar": "يراقب نظام منع تسريب البيانات إرسال البيانات الحساسة بالبريد دون تصريح ويحظره."
  },
  "crb:5.6.1.1": {
   "en": "An access management policy is approved and reviewed at least annually.",
@@ -677,11 +677,11 @@
  },
  "crb:5.6.1.2": {
   "en": "The policy covers registration, modification and revocation for regular and privileged users, reviews and segregation of duties.",
-  "ar": "تغطي السياسة تسجيل المستخدمين العاديين وأصحاب الصلاحيات الحساسة وتعديلهم وإلغاءهم، والمراجعات وفصل المهام."
+  "ar": "تغطي السياسة تسجيل المستخدمين العاديين وأصحاب الصلاحيات الحساسة وتعديلهم وإلغاءهم، والمراجعات والفصل بين المهام."
  },
  "crb:5.6.1.3": {
   "en": "An authorisation process governs access to this system and every allocated privilege is recorded.",
-  "ar": "يخضع الوصول إلى هذا النظام لعملية تصريح، وكل صلاحية ممنوحة مسجلة."
+  "ar": "يخضع الوصول إلى هذا النظام لعملية لمنح الصلاحيات، وكل صلاحية ممنوحة مسجلة."
  },
  "crb:5.6.1.4": {
   "en": "Access and privileges are granted strictly on need to know and least privilege.",
@@ -693,7 +693,7 @@
  },
  "crb:5.6.1.6": {
   "en": "Segregation of duties is enforced in registering, modifying and revoking users.",
-  "ar": "يفرض فصل المهام في تسجيل المستخدمين وتعديلهم وإلغائهم."
+  "ar": "يفرض الفصل بين المهام في تسجيل المستخدمين وتعديلهم وإلغائهم."
  },
  "crb:5.6.1.7": {
   "en": "Every user, system, service and application has a unique identifier following the naming standard.",
@@ -797,7 +797,7 @@
  },
  "crb:5.6.3.4": {
   "en": "Multi-factor authentication such as OTP, tokens, certificates or biometrics protects the accounts the policy requires.",
-  "ar": "تحمي المصادقة متعددة العوامل الحسابات التي تطلبها السياسة، ومن عواملها OTP والرموز والشهادات والقياسات الحيوية."
+  "ar": "تحمي المصادقة متعددة العوامل الحسابات التي تطلبها السياسة، ومن عواملها كلمة المرور لمرة واحدة والرموز والشهادات والقياسات الحيوية."
  },
  "crb:5.6.3.5": {
   "en": "All default, vendor-supplied and documented passwords including service accounts were changed before deployment.",
@@ -865,7 +865,7 @@
  },
  "crb:5.8.1.8": {
   "en": "Access to production, testing and development environments is separated to enforce segregation of duties.",
-  "ar": "الوصول إلى بيئات الإنتاج والاختبار والتطوير مفصول تطبيقا لفصل المهام."
+  "ar": "الوصول إلى بيئات الإنتاج والاختبار والتطوير مفصول تطبيقا للفصل بين المهام."
  },
  "crb:5.8.1.9": {
   "en": "Access to source code is restricted, monitored and logged, and acquired software has source access terms agreed.",
@@ -897,51 +897,51 @@
  },
  "crb:5.8.3.1": {
   "en": "APIs follow secure design practices such as the OWASP API Security Top 10.",
-  "ar": "تتبع الواجهات البرمجية ممارسات التصميم الآمن مثل OWASP API Security Top 10."
+  "ar": "تتبع واجهات البرمجة ممارسات التصميم الآمن مثل OWASP API Security Top 10."
  },
  "crb:5.8.3.2": {
   "en": "An inventory of the APIs this system exposes and consumes is maintained.",
-  "ar": "يوجد جرد محدث للواجهات البرمجية التي يتيحها هذا النظام والتي يستخدمها."
+  "ar": "يوجد جرد محدث لواجهات البرمجة التي يتيحها هذا النظام والتي يستخدمها."
  },
  "crb:5.8.3.3": {
   "en": "APIs enforce strong authentication such as OAuth 2.0 or mTLS and role-based access control.",
-  "ar": "تفرض الواجهات البرمجية مصادقة قوية مثل OAuth 2.0 أو TLS المتبادل، وتحكما في الوصول بحسب الأدوار."
+  "ar": "تفرض واجهات البرمجة مصادقة قوية مثل OAuth 2.0 أو TLS المتبادل، وتحكما في الوصول بحسب الأدوار."
  },
  "crb:5.8.3.4": {
   "en": "All API inputs are validated and outputs encoded to prevent injection.",
-  "ar": "تفحص كل مدخلات الواجهات البرمجية، وترمز مخرجاتها لمنع الحقن."
+  "ar": "تفحص كل مدخلات واجهات البرمجة، وترمز مخرجاتها لمنع الحقن."
  },
  "crb:5.8.3.5": {
   "en": "Rate limiting and throttling protect the APIs against denial of service and abuse.",
-  "ar": "يحمي تحديد عدد الطلبات وتقييدها الواجهات البرمجية من حجب الخدمة وإساءة الاستخدام."
+  "ar": "يحمي تحديد عدد الطلبات وتقييدها واجهات البرمجة من حجب الخدمة وإساءة الاستخدام."
  },
  "crb:5.8.3.6": {
   "en": "API traffic is encrypted with industry-standard algorithms.",
-  "ar": "حركة الواجهات البرمجية مشفرة بخوارزميات قياسية متعارف عليها."
+  "ar": "حركة واجهات البرمجة مشفرة بخوارزميات قياسية متعارف عليها."
  },
  "crb:5.8.3.7": {
   "en": "APIs are registered on a gateway that enforces policy, manages traffic and monitors usage.",
-  "ar": "الواجهات البرمجية مسجلة على بوابة تفرض السياسة وتدير الحركة وتراقب الاستخدام."
+  "ar": "واجهات البرمجة مسجلة على بوابة تفرض السياسة وتدير الحركة وتراقب الاستخدام."
  },
  "crb:5.8.3.8": {
   "en": "APIs are security tested periodically and after major change.",
-  "ar": "تختبر الواجهات البرمجية أمنيا دوريا وبعد كل تغيير جوهري."
+  "ar": "تختبر واجهات البرمجة أمنيا دوريا وبعد كل تغيير جوهري."
  },
  "crb:5.8.3.9": {
   "en": "API activity including authentication attempts, data access and errors is logged and monitored for anomalies.",
-  "ar": "نشاط الواجهات البرمجية من محاولات المصادقة والوصول إلى البيانات والأخطاء مسجل، ويراقب لكشف غير المعتاد."
+  "ar": "نشاط واجهات البرمجة من محاولات المصادقة والوصول إلى البيانات والأخطاء مسجل، ويراقب لكشف غير المعتاد."
  },
  "crb:5.8.3.10": {
   "en": "An API lifecycle process covers secure deprecation and retirement.",
-  "ar": "توجد عملية لدورة حياة الواجهات البرمجية تغطي الإيقاف التدريجي الآمن والإخراج من الخدمة."
+  "ar": "توجد عملية لدورة حياة واجهات البرمجة تغطي الإيقاف التدريجي الآمن والإخراج من الخدمة."
  },
  "crb:5.8.3.11": {
   "en": "API errors never expose stack traces, database errors or other sensitive detail.",
-  "ar": "لا تكشف أخطاء الواجهات البرمجية أبدا مسار التنفيذ أو أخطاء قواعد البيانات أو أي تفاصيل حساسة."
+  "ar": "لا تكشف أخطاء واجهات البرمجة أبدا مسار التنفيذ أو أخطاء قواعد البيانات أو أي تفاصيل حساسة."
  },
  "crb:5.8.3.12": {
   "en": "Third-party APIs consumed by this system are assessed for security posture and contractual compliance.",
-  "ar": "الواجهات البرمجية الخارجية التي يستخدمها هذا النظام مقيمة من حيث وضعها الأمني والتزامها التعاقدي."
+  "ar": "واجهات البرمجة الخارجية التي يستخدمها هذا النظام مقيمة من حيث وضعها الأمني والتزامها التعاقدي."
  },
  "crb:5.9.1.1": {
   "en": "A change and release management process is approved, implemented, monitored and reviewed annually.",
@@ -1073,7 +1073,7 @@
  },
  "crb:5.12.1.5": {
   "en": "Security events feed a SIEM that correlates and alerts.",
-  "ar": "تصل الأحداث الأمنية إلى نظام SIEM يربط بينها وينبه عليها."
+  "ar": "تصل الأحداث الأمنية إلى نظام إدارة المعلومات والأحداث الأمنية، فيربط بينها وينبه عليها."
  },
  "crb:5.12.1.6": {
   "en": "Automated tooling categorises and prioritises incidents by severity.",
@@ -1257,7 +1257,7 @@
  },
  "crb:5.14.1.7": {
   "en": "Restricted areas are monitored by CCTV in line with Law No 61 of 2015.",
-  "ar": "المناطق المقيدة مراقبة بكاميرات CCTV وفق القانون رقم 61 لسنة 2015."
+  "ar": "تغطي كاميرات المراقبة المناطق المقيدة وفق القانون رقم 61 لسنة 2015."
  },
  "crb:5.14.1.8": {
   "en": "Environmental factors were built into the facility design and its IT-enabled environmental systems are secured.",
@@ -1797,7 +1797,7 @@
  },
  "crb:8.3.2.4": {
   "en": "Open banking APIs are developed and maintained with strong authentication, authorisation and encryption.",
-  "ar": "تبنى واجهات الخدمات المصرفية المفتوحة وتصان بمصادقة وتصريح وتشفير قوي."
+  "ar": "تبنى واجهات الخدمات المصرفية المفتوحة وتصان بوسائل قوية للمصادقة والتحقق من الصلاحيات والتشفير."
  },
  "crb:8.3.2.5": {
   "en": "Real-time monitoring of the APIs detects unauthorised access and unusual activity.",
@@ -1853,7 +1853,7 @@
  },
  "crb:8.4.1.3": {
   "en": "PIN generation uses strong cryptography so only the intended recipient can access it.",
-  "ar": "يولد رقم PIN بتشفير قوي، فلا يصل إليه إلا المستلم المقصود."
+  "ar": "يولد الرقم السري بتشفير قوي، فلا يصل إليه إلا المستلم المقصود."
  },
  "crb:8.4.1.4": {
   "en": "Cardholder data is tokenised or encrypted at rest and in transit.",
@@ -1873,15 +1873,15 @@
  },
  "crb:8.5.2.1": {
   "en": "Transactions are authenticated with a card or token together with a PIN or biometric factor.",
-  "ar": "يصادق على كل معاملة ببطاقة أو رمز مع رقم PIN أو عامل حيوي."
+  "ar": "يصادق على كل معاملة ببطاقة أو رمز مع الرقم السري أو عامل حيوي."
  },
  "crb:8.5.2.2": {
   "en": "Card processing, PIN generation and delivery are separated between different people.",
-  "ar": "معالجة البطاقات وتوليد رقم PIN وتسليمهما موزعة على أشخاص مختلفين."
+  "ar": "معالجة البطاقات وتوليد الرقم السري وتسليمهما موزعة على أشخاص مختلفين."
  },
  "crb:8.5.2.3": {
   "en": "The card is blocked after 3 wrong PIN attempts and the customer is notified promptly.",
-  "ar": "تحظر البطاقة بعد 3 محاولات خاطئة لرقم PIN، ويشعر العميل فورا."
+  "ar": "تحظر البطاقة بعد 3 محاولات خاطئة للرقم السري، ويشعر العميل فورا."
  },
  "crb:8.6.1.1": {
   "en": "A risk assessment of NFC, QR and other contactless technologies drove the controls in place.",
@@ -2441,7 +2441,7 @@
  },
  "orb:6.4.2.1": {
   "en": "An IT disaster recovery plan covers the restoration of this system and its infrastructure.",
-  "ar": "تغطي خطة التعافي من الكوارث التقنية استعادة هذا النظام وبنيته التحتية."
+  "ar": "تغطي خطة التعافي من الكوارث لتقنية المعلومات استعادة هذا النظام وبنيته التحتية."
  },
  "orb:6.4.2.2": {
   "en": "The plan defines the response team, roles, activation, recovery steps, priorities and contacts.",
@@ -3025,7 +3025,7 @@
  },
  "tprm:8.1.2.7": {
   "en": "SaaS platforms integrate with SIEM or CASB tooling with notifications for critical activity.",
-  "ar": "منصات SaaS مربوطة بأدوات SIEM أو CASB، وترسل إشعارات بالنشاط الحرج."
+  "ar": "منصات البرمجيات كخدمة مربوطة بنظام إدارة المعلومات والأحداث الأمنية أو بوسيط أمن الوصول السحابي، وترسل إشعارات بالنشاط الحرج."
  },
  "tprm:8.1.2.8": {
   "en": "Secure anonymous channels let employees and third parties report suspected incidents.",
@@ -3144,7 +3144,7 @@
   "ar": "النسخ الاحتياطية واللقطات التي تحوي بيانات شخصية مشفرة أثناء التخزين."
  },
  "tprm:9.1.1.10": {
-  "en": "Standardised approved algorithms such as AES-256 are used, with a post-quantum roadmap for interim examples such as RSA 2048.",
+  "en": "Standardised approved algorithms such as AES-256 are used, with a post quantum roadmap for interim examples such as RSA 2048.",
   "ar": "تستخدم خوارزميات معتمدة وموحدة مثل AES-256، ولما هو مؤقت منها مثل RSA 2048 خارطة طريق للانتقال إلى التشفير المقاوم للحوسبة الكمية."
  },
  "tprm:9.1.1.11": {
@@ -3301,7 +3301,7 @@
  },
  "tprm:12.1.2.2": {
   "en": "Cloud storage is configured with encryption, access control, logging and data residency compliance.",
-  "ar": "تشمل إعدادات التخزين السحابي التشفير والتحكم في الوصول وتسجيل الأحداث والالتزام بموقع البيانات."
+  "ar": "تشمل إعدادات التخزين السحابي التشفير والتحكم في الوصول وتسجيل الأحداث والالتزام بتوطين البيانات."
  },
  "tprm:12.1.2.3": {
   "en": "Network segmentation isolates critical storage from general corporate networks.",
@@ -3353,7 +3353,7 @@
  },
  "tprm:12.3.1.3": {
   "en": "Storage systems have fault tolerance such as failover and replication.",
-  "ar": "تتحمل أنظمة التخزين الأعطال بوسائل مثل الانتقال إلى البديل والنسخ المتماثل."
+  "ar": "تتحمل أنظمة التخزين الأعطال بوسائل مثل التحويل التلقائي والنسخ المتماثل."
  },
  "tprm:12.3.1.4": {
   "en": "Time-bound objectives for restoring data access are defined and monitored.",
@@ -3449,7 +3449,7 @@
  },
  "tprm:14.1.1.3": {
   "en": "The service model in use, SaaS, PaaS or IaaS, is documented.",
-  "ar": "نموذج الخدمة المستخدم من SaaS أو PaaS أو IaaS موثق."
+  "ar": "نموذج الخدمة المستخدم موثق، أي البرمجيات كخدمة أو المنصة كخدمة أو البنية التحتية كخدمة."
  },
  "tprm:14.1.1.4": {
   "en": "Legal and regulatory requirements for the cloud use are identified, especially for data outside Kuwait.",

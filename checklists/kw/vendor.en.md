@@ -685,7 +685,7 @@ Blockchain deployments secure the network and consensus, review smart contracts 
 
 **7.1.4 Other Emerging Technologies (Quantum Computing, 5G, etc.) Security** (page 269)
 
-The entity tracks threats from quantum computing, 5G and similar advances, assesses cryptographic readiness for a post-quantum world and plans transitions.
+The entity tracks threats from quantum computing, 5G and similar advances, assesses cryptographic readiness for a post quantum world and plans transitions.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1393,7 +1393,7 @@ Third parties run an encryption policy that covers centralised key management, s
 | 9.1.1.7 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | pii | Tokenisation or pseudonymisation reduces the identifiability of personal data where appropriate. | [ ] | |
 | 9.1.1.8 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | base | Approved masking tools redact or substitute sensitive fields consistently. | [ ] | |
 | 9.1.1.9 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | pii | Backups and snapshots containing personal data are encrypted at rest. | [ ] | |
-| 9.1.1.10 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | base | Standardised approved algorithms such as AES-256 are used, with a post-quantum roadmap for interim examples such as RSA 2048. | [ ] | |
+| 9.1.1.10 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | base | Standardised approved algorithms such as AES-256 are used, with a post quantum roadmap for interim examples such as RSA 2048. | [ ] | |
 | 9.1.1.11 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | pii | Access to encrypted personal data is limited to authorised staff and decryption activity is monitored. | [ ] | |
 | 9.1.1.12 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | base | Encryption implementation is reviewed regularly against the policy to detect deviations. | [ ] | |
 
@@ -1694,14 +1694,14 @@ Resource planning and availability ensure services delivered through affiliates 
 
 Checks added by this project. They are not the regulator's controls, and they are scored on their own.
 
-### Post-quantum readiness and crypto agility
+### Post quantum readiness and crypto agility
 
 - [ ] **ARCH-CRYPTO-1** (base): A cryptographic inventory of the application exists and is current: algorithms, key lengths, protocols, certificates, libraries and where each is used, in CBOM form. Relates to 5.7.1.3, 7.1.4.2.
 - [ ] **ARCH-CRYPTO-2** (base): Every use of a quantum-vulnerable algorithm that protects long-lived confidential data has a named migration date, because such data can be harvested now and decrypted later. Relates to 7.1.4.1, 7.1.4.3.
 - [ ] **ARCH-CRYPTO-3** (base): The design is crypto-agile: algorithms, key sizes and libraries are configuration, and a swap does not require redesign or a data migration. Relates to 7.1.4.1.
-- [ ] **ARCH-CRYPTO-4** (base): Transport endpoints support hybrid or post-quantum key exchange where the platform allows it, and the remaining endpoints carry a dated plan. Relates to 7.1.4.1, 5.8.3.6.
-- [ ] **ARCH-CRYPTO-6** (base): Post-quantum algorithms were tested in a test environment for compatibility and performance and the results are recorded before production use. Relates to 7.1.4.4.
-- [ ] **ARCH-CRYPTO-7** (base): Every vendor and third-party component provides a post-quantum roadmap, and contract examples such as RSA 2048 are treated as interim minimums. Relates to 7.1.4.3, 9.1.1.10.
+- [ ] **ARCH-CRYPTO-4** (base): Transport endpoints support hybrid or post quantum key exchange where the platform allows it, and the remaining endpoints carry a dated plan. Relates to 7.1.4.1, 5.8.3.6.
+- [ ] **ARCH-CRYPTO-6** (base): Post quantum algorithms were tested in a test environment for compatibility and performance and the results are recorded before production use. Relates to 7.1.4.4.
+- [ ] **ARCH-CRYPTO-7** (base): Every vendor and third-party component provides a post quantum roadmap, and contract examples such as RSA 2048 are treated as interim minimums. Relates to 7.1.4.3, 9.1.1.10.
 
 ### AI application safety
 
@@ -1714,7 +1714,7 @@ Checks added by this project. They are not the regulator's controls, and they ar
 
 - [CBK Cyber and Operational Resilience Framework, Version 1.0, issued 3 December 2025](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf): Every control identifier, structural title and page number. The control text itself stays in the CBK document and each row links to its page.
 - [Sadu, the CORF working register by the same author](https://github.com/SiteQ8/Sadu): The verified structure of the three baselines and the Arabic titles and area summaries, reused under the MIT licence.
-- [Miftah, the cryptographic inventory and post-quantum readiness tool by the same author](https://github.com/SiteQ8/miftah): Produces the CBOM evidence asked for by the cryptographic inventory check.
+- [Miftah, the cryptographic inventory and post quantum readiness tool by the same author](https://github.com/SiteQ8/miftah): Produces the CBOM evidence asked for by the cryptographic inventory check.
 
 The document body holds 199 control areas and 875 controls, while the CBK summary tables state 200 and 876, and the difference is stated here as it is.
 

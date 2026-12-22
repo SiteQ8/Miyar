@@ -538,7 +538,7 @@
   "crb:5.6.1": {
    "title_ar": "إدارة الهويات والتحكم في الوصول",
    "summary_en": "An access management policy covering the full identity lifecycle, least privilege, role-based access, privileged account control, segregation of duties and periodic access reviews.",
-   "summary_ar": "تشمل سياسة إدارة الوصول دورة حياة الهوية كاملة والحد الأدنى من الصلاحيات والوصول بحسب الدور وضبط الحسابات ذات الصلاحيات الحساسة وفصل المهام والمراجعة الدورية للصلاحيات."
+   "summary_ar": "تشمل سياسة إدارة الوصول دورة حياة الهوية كاملة والحد الأدنى من الصلاحيات والوصول بحسب الدور وضبط الحسابات ذات الصلاحيات الحساسة والفصل بين المهام والمراجعة الدورية للصلاحيات."
   },
   "crb:5.6.2": {
    "title_ar": "إدارة الوصول عن بعد",
@@ -568,7 +568,7 @@
   "crb:5.8.3": {
    "title_ar": "أمن واجهات برمجة التطبيقات",
    "summary_en": "APIs follow secure coding practices, are inventoried, authenticated, authorised, rate limited, monitored and tested, with sensitive data protected in transit and at rest.",
-   "summary_ar": "تبنى واجهات API وفق البرمجة الآمنة وتحصر، ولا تستدعى إلا بمصادقة وصلاحية وبمعدل محدد، وتراقب وتختبر، وتحمى البيانات الحساسة أثناء النقل والتخزين."
+   "summary_ar": "تراعى البرمجة الآمنة في بناء واجهات البرمجة، وتحصر هذه الواجهات ولا تستدعى إلا بمصادقة وصلاحية وبمعدل محدد، وتراقب وتختبر، وتحمى البيانات الحساسة أثناء النقل والتخزين."
   },
   "crb:5.9.1": {
    "title_ar": "عملية إدارة التغيير والإصدار",
@@ -583,7 +583,7 @@
   "crb:5.11.1": {
    "title_ar": "حماية البيانات",
    "summary_en": "A data protection policy and procedures for identifying and protecting important data, covering processing, storage, retention, disposal, encryption and leakage prevention.",
-   "summary_ar": "تبين سياسة حماية البيانات وإجراءاتها كيف تعرف البيانات المهمة وتحمى، وتشمل المعالجة والتخزين والاحتفاظ والتخلص والتشفير ومنع التسرب."
+   "summary_ar": "تبين سياسة حماية البيانات وإجراءاتها كيف تعرف البيانات المهمة وتحمى، وتشمل المعالجة والتخزين والاحتفاظ والتخلص والتشفير ومنع التسريب."
   },
   "crb:5.11.2": {
    "title_ar": "خصوصية البيانات",
@@ -672,13 +672,13 @@
   },
   "crb:7.1.4": {
    "title_ar": "أمن التقنيات الناشئة الأخرى",
-   "summary_en": "The entity tracks threats from quantum computing, 5G and similar advances, assesses cryptographic readiness for a post-quantum world and plans transitions.",
+   "summary_en": "The entity tracks threats from quantum computing, 5G and similar advances, assesses cryptographic readiness for a post quantum world and plans transitions.",
    "summary_ar": "تتابع الجهة تهديدات الحوسبة الكمية وشبكات 5G وما يشبهها من تقنيات، وتقيم جاهزية التشفير لما بعد الحوسبة الكمية، وتخطط للانتقال."
   },
   "crb:7.2.1": {
    "title_ar": "حوكمة الحوسبة السحابية",
    "summary_en": "A cloud security policy defining permitted services, shared responsibility, data residency, classification limits and the governance of cloud use.",
-   "summary_ar": "تحدد سياسة أمن السحابة الخدمات المسموح بها والمسؤولية المشتركة وموقع البيانات وحدود التصنيف وحوكمة استخدام السحابة."
+   "summary_ar": "تحدد سياسة أمن السحابة الخدمات المسموح بها والمسؤولية المشتركة وتوطين البيانات وحدود التصنيف وحوكمة استخدام السحابة."
   },
   "crb:7.2.2": {
    "title_ar": "إدارة مخاطر الحوسبة السحابية",
@@ -733,7 +733,7 @@
   "crb:8.3.2": {
    "title_ar": "أمن الخدمات المصرفية المفتوحة",
    "summary_en": "Open banking restricts third-party providers through strong access control, shares only essential customer data with explicit consent and secures and monitors the APIs.",
-   "summary_ar": "يقيد وصول المزودين الخارجيين في الخدمات المصرفية المفتوحة بضوابط قوية، ولا يشارك من بيانات العميل إلا الضروري وبموافقته الصريحة، وتؤمن واجهات API وتراقب."
+   "summary_ar": "يقيد وصول المزودين الخارجيين في الخدمات المصرفية المفتوحة بضوابط قوية، ولا يشارك من بيانات العميل إلا الضروري وبموافقته الصريحة، وتؤمن واجهات البرمجة وتراقب."
   },
   "crb:8.3.3": {
    "title_ar": "أمن المحافظ الرقمية",
@@ -788,7 +788,7 @@
   "crb:9.2.2": {
    "title_ar": "الاستجابة للأزمات والتواصل",
    "summary_en": "Tools and threat feeds support crisis response, emergency notification reaches staff and stakeholders quickly and communication with CBK, customers and media is coordinated.",
-   "summary_ar": "تعين الأدوات ومصادر معلومات التهديدات على الاستجابة للأزمات، ويصل الإشعار الطارئ بسرعة إلى الموظفين والمعنيين، وينسق التواصل مع بنك الكويت المركزي والعملاء والإعلام."
+   "summary_ar": "تعين الأدوات ومصادر استخبارات التهديدات على الاستجابة للأزمات، ويصل الإشعار الطارئ بسرعة إلى الموظفين والمعنيين، وينسق التواصل مع بنك الكويت المركزي والعملاء والإعلام."
   },
   "crb:9.2.3": {
    "title_ar": "التدريب والاختبار والتحسين المستمر",

@@ -31,7 +31,7 @@ All 875 controls of the three CORF baselines (cyber resilience, operational resi
 - **Profiles.** 18 switches in each checklist, such as payments, personal data, AI or a vendor with subcontractors. A control tied to a profile appears only when that profile is on.
 - **Status.** Compliant, non-compliant, not applicable with a written justification, or an exception requested. There is no partial credit, as in the assessment toolkit of the framework.
 - **Approvals.** Ten points where the framework asks for an approval of the central bank or a formal request. They show on the cover page when your answers call for them.
-- **Architecture extensions.** 17 checks this project adds on post-quantum readiness, design documents and AI applications. They are not controls of the central bank and have a score of their own.
+- **Architecture extensions.** 17 checks this project adds on post quantum readiness, design documents and AI applications. They are not controls of the central bank and have a score of their own.
 
 ![The controls in English, each with its page in the official document and its status](media/controls-en.png)
 
@@ -93,7 +93,7 @@ Its information is used to update his textbook, [Cybersecurity in the Gulf](http
 - The difference between evidence of design and evidence that it works, with room for both beside every control (chapter 5, Principles of Security Engineering and Risk)
 - A full security review of one application, from the cover page to the sign-off (chapter 11, Security Architecture in Practice)
 - What to ask a vendor before the contract, during it and when it ends (chapter 11, Security Architecture in Practice)
-- Eight checks for the move to post-quantum cryptography, from the inventory to the signatures that must last for years (chapter 13, Post Quantum Migration)
+- Eight checks for the move to post quantum cryptography, from the inventory to the signatures that must last for years (chapter 13, Post Quantum Migration)
 
 The [About page](https://miyar.3li.info/about/en/) shows where each of these lands in the book.
 
@@ -107,7 +107,7 @@ The [About page](https://miyar.3li.info/about/en/) shows where each of these lan
 
 معيار قوائم تحقق بالعربية والإنجليزية، يقيم بها مهندس المعمارية الأمنية تطبيقا واحدا أو موردا واحدا وفق ضوابط بنك الكويت المركزي، ثم يخرج بصفحة غلاف تعرض على من يعتمدها.
 
-أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
