@@ -180,8 +180,8 @@
   "ar": "ترفع نتائج التقييم إلى مالكي مخاطر الأعمال والتقنية، ويتفق معهم عليها."
  },
  "crb:4.2.2.6": {
-  "en": "The assessment is repeated annually and on new products, technologies, significant change, incidents or new third party agreements.",
-  "ar": "يعاد التقييم سنويا، ويعاد عند إدخال منتج أو تقنية جديدة أو وقوع تغيير جوهري أو حادث أو إبرام اتفاقية جديدة مع جهة خارجية."
+  "en": "The assessment is repeated annually and on new products, technologies, significant change, incidents or new third-party agreements.",
+  "ar": "يعاد التقييم سنويا، ويعاد عند إدخال منتج أو تقنية جديدة أو وقوع تغيير جوهري أو حادثة أو إبرام اتفاقية جديدة مع طرف خارجي."
  },
  "crb:4.2.3.1": {
   "en": "Every register entry for this system has a treatment plan that addresses it.",
@@ -252,11 +252,11 @@
   "ar": "تدقق مجالات المخاطر في الإطار بانتظام بحسب درجة المخاطر وبوتيرة محددة."
  },
  "crb:4.4.3.1": {
-  "en": "Compliance audits against the CORF are performed by an independent and competent third party auditor approved by CBK.",
+  "en": "Compliance audits against the CORF are performed by an independent and competent third-party auditor approved by CBK.",
   "ar": "يجري تدقيق الالتزام بإطار CORF مدقق خارجي مستقل وكفء معتمد من بنك الكويت المركزي."
  },
  "crb:4.4.3.2": {
-  "en": "The third party auditors hold relevant certifications and have no conflict of interest.",
+  "en": "The third-party auditors hold relevant certifications and have no conflict of interest.",
   "ar": "يحمل المدققون الخارجيون شهادات ذات صلة، وليس لديهم تضارب في المصالح."
  },
  "crb:4.4.4.1": {
@@ -272,7 +272,7 @@
   "ar": "يستكمل المسح الأمني للمرشح قبل تعيينه وفق القانون والمتطلبات الداخلية."
  },
  "crb:4.5.1.2": {
-  "en": "Confidentiality or non disclosure agreements are signed by employees, contractors and vendor staff before onboarding.",
+  "en": "Confidentiality or non-disclosure agreements are signed by employees, contractors and vendor staff before onboarding.",
   "ar": "يوقع الموظفون والمتعاقدون وموظفو الموردين اتفاقيات سرية أو عدم إفصاح قبل بدء العمل."
  },
  "crb:4.5.1.3": {
@@ -296,7 +296,7 @@
   "ar": "يجري التدريب التوعوي عند التعيين وسنويا على الأقل، ويغطي السياسات والتهديدات وواجب الإبلاغ."
  },
  "crb:4.5.2.3": {
-  "en": "Role based training runs at least annually for the people who build, run or administer this system.",
+  "en": "Role-based training runs at least annually for the people who build, run or administer this system.",
   "ar": "يجري تدريب بحسب الدور سنويا على الأقل لمن يبني هذا النظام أو يشغله أو يديره."
  },
  "crb:4.5.2.4": {
@@ -348,7 +348,7 @@
   "ar": "توجد استراتيجيات للاحتفاظ بموظفي الأمن السيبراني."
  },
  "crb:4.5.3.6": {
-  "en": "Cross training and rotation broaden expertise and remove single person dependencies.",
+  "en": "Cross-training and rotation broaden expertise and remove single-person dependencies.",
   "ar": "يوسع التدريب المتبادل وتناوب المهام خبرة الفريق، فلا يعتمد العمل على شخص واحد."
  },
  "crb:4.5.3.7": {
@@ -364,7 +364,7 @@
   "ar": "تراجع برامج إدارة الكفاءات مراجعة شاملة كل سنة."
  },
  "crb:4.5.3.10": {
-  "en": "Staff have access to learning platforms, conferences and knowledge sharing forums.",
+  "en": "Staff have access to learning platforms, conferences and knowledge-sharing forums.",
   "ar": "تتاح للموظفين منصات التعلم والمؤتمرات ومنتديات تبادل المعرفة."
  },
  "crb:5.1.1.1": {
@@ -380,7 +380,7 @@
   "ar": "تحمي المعمارية السرية والسلامة والتوافر بدفاع متعدد الطبقات وبالحد الأدنى من الصلاحيات والفصل والمرونة."
  },
  "crb:5.1.3.1": {
-  "en": "The architecture follows zero trust and secure by design principles in every environment it spans.",
+  "en": "The architecture follows zero trust and secure-by-design principles in every environment it spans.",
   "ar": "تتبع المعمارية مبادئ انعدام الثقة والأمن بالتصميم في كل بيئة تمتد إليها."
  },
  "crb:5.2.1.1": {
@@ -408,7 +408,7 @@
   "ar": "كل مكون من هذا النظام مسجل في جرد أصول الجهة."
  },
  "crb:5.2.2.2": {
-  "en": "The inventory record carries name, description, owner, custodian, classification and end of life or end of support dates.",
+  "en": "The inventory record carries name, description, owner, custodian, classification and end-of-life or end-of-support dates.",
   "ar": "في قيد الجرد الاسم والوصف والمالك والقائم على الأصل والتصنيف وتاريخ انتهاء العمر أو الدعم."
  },
  "crb:5.2.2.3": {
@@ -509,7 +509,7 @@
  },
  "crb:5.3.2.5": {
   "en": "Every external connection into the internal network is authenticated and encrypted.",
-  "ar": "كل اتصال خارجي إلى الشبكة الداخلية موثق ومشفر."
+  "ar": "كل اتصال خارجي إلى الشبكة الداخلية مصادق عليه ومشفر."
  },
  "crb:5.3.2.6": {
   "en": "Network device logging captures configuration changes and security events.",
@@ -568,7 +568,7 @@
   "ar": "تمنع الأجهزة المفقودة أو التي كسرت حمايتها من الوصول إلى موارد الجهة."
  },
  "crb:5.4.1.8": {
-  "en": "Entity owned devices of leavers are returned and wiped promptly.",
+  "en": "Entity-owned devices of leavers are returned and wiped promptly.",
   "ar": "يعيد المغادرون أجهزة الجهة، وتمسح بياناتها فورا."
  },
  "crb:5.4.1.9": {
@@ -580,7 +580,7 @@
   "ar": "يعاد ضبط الجهاز وفق معايير الإعداد قبل تسليمه إلى مستخدم جديد."
  },
  "crb:5.4.1.11": {
-  "en": "Only pre approved applications and authorised users can reach important records on portable devices.",
+  "en": "Only pre-approved applications and authorised users can reach important records on portable devices.",
   "ar": "لا يصل إلى السجلات المهمة على الأجهزة المحمولة إلا التطبيقات المعتمدة مسبقا والمستخدمون المصرح لهم."
  },
  "crb:5.4.1.12": {
@@ -588,7 +588,7 @@
   "ar": "لكل موظف حد أقصى من الأجهزة محدد وفق حاجة العمل."
  },
  "crb:5.4.1.13": {
-  "en": "Connected portable devices use full disk encryption.",
+  "en": "Connected portable devices use full-disk encryption.",
   "ar": "أقراص الأجهزة المحمولة المتصلة مشفرة بالكامل."
  },
  "crb:5.4.1.14": {
@@ -604,7 +604,7 @@
   "ar": "تتابع منصة مركزية لإدارة الأجهزة المحمولة استخدام كل الأجهزة وإعداداتها والتزامها."
  },
  "crb:5.4.1.17": {
-  "en": "Employee owned devices are governed by device management controls that enforce the policies.",
+  "en": "Employee-owned devices are governed by device management controls that enforce the policies.",
   "ar": "تخضع أجهزة الموظفين الشخصية لضوابط إدارة الأجهزة التي تفرض السياسات."
  },
  "crb:5.4.1.18": {
@@ -612,7 +612,7 @@
   "ar": "برنامج حماية نقاط النهاية من البرمجيات الخبيثة مثبت على كل الأجهزة المحمولة."
  },
  "crb:5.4.1.19": {
-  "en": "Personal firewalls run on all end user platforms with rules aligned to the network policy.",
+  "en": "Personal firewalls run on all end-user platforms with rules aligned to the network policy.",
   "ar": "تعمل جدران الحماية الشخصية على كل منصات المستخدمين بقواعد متوافقة مع سياسة الشبكة."
  },
  "crb:5.4.2.1": {
@@ -660,8 +660,8 @@
   "ar": "البريد الذي يرسله هذا النظام إلى العملاء أو الموظفين محمي بتوقيع رقمي أو تشفير متى كانت السرية أو السلامة مطلوبة."
  },
  "crb:5.5.2.2": {
-  "en": "Email filtering and anti phishing tools detect and block malicious email.",
-  "ar": "تكشف أدوات تصفية البريد ومكافحة التصيد البريد الخبيث وتحظره."
+  "en": "Email filtering and anti-phishing tools detect and block malicious email.",
+  "ar": "تكشف أدوات ترشيح البريد ومكافحة التصيد البريد الخبيث وتحظره."
  },
  "crb:5.5.2.3": {
   "en": "Sending domains used by this system carry SPF, DKIM and DMARC so its email cannot be spoofed.",
@@ -748,15 +748,15 @@
   "ar": "لكل وصول عن بعد سبب عمل مثبت وتقييم للمخاطر وموافقة من المعنيين."
  },
  "crb:5.6.2.3": {
-  "en": "Multi factor authentication protects all remote access including contractors and vendors.",
+  "en": "Multi-factor authentication protects all remote access including contractors and vendors.",
   "ar": "تحمي المصادقة متعددة العوامل كل وصول عن بعد، ومنه وصول المتعاقدين والموردين."
  },
  "crb:5.6.2.4": {
-  "en": "Context aware controls such as device posture, behaviour and location govern remote access by risk.",
+  "en": "Context-aware controls such as device posture, behaviour and location govern remote access by risk.",
   "ar": "يضبط الوصول عن بعد بحسب المخاطر وبمراعاة السياق مثل حالة الجهاز والسلوك والموقع."
  },
  "crb:5.6.2.5": {
-  "en": "Entity owned devices are preferred for remote access and zero trust applies to personal devices too.",
+  "en": "Entity-owned devices are preferred for remote access and zero trust applies to personal devices too.",
   "ar": "تفضل أجهزة الجهة للوصول عن بعد، ويطبق انعدام الثقة على الأجهزة الشخصية أيضا."
  },
  "crb:5.6.2.6": {
@@ -764,7 +764,7 @@
   "ar": "التحديثات الأمنية مثبتة على أجهزة الوصول عن بعد، ويعزل ما لم يحدث منها أو يعالج."
  },
  "crb:5.6.2.7": {
-  "en": "Vendor remote sessions are time limited, recorded and monitored.",
+  "en": "Vendor remote sessions are time-limited, recorded and monitored.",
   "ar": "جلسات الموردين عن بعد محدودة المدة ومسجلة ومراقبة."
  },
  "crb:5.6.2.8": {
@@ -785,7 +785,7 @@
  },
  "crb:5.6.3.1": {
   "en": "A password management policy is approved and reviewed at least annually or after a significant incident.",
-  "ar": "سياسة إدارة كلمات المرور معتمدة، وتراجع سنويا على الأقل أو بعد حادث جوهري."
+  "ar": "سياسة إدارة كلمات المرور معتمدة، وتراجع سنويا على الأقل أو بعد حادثة جوهرية."
  },
  "crb:5.6.3.2": {
   "en": "The system enforces history, lockout, maximum age, minimum length and prohibited password lists.",
@@ -796,11 +796,11 @@
   "ar": "كلمات المرور من 12 حرفا على الأقل، وتجمع الحروف والأرقام والرموز، ولا تحوي ما يسهل تخمينه."
  },
  "crb:5.6.3.4": {
-  "en": "Multi factor authentication such as OTP, tokens, certificates or biometrics protects the accounts the policy requires.",
+  "en": "Multi-factor authentication such as OTP, tokens, certificates or biometrics protects the accounts the policy requires.",
   "ar": "تحمي المصادقة متعددة العوامل الحسابات التي تطلبها السياسة، ومن عواملها OTP والرموز والشهادات والقياسات الحيوية."
  },
  "crb:5.6.3.5": {
-  "en": "All default, vendor supplied and documented passwords including service accounts were changed before deployment.",
+  "en": "All default, vendor-supplied and documented passwords including service accounts were changed before deployment.",
   "ar": "غيرت قبل النشر كل كلمات المرور الافتراضية وما جاء منها من المورد أو نشر علنا، ومنها كلمات حسابات الخدمة."
  },
  "crb:5.6.3.6": {
@@ -828,12 +828,12 @@
   "ar": "البيانات الحساسة مشفرة أينما وجدت، في السجلات وملفات الإعداد وقواعد البيانات والشبكات والتطبيقات والنسخ الاحتياطية."
  },
  "crb:5.7.1.5": {
-  "en": "Key encrypting keys are stored apart from data encrypting keys and encrypted data does not share storage with its keys.",
+  "en": "Key-encrypting keys are stored apart from data-encrypting keys and encrypted data does not share storage with its keys.",
   "ar": "مفاتيح تشفير المفاتيح مخزنة بمعزل عن مفاتيح تشفير البيانات، ولا تحفظ البيانات المشفرة مع مفاتيحها في مكان واحد."
  },
  "crb:5.7.1.6": {
   "en": "Keys are reviewed periodically and rotated on suspicion of compromise.",
-  "ar": "تراجع المفاتيح دوريا، وتدور متى اشتبه في كشفها."
+  "ar": "تراجع المفاتيح دوريا، وتبدل متى اشتبه في انكشافها."
  },
  "crb:5.8.1.1": {
   "en": "A secure software lifecycle process is approved, implemented, monitored and reviewed annually.",
@@ -844,8 +844,8 @@
   "ar": "بني تصميم هذا التطبيق على مبادئ الأمن والخصوصية وعلى متطلبات التصنيف."
  },
  "crb:5.8.1.3": {
-  "en": "An up to date software bill of materials exists for this application whether built in house or acquired.",
-  "ar": "لهذا التطبيق قائمة محدثة بمكوناته البرمجية، سواء بني داخليا أو اقتني."
+  "en": "An up-to-date software bill of materials exists for this application whether built in-house or acquired.",
+  "ar": "لهذا التطبيق قائمة محدثة بمكوناته البرمجية، سواء بني داخليا أم اقتني."
  },
  "crb:5.8.1.4": {
   "en": "Secure design reviews took place at the architecture and design phases.",
@@ -904,7 +904,7 @@
   "ar": "يوجد جرد محدث للواجهات البرمجية التي يتيحها هذا النظام والتي يستخدمها."
  },
  "crb:5.8.3.3": {
-  "en": "APIs enforce strong authentication such as OAuth 2.0 or mTLS and role based access control.",
+  "en": "APIs enforce strong authentication such as OAuth 2.0 or mTLS and role-based access control.",
   "ar": "تفرض الواجهات البرمجية مصادقة قوية مثل OAuth 2.0 أو TLS المتبادل، وتحكما في الوصول بحسب الأدوار."
  },
  "crb:5.8.3.4": {
@@ -916,7 +916,7 @@
   "ar": "يحمي تحديد عدد الطلبات وتقييدها الواجهات البرمجية من حجب الخدمة وإساءة الاستخدام."
  },
  "crb:5.8.3.6": {
-  "en": "API traffic is encrypted with industry standard algorithms.",
+  "en": "API traffic is encrypted with industry-standard algorithms.",
   "ar": "حركة الواجهات البرمجية مشفرة بخوارزميات قياسية متعارف عليها."
  },
  "crb:5.8.3.7": {
@@ -940,7 +940,7 @@
   "ar": "لا تكشف أخطاء الواجهات البرمجية أبدا مسار التنفيذ أو أخطاء قواعد البيانات أو أي تفاصيل حساسة."
  },
  "crb:5.8.3.12": {
-  "en": "Third party APIs consumed by this system are assessed for security posture and contractual compliance.",
+  "en": "Third-party APIs consumed by this system are assessed for security posture and contractual compliance.",
   "ar": "الواجهات البرمجية الخارجية التي يستخدمها هذا النظام مقيمة من حيث وضعها الأمني والتزامها التعاقدي."
  },
  "crb:5.9.1.1": {
@@ -1097,7 +1097,7 @@
  },
  "crb:5.12.3.1": {
   "en": "An incident response team is available to respond to security incidents affecting this system.",
-  "ar": "فريق الاستجابة للحوادث متاح للتعامل مع كل حادث أمني يمس هذا النظام."
+  "ar": "فريق الاستجابة للحوادث متاح للتعامل مع كل حادثة أمنية تمس هذا النظام."
  },
  "crb:5.12.3.2": {
   "en": "A documented incident response plan is readily accessible.",
@@ -1105,7 +1105,7 @@
  },
  "crb:5.12.3.3": {
   "en": "Response playbooks are automated for timely containment with minimal manual steps.",
-  "ar": "أدلة إجراءات الاستجابة مؤتمتة حتى يحتوى الحادث في وقته وبأقل خطوات يدوية."
+  "ar": "أدلة إجراءات الاستجابة مؤتمتة حتى تحتوى الحادثة في وقتها وبأقل خطوات يدوية."
  },
  "crb:5.12.3.4": {
   "en": "Incident summaries reach the board and senior management at least quarterly.",
@@ -1113,11 +1113,11 @@
  },
  "crb:5.12.3.5": {
   "en": "Every reported incident is tracked, logged, analysed and remediated consistently with its severity.",
-  "ar": "يتابع كل حادث مبلغ عنه ويسجل ويحلل ويعالج بما يتناسب مع شدته."
+  "ar": "تتابع كل حادثة مبلغ عنها وتسجل وتحلل وتعالج بما يتناسب مع شدتها."
  },
  "crb:5.12.4.1": {
   "en": "Forensic procedures are maintained and reviewed annually for evidence collection, preservation and analysis.",
-  "ar": "إجراءات التحقيق الجنائي الرقمي لجمع الأدلة وحفظها وتحليلها قائمة وتراجع سنويا."
+  "ar": "إجراءات التحقيق الرقمي لجمع الأدلة وحفظها وتحليلها قائمة وتراجع سنويا."
  },
  "crb:5.12.4.2": {
   "en": "The procedures define roles, responsibilities and escalation paths.",
@@ -1137,7 +1137,7 @@
  },
  "crb:5.12.4.6": {
   "en": "Forensic personnel are trained and certified in the relevant tools and techniques.",
-  "ar": "موظفو التحقيق الجنائي مدربون ومعتمدون في الأدوات والتقنيات ذات الصلة."
+  "ar": "موظفو التحقيق الرقمي مدربون ومعتمدون في الأدوات والتقنيات ذات الصلة."
  },
  "crb:5.12.4.7": {
   "en": "Chain of custody is documented for all evidence with transfers, dates and people.",
@@ -1152,8 +1152,8 @@
   "ar": "تسجل كل مهمة تحقيق بأدواتها وإصداراتها وإعداداتها ونتائجها."
  },
  "crb:5.12.4.10": {
-  "en": "Digital forensics and incident response capability is available around the clock, in house or contracted.",
-  "ar": "قدرة التحقيق الجنائي الرقمي والاستجابة للحوادث متاحة على مدار الساعة داخليا أو بالتعاقد."
+  "en": "Digital forensics and incident response capability is available around the clock, in-house or contracted.",
+  "ar": "قدرة التحقيق الرقمي والاستجابة للحوادث متاحة على مدار الساعة داخليا أو بالتعاقد."
  },
  "crb:5.13.1.1": {
   "en": "A vulnerability management process is approved, implemented, measured and reviewed annually.",
@@ -1176,7 +1176,7 @@
   "ar": "يتحقق الفريق بعد المعالجة من أنها طابقت ما وثق لتخفيف الخطر."
  },
  "crb:5.13.1.6": {
-  "en": "External attack surface management discovers and monitors the public facing assets of this system.",
+  "en": "External attack surface management discovers and monitors the public-facing assets of this system.",
   "ar": "تكشف إدارة سطح الهجوم الخارجي أصول هذا النظام المتاحة للعموم وتراقبها."
  },
  "crb:5.13.1.7": {
@@ -1192,7 +1192,7 @@
   "ar": "عملية إدارة التحديثات الأمنية معتمدة وتراجع سنويا، وفاعليتها مراقبة."
  },
  "crb:5.13.2.2": {
-  "en": "A risk based patching schedule reflects asset criticality and vulnerability severity.",
+  "en": "A risk-based patching schedule reflects asset criticality and vulnerability severity.",
   "ar": "جدول تثبيت التحديثات مبني على المخاطر، ويراعي أهمية الأصل وشدة الثغرة."
  },
  "crb:5.13.2.3": {
@@ -1245,14 +1245,14 @@
  },
  "crb:5.14.1.4": {
   "en": "Every access point to the data centre and secure areas is controlled against unauthorised entry.",
-  "ar": "كل نقطة دخول إلى مركز البيانات والمناطق الآمنة مضبوطة ضد الدخول غير المصرح به."
+  "ar": "كل نقطة دخول إلى مركز البيانات والمناطق الآمنة مضبوطة تمنع الدخول غير المصرح به."
  },
  "crb:5.14.1.5": {
   "en": "Facilities comply with health and safety guidelines.",
   "ar": "تلتزم المرافق بإرشادات الصحة والسلامة."
  },
  "crb:5.14.1.6": {
-  "en": "The same security measures apply to on site and off site equipment.",
+  "en": "The same security measures apply to on-site and off-site equipment.",
   "ar": "تطبق تدابير أمن واحدة على المعدات داخل الموقع وخارجه."
  },
  "crb:5.14.1.7": {
@@ -1260,7 +1260,7 @@
   "ar": "المناطق المقيدة مراقبة بكاميرات CCTV وفق القانون رقم 61 لسنة 2015."
  },
  "crb:5.14.1.8": {
-  "en": "Environmental factors were built into the facility design and its IT enabled environmental systems are secured.",
+  "en": "Environmental factors were built into the facility design and its IT-enabled environmental systems are secured.",
   "ar": "روعيت العوامل البيئية في تصميم المرفق، وأنظمته البيئية المدارة تقنيا محمية."
  },
  "crb:5.14.1.9": {
@@ -1292,7 +1292,7 @@
   "ar": "تخضع أجهزة إنترنت الأشياء والتقنيات التشغيلية وشبكاتها لتقييم ثغرات كل ثلاثة أشهر واختبار اختراق سنوي."
  },
  "crb:5.14.2.4": {
-  "en": "Access to IoT and OT devices is restricted to authorised staff with strong authentication and multi factor.",
+  "en": "Access to IoT and OT devices is restricted to authorised staff with strong authentication and multi-factor.",
   "ar": "الوصول إلى أجهزة إنترنت الأشياء والتقنيات التشغيلية مقصور على الموظفين المصرح لهم، وبمصادقة قوية متعددة العوامل."
  },
  "crb:5.15.1.1": {
@@ -1316,7 +1316,7 @@
   "ar": "توجه استخبارات التهديدات إدارة الثغرات والتحديثات الأمنية والتحصين."
  },
  "crb:5.15.2.2": {
-  "en": "Threats and insights reach senior management and stakeholders on time and on a need to know basis.",
+  "en": "Threats and insights reach senior management and stakeholders on time and on a need-to-know basis.",
   "ar": "تصل التهديدات وما يستخلص منها إلى الإدارة العليا والمعنيين في وقتها وبحسب الحاجة إلى المعرفة."
  },
  "crb:5.15.2.3": {
@@ -1360,11 +1360,11 @@
   "ar": "الموظفون المعنيون مدربون على المخاطر السيبرانية للسمعة والاستخدام الآمن لوسائل التواصل."
  },
  "crb:6.1.1.1": {
-  "en": "A third party risk management framework with its policies and procedures is approved, communicated and implemented.",
+  "en": "A third-party risk management framework with its policies and procedures is approved, communicated and implemented.",
   "ar": "إطار إدارة مخاطر الأطراف الخارجية بسياساته وإجراءاته معتمد ومعمم ومنفذ."
  },
  "crb:6.1.1.2": {
-  "en": "CBK approval was obtained before this significant IT related third party agreement.",
+  "en": "CBK approval was obtained before this significant IT-related third-party agreement.",
   "ar": "أخذت موافقة بنك الكويت المركزي قبل إبرام هذه الاتفاقية الجوهرية في تقنية المعلومات مع الطرف الخارجي."
  },
  "crb:6.1.1.3": {
@@ -1372,7 +1372,7 @@
   "ar": "قيمت العناية الواجبة أثناء الاختيار ملاءمة المورد ووضعه الأمني ومتانته المالية."
  },
  "crb:6.1.1.4": {
-  "en": "A risk assessment of this third party service was done under the framework and repeated periodically.",
+  "en": "A risk assessment of this third-party service was done under the framework and repeated periodically.",
   "ar": "أجري تقييم مخاطر لخدمة هذا الطرف الخارجي وفق الإطار، ويكرر دوريا."
  },
  "crb:6.1.1.5": {
@@ -1380,7 +1380,7 @@
   "ar": "تحدد اتفاقية مكتوبة الحد الأدنى من متطلبات الأمن السيبراني والنطاق والحوكمة."
  },
  "crb:6.1.1.6": {
-  "en": "An accurate register of all third party agreements is maintained.",
+  "en": "An accurate register of all third-party agreements is maintained.",
   "ar": "يوجد سجل دقيق ومحدث لكل اتفاقيات الأطراف الخارجية."
  },
  "crb:6.1.1.7": {
@@ -1412,15 +1412,15 @@
   "ar": "الموردون والاعتماديات التي يقوم عليها هذا النظام محددة، ونقاط الفشل ومخاطر سلسلة الإمداد مقيدة في السجل."
  },
  "crb:6.2.1.2": {
-  "en": "Single source dependencies have alternative sourcing or backup arrangements.",
+  "en": "Single-source dependencies have alternative sourcing or backup arrangements.",
   "ar": "لكل ما يعتمد على مصدر واحد بدائل توريد أو ترتيبات احتياطية."
  },
  "crb:6.2.1.3": {
-  "en": "Real time monitoring and threat intelligence detect supply chain issues early.",
+  "en": "Real-time monitoring and threat intelligence detect supply chain issues early.",
   "ar": "تكشف المراقبة الفورية واستخبارات التهديدات مشكلات سلسلة الإمداد مبكرا."
  },
  "crb:6.2.1.4": {
-  "en": "Suppliers are segmented by risk and criticality with enhanced controls for high risk ones.",
+  "en": "Suppliers are segmented by risk and criticality with enhanced controls for high-risk ones.",
   "ar": "الموردون مصنفون بحسب المخاطر والأهمية، ولأصحاب المخاطر العالية ضوابط أشد."
  },
  "crb:6.2.1.5": {
@@ -1461,14 +1461,14 @@
  },
  "crb:7.1.2.2": {
   "en": "Defences against adversarial attacks such as evasion, poisoning and inference are in place per industry practice.",
-  "ar": "توجد دفاعات ضد الهجمات على النماذج مثل التهرب والتسميم والاستدلال وفق الممارسات المتعارف عليها."
+  "ar": "توجد دفاعات تحمي النماذج من هجمات التهرب والتسميم والاستدلال وفق الممارسات المتعارف عليها."
  },
  "crb:7.1.2.3": {
   "en": "Training and inference data is protected in compliance with privacy regulation and governance.",
   "ar": "بيانات التدريب والاستدلال محمية بما يتوافق مع لوائح الخصوصية والحوكمة."
  },
  "crb:7.1.2.4": {
-  "en": "Models behind high impact decisions are explainable and auditable.",
+  "en": "Models behind high-impact decisions are explainable and auditable.",
   "ar": "النماذج التي تبنى عليها القرارات عالية الأثر يمكن تفسيرها وتدقيقها."
  },
  "crb:7.1.2.5": {
@@ -1496,7 +1496,7 @@
   "ar": "تحدد الحوكمة الأدوار والمسؤوليات لصيانة شبكة سلسلة الكتل."
  },
  "crb:7.1.4.1": {
-  "en": "Adoption of quantum resistant cryptographic algorithms has started in this system, at least for new components and long lived data.",
+  "en": "Adoption of quantum-resistant cryptographic algorithms has started in this system, at least for new components and long-lived data.",
   "ar": "بدأ استخدام خوارزميات التشفير المقاومة للحوسبة الكمية في هذا النظام، وعلى الأقل للمكونات الجديدة والبيانات طويلة العمر."
  },
  "crb:7.1.4.2": {
@@ -1504,11 +1504,11 @@
   "ar": "تقيم ممارسات التشفير في هذا النظام دوريا من حيث مقاومتها للحوسبة الكمية."
  },
  "crb:7.1.4.3": {
-  "en": "A quantum readiness strategy with timelines, systems and data at risk, third party dependencies and operational preparedness exists.",
+  "en": "A quantum readiness strategy with timelines, systems and data at risk, third-party dependencies and operational preparedness exists.",
   "ar": "توجد استراتيجية للاستعداد للحوسبة الكمية، فيها جداول زمنية وقائمة بالأنظمة والبيانات المعرضة للخطر والاعتماديات الخارجية والجاهزية التشغيلية."
  },
  "crb:7.1.4.4": {
-  "en": "Quantum resistant algorithms were tested in a test environment for compatibility and performance before deployment.",
+  "en": "Quantum-resistant algorithms were tested in a test environment for compatibility and performance before deployment.",
   "ar": "اختبرت الخوارزميات المقاومة للحوسبة الكمية قبل النشر في بيئة اختبار للتحقق من توافقها وأدائها."
  },
  "crb:7.1.4.5": {
@@ -1516,7 +1516,7 @@
   "ar": "قيمت مخاطر 5G، ومنها ما يأتي من اتساع النطاق الترددي والحوسبة الطرفية وقصر زمن الاستجابة."
  },
  "crb:7.1.4.6": {
-  "en": "Data over 5G is protected with end to end encryption.",
+  "en": "Data over 5G is protected with end-to-end encryption.",
   "ar": "البيانات المنقولة عبر 5G مشفرة من طرف إلى طرف."
  },
  "crb:7.2.1.1": {
@@ -1524,7 +1524,7 @@
   "ar": "سياسة أمن السحابة معتمدة ومعممة وتراجع دوريا."
  },
  "crb:7.2.1.2": {
-  "en": "The policy covers controls per service type, oversight and role separation, multi tenancy and data location, and exit.",
+  "en": "The policy covers controls per service type, oversight and role separation, multi-tenancy and data location, and exit.",
   "ar": "تغطي السياسة ضوابط كل نوع من الخدمات والإشراف وفصل الأدوار وتعدد المستأجرين وموقع البيانات والخروج."
  },
  "crb:7.2.1.3": {
@@ -1533,7 +1533,7 @@
  },
  "crb:7.2.1.4": {
   "en": "A foreign bank branch obtained CBK approval for cloud use contracted directly or via the group.",
-  "ar": "حصل فرع البنك الأجنبي على موافقة بنك الكويت المركزي على استخدام السحابة، سواء تعاقد مباشرة أو عبر المجموعة."
+  "ar": "حصل فرع البنك الأجنبي على موافقة بنك الكويت المركزي على استخدام السحابة، سواء تعاقد مباشرة أم عبر المجموعة."
  },
  "crb:7.2.2.1": {
   "en": "The use of cloud for this system was confirmed consistent with the risk appetite before engaging the provider.",
@@ -1576,7 +1576,7 @@
   "ar": "يخضع نظام الدفع هذا لتدقيق أمني مستقل سنويا وعند الحاجة، وفق إجراءات التقييم لدى بنك الكويت المركزي."
  },
  "crb:8.1.2.1": {
-  "en": "Identity verification uses government issued identity and biometric checks before an account is opened.",
+  "en": "Identity verification uses government-issued identity and biometric checks before an account is opened.",
   "ar": "تتحقق الجهة من الهوية بوثائق حكومية وفحوص حيوية قبل فتح الحساب."
  },
  "crb:8.1.2.2": {
@@ -1592,7 +1592,7 @@
   "ar": "تمنع المطابقة الحيوية تسجيل العميل أكثر من مرة."
  },
  "crb:8.1.2.5": {
-  "en": "Multi factor authentication secures account creation during onboarding.",
+  "en": "Multi-factor authentication secures account creation during onboarding.",
   "ar": "تحمي المصادقة متعددة العوامل إنشاء الحساب أثناء التسجيل."
  },
  "crb:8.1.2.6": {
@@ -1608,7 +1608,7 @@
   "ar": "يسجل الموقع الجغرافي أثناء التسجيل لكشف الاحتيال والتحقق من العنوان."
  },
  "crb:8.1.2.9": {
-  "en": "Device geolocation, metadata and health checks feed risk based onboarding policies.",
+  "en": "Device geolocation, metadata and health checks feed risk-based onboarding policies.",
   "ar": "تراعي سياسات التسجيل المبنية على المخاطر موقع الجهاز وبياناته الوصفية وفحوص سلامته."
  },
  "crb:8.1.2.10": {
@@ -1637,15 +1637,15 @@
  },
  "crb:8.1.3.5": {
   "en": "Changes to sensitive customer information through any channel require strong authentication and notify the customer.",
-  "ar": "كل تغيير في معلومات العميل الحساسة عبر أي قناة يتطلب مصادقة قوية ويشعر به العميل."
+  "ar": "كل تغيير في معلومات العميل الحساسة من أي قناة يتطلب مصادقة قوية ويشعر به العميل."
  },
  "crb:8.1.3.6": {
-  "en": "Context aware device re-authentication runs before sensitive information changes.",
+  "en": "Context-aware device re-authentication runs before sensitive information changes.",
   "ar": "يعاد التحقق من الجهاز بمراعاة السياق قبل تغيير المعلومات الحساسة."
  },
  "crb:8.1.4.1": {
   "en": "Safeguards against unauthorised fund transfer match the channel and its technology risks.",
-  "ar": "تتناسب الضمانات ضد التحويل غير المصرح به مع القناة ومخاطر تقنيتها."
+  "ar": "تتناسب الضمانات التي تمنع التحويل غير المصرح به مع القناة ومخاطر تقنيتها."
  },
  "crb:8.1.4.2": {
   "en": "Every electronic payment carries a unique transaction reference.",
@@ -1653,7 +1653,7 @@
  },
  "crb:8.1.4.3": {
   "en": "Transaction messages and notifications reach the customer promptly through secure channels.",
-  "ar": "تصل رسائل المعاملات والإشعارات إلى العميل فورا عبر قنوات آمنة."
+  "ar": "تصل رسائل المعاملات والإشعارات إلى العميل فورا وبقنوات آمنة."
  },
  "crb:8.1.4.4": {
   "en": "Customers are notified of significant payment profile changes such as limits, beneficiaries and contact details.",
@@ -1668,12 +1668,12 @@
   "ar": "تتحقق الضوابط من سلامة معلومات الدفع المعالجة وتطابقها."
  },
  "crb:8.1.4.7": {
-  "en": "Interconnectivity risks such as man in the middle attacks are mitigated.",
+  "en": "Interconnectivity risks such as man-in-the-middle attacks are mitigated.",
   "ar": "مخاطر الربط بين الأنظمة مثل هجمات الوسيط مخففة."
  },
  "crb:8.1.4.8": {
-  "en": "Customers can block their cards through self service or the service centre.",
-  "ar": "يستطيع العملاء حظر بطاقاتهم عبر الخدمة الذاتية أو مركز الخدمة."
+  "en": "Customers can block their cards through self-service or the service centre.",
+  "ar": "يستطيع العملاء حظر بطاقاتهم من الخدمة الذاتية أو مركز الخدمة."
  },
  "crb:8.2.1.1": {
   "en": "Payment monitoring staff have access to learning platforms and knowledge sharing.",
@@ -1696,7 +1696,7 @@
   "ar": "تعالج تنبيهات المعاملات المشبوهة وسجلاتها وفق عملية إدارة الحوادث."
  },
  "crb:8.2.2.1": {
-  "en": "A risk based fraud management framework prioritises detection by transaction type, channel and customer.",
+  "en": "A risk-based fraud management framework prioritises detection by transaction type, channel and customer.",
   "ar": "إطار إدارة الاحتيال مبني على المخاطر، ويرتب أولويات الكشف بحسب نوع المعاملة والقناة والعميل."
  },
  "crb:8.2.2.2": {
@@ -1721,7 +1721,7 @@
  },
  "crb:8.2.2.7": {
   "en": "The entity takes part in industry fraud intelligence sharing.",
-  "ar": "تشارك الجهة في تبادل استخبارات الاحتيال على مستوى القطاع."
+  "ar": "تشارك الجهة القطاع في تبادل استخبارات الاحتيال."
  },
  "crb:8.3.1.1": {
   "en": "Sessions end automatically after 5 minutes of inactivity and sensitive pages are not cached.",
@@ -1732,7 +1732,7 @@
   "ar": "لا تزيد صلاحية كلمة المرور لمرة واحدة على دقيقتين، ويعاد التحقق من الجلسة قبل الإجراءات الحساسة."
  },
  "crb:8.3.1.3": {
-  "en": "Strong multi factor authentication secures access and high risk transactions.",
+  "en": "Strong multi-factor authentication secures access and high-risk transactions.",
   "ar": "تحمي مصادقة قوية متعددة العوامل الوصول والمعاملات عالية المخاطر."
  },
  "crb:8.3.1.4": {
@@ -1744,7 +1744,7 @@
   "ar": "تؤخذ موافقة العميل على طريقة إيصال كلمة المرور لمرة واحدة، وتوثق."
  },
  "crb:8.3.1.6": {
-  "en": "Anti phishing controls let the customer verify the platform and the platform verify the customer.",
+  "en": "Anti-phishing controls let the customer verify the platform and the platform verify the customer.",
   "ar": "تتيح ضوابط مكافحة التصيد للعميل أن يتحقق من المنصة، وللمنصة أن تتحقق من العميل."
  },
  "crb:8.3.1.7": {
@@ -1764,7 +1764,7 @@
   "ar": "الوصول محصور في 3 أجهزة متحقق منها على الأكثر، ما لم يسمح بنك الكويت المركزي بأكثر."
  },
  "crb:8.3.1.11": {
-  "en": "Registered devices are revalidated every 6 months for high risk accounts and annually for others.",
+  "en": "Registered devices are revalidated every 6 months for high-risk accounts and annually for others.",
   "ar": "يعاد التحقق من الأجهزة المسجلة كل 6 أشهر للحسابات عالية المخاطر، وسنويا لغيرها."
  },
  "crb:8.3.1.12": {
@@ -1784,7 +1784,7 @@
   "ar": "هوية كل مستخدم مسجل متحقق منها بإجراءات محددة."
  },
  "crb:8.3.2.1": {
-  "en": "Only authorised third party providers reach customer data and only within the consented scope.",
+  "en": "Only authorised third-party providers reach customer data and only within the consented scope.",
   "ar": "لا يصل إلى بيانات العملاء إلا مزودو الخدمة الخارجيون المصرح لهم، وفي نطاق الموافقة فقط."
  },
  "crb:8.3.2.2": {
@@ -1800,7 +1800,7 @@
   "ar": "تبنى واجهات الخدمات المصرفية المفتوحة وتصان بمصادقة وتصريح وتشفير قوي."
  },
  "crb:8.3.2.5": {
-  "en": "Real time monitoring of the APIs detects unauthorised access and unusual activity.",
+  "en": "Real-time monitoring of the APIs detects unauthorised access and unusual activity.",
   "ar": "تكشف المراقبة الفورية للواجهات الوصول غير المصرح به والنشاط غير المعتاد."
  },
  "crb:8.3.2.6": {
@@ -1820,7 +1820,7 @@
   "ar": "يتلقى العملاء إرشادات لإدارة صلاحيات الخدمات المصرفية المفتوحة والتعرف على إساءة الاستخدام."
  },
  "crb:8.3.3.1": {
-  "en": "The wallet enforces multi factor authentication for registration, first login and critical actions.",
+  "en": "The wallet enforces multi-factor authentication for registration, first login and critical actions.",
   "ar": "تفرض المحفظة مصادقة متعددة العوامل عند التسجيل وأول دخول وفي الإجراءات الحرجة."
  },
  "crb:8.3.3.2": {
@@ -1864,7 +1864,7 @@
   "ar": "تحمي التدابير المادية الأجهزة من السرقة والتلف والعبث."
  },
  "crb:8.5.1.2": {
-  "en": "Anti skimming and tamper detection are fitted on the machines.",
+  "en": "Anti-skimming and tamper detection are fitted on the machines.",
   "ar": "الأجهزة مزودة بما يمنع نسخ البطاقات ويكشف العبث."
  },
  "crb:8.5.1.3": {
@@ -1965,7 +1965,7 @@
  },
  "crb:9.1.4.4": {
   "en": "Tabletop exercises run annually to validate recovery methods and readiness.",
-  "ar": "تجري تمارين المحاكاة المكتبية سنويا للتحقق من أساليب الاستعادة والجاهزية."
+  "ar": "تجرى تمارين الطاولة سنويا للتحقق من أساليب الاستعادة والجاهزية."
  },
  "crb:9.1.4.5": {
   "en": "The alternate site has physical security and access controls per the risk process.",
@@ -1980,7 +1980,7 @@
   "ar": "يغطي البرنامج كل الخدمات والعمليات الحرجة مع اعتمادياتها المتبادلة."
  },
  "crb:9.1.4.8": {
-  "en": "Scenario based testing simulates a wide range of disruptions including cyber incidents.",
+  "en": "Scenario-based testing simulates a wide range of disruptions including cyber incidents.",
   "ar": "يحاكي الاختبار المبني على السيناريوهات اضطرابات متنوعة، منها الحوادث السيبرانية."
  },
  "crb:9.1.4.9": {
@@ -2012,7 +2012,7 @@
   "ar": "عملية إدارة الأزمات السيبرانية موثقة ومختبرة وتراجع سنويا."
  },
  "crb:9.2.1.6": {
-  "en": "A board approved severity impact matrix defines crisis levels.",
+  "en": "A board-approved severity impact matrix defines crisis levels.",
   "ar": "توجد مصفوفة لشدة الأثر معتمدة من المجلس تحدد مستويات الأزمات."
  },
  "crb:9.2.2.1": {
@@ -2040,7 +2040,7 @@
   "ar": "تستخدم التقارير نماذج بنك الكويت المركزي وقنوات تواصله."
  },
  "crb:9.2.2.7": {
-  "en": "Crisis level incidents are identified and escalated within the defined timeframe.",
+  "en": "Crisis-level incidents are identified and escalated within the defined timeframe.",
   "ar": "تحدد الحوادث التي تبلغ مستوى الأزمة، وتصعد في المهلة المحددة."
  },
  "crb:9.2.2.8": {
@@ -2052,7 +2052,7 @@
   "ar": "يحسن نموذج التعلم المستمر الجاهزية للحوادث السيبرانية المستقبلية."
  },
  "crb:9.2.3.2": {
-  "en": "Crisis responders receive role based training at least annually and ad hoc when needed.",
+  "en": "Crisis responders receive role-based training at least annually and ad hoc when needed.",
   "ar": "تتلقى فرق الاستجابة للأزمات تدريبا بحسب أدوارها سنويا على الأقل، وعند الحاجة."
  },
  "crb:9.2.3.3": {
@@ -2060,7 +2060,7 @@
   "ar": "تجري تمارين الأزمات السيبرانية سنويا لإبقاء الخطط والإجراءات فعالة."
  },
  "crb:9.2.3.4": {
-  "en": "The entity participates in CBK sector wide crisis exercises.",
+  "en": "The entity participates in CBK sector-wide crisis exercises.",
   "ar": "تشارك الجهة في تمارين الأزمات القطاعية التي ينظمها بنك الكويت المركزي."
  },
  "orb:3.1.1.1": {
@@ -2228,7 +2228,7 @@
   "ar": "يراعي تحديد المخاطر التهديدات الداخلية والخارجية التي قد تعطل العمليات."
  },
  "orb:4.2.1.2": {
-  "en": "Identification covers regulatory, environmental, technology, people, third party and process factors.",
+  "en": "Identification covers regulatory, environmental, technology, people, third-party and process factors.",
   "ar": "يغطي التحديد العوامل التنظيمية والبيئية والتقنية والبشرية والأطراف الخارجية والعمليات."
  },
  "orb:4.2.1.3": {
@@ -2388,8 +2388,8 @@
   "ar": "تحدد خطة النسخ الاحتياطي لهذا النظام وتيرة النسخ بحسب أهميته ونقطة التعافي، والتخزين الآمن والتخلص وخطوات الاستعادة."
  },
  "orb:6.2.1.3": {
-  "en": "Critical data has immutable or air gapped backups that a cyber incident cannot compromise.",
-  "ar": "للبيانات الحرجة نسخ احتياطية معزولة أو لا تقبل التعديل، فلا يفسدها حادث سيبراني."
+  "en": "Critical data has immutable or air-gapped backups that a cyber incident cannot compromise.",
+  "ar": "للبيانات الحرجة نسخ احتياطية معزولة أو لا تقبل التعديل، فلا تفسدها حادثة سيبرانية."
  },
  "orb:6.2.1.4": {
   "en": "Backups follow the plan and are stored and retained per organisational and regulatory requirements.",
@@ -2473,7 +2473,7 @@
  },
  "orb:6.5.2.1": {
   "en": "A cyber recovery plan restores services, applications and data after a cyber incident.",
-  "ar": "توجد خطة للتعافي السيبراني تستعيد الخدمات والتطبيقات والبيانات بعد حادث سيبراني."
+  "ar": "توجد خطة للتعافي السيبراني تستعيد الخدمات والتطبيقات والبيانات بعد حادثة سيبرانية."
  },
  "orb:6.5.2.2": {
   "en": "The plan covers governance, scope, roles, assumptions, recovery sequence, validation and communication.",
@@ -2517,11 +2517,11 @@
  },
  "orb:8.1.1.4": {
   "en": "An incident management team activates and structures itself by the nature, scope and impact of the incident.",
-  "ar": "يفعل فريق إدارة الحوادث، ويرتب صفوفه بحسب طبيعة الحادث ونطاقه وأثره."
+  "ar": "يفعل فريق إدارة الحوادث، ويرتب صفوفه بحسب طبيعة الحادثة ونطاقها وأثرها."
  },
  "orb:8.1.1.5": {
-  "en": "A designated leader runs the response, oversees documentation and starts the post incident review.",
-  "ar": "للاستجابة قائد معين يشرف على التوثيق ويبدأ المراجعة بعد الحادث."
+  "en": "A designated leader runs the response, oversees documentation and starts the post-incident review.",
+  "ar": "للاستجابة قائد معين يشرف على التوثيق ويبدأ المراجعة بعد الحادثة."
  },
  "orb:8.1.1.6": {
   "en": "The crisis management team is distinct from the incident management and response teams.",
@@ -2552,7 +2552,7 @@
   "ar": "خطط إدارة الحوادث متناسبة مع طبيعة العمليات وحجمها وتعقيدها."
  },
  "orb:8.1.2.3": {
-  "en": "The crisis plan defines declaration criteria, activation, roles, communication, escalation and stand down.",
+  "en": "The crisis plan defines declaration criteria, activation, roles, communication, escalation and stand-down.",
   "ar": "تحدد خطة الأزمات معايير الإعلان والتفعيل والأدوار والتواصل والتصعيد وإنهاء الحالة."
  },
  "orb:8.2.1.1": {
@@ -2593,7 +2593,7 @@
  },
  "orb:10.1.1.1": {
   "en": "Tabletop exercises run at least annually to test resilience plans and decision making.",
-  "ar": "تجري تمارين المحاكاة المكتبية سنويا على الأقل لاختبار خطط المرونة واتخاذ القرار."
+  "ar": "تجرى تمارين الطاولة سنويا على الأقل لاختبار خطط المرونة واتخاذ القرار."
  },
  "orb:10.1.1.2": {
   "en": "Scenarios are realistic, relevant to the operating context and have clear objectives.",
@@ -2616,7 +2616,7 @@
   "ar": "تجري محاكاة كاملة أو جزئية للأزمات سنويا على الأقل."
  },
  "orb:10.1.3.2": {
-  "en": "Simulation scenarios reflect high impact realistic disruptions.",
+  "en": "Simulation scenarios reflect high-impact realistic disruptions.",
   "ar": "تعكس سيناريوهات المحاكاة اضطرابات واقعية عالية الأثر."
  },
  "orb:10.1.3.3": {
@@ -2624,7 +2624,7 @@
   "ar": "تشرك المحاكاة فريق إدارة الأزمات وفرق الاستجابة الأخرى."
  },
  "orb:10.1.4.1": {
-  "en": "The entity takes part in CBK coordinated sector wide simulations.",
+  "en": "The entity takes part in CBK-coordinated sector-wide simulations.",
   "ar": "تشارك الجهة في محاكاة قطاعية ينسقها بنك الكويت المركزي."
  },
  "orb:10.1.5.1": {
@@ -2664,7 +2664,7 @@
   "ar": "السياسة معتمدة ومنفذة ومعممة ومطبقة ومتاحة لكل الموظفين."
  },
  "tprm:3.1.1.3": {
-  "en": "The policy is reviewed annually or when the third party ecosystem changes significantly.",
+  "en": "The policy is reviewed annually or when the third-party ecosystem changes significantly.",
   "ar": "تراجع السياسة سنويا أو عند تغير منظومة الأطراف الخارجية تغيرا جوهريا."
  },
  "tprm:3.1.1.4": {
@@ -2684,11 +2684,11 @@
   "ar": "الاستراتيجية معتمدة ومنفذة، وتراجع رسميا سنويا."
  },
  "tprm:3.2.1.1": {
-  "en": "Ownership of third party risk is explicitly assigned to risk, procurement, legal, business, finance and IT functions.",
+  "en": "Ownership of third-party risk is explicitly assigned to risk, procurement, legal, business, finance and IT functions.",
   "ar": "ملكية مخاطر الأطراف الخارجية مسندة صراحة إلى وظائف المخاطر والمشتريات والقانون والأعمال والمالية وتقنية المعلومات."
  },
  "tprm:3.2.2.1": {
-  "en": "Third party risk governance follows the three lines of defence model.",
+  "en": "Third-party risk governance follows the three lines of defence model.",
   "ar": "تتبع حوكمة مخاطر الأطراف الخارجية نموذج خطوط الدفاع الثلاثة."
  },
  "tprm:3.2.3.1": {
@@ -2701,14 +2701,14 @@
  },
  "tprm:3.3.1.2": {
   "en": "The board allocates the financial, technological and human resources the framework needs.",
-  "ar": "يخصص المجلس الموارد المالية والتقنية والبشرية التي يحتاجها الإطار."
+  "ar": "يخصص المجلس الموارد المالية والتقنية والبشرية التي يحتاج إليها الإطار."
  },
  "tprm:3.3.1.3": {
   "en": "The board has mandated a dedicated TPRM oversight committee with defined authority.",
   "ar": "كلف المجلس لجنة إشراف مخصصة لمخاطر الأطراف الخارجية بسلطة محددة."
  },
  "tprm:3.3.1.4": {
-  "en": "The board receives at least quarterly reports on third party risk from the committee or executives.",
+  "en": "The board receives at least quarterly reports on third-party risk from the committee or executives.",
   "ar": "يتلقى المجلس تقارير كل ثلاثة أشهر على الأقل عن مخاطر الأطراف الخارجية من اللجنة أو التنفيذيين."
  },
  "tprm:3.3.2.1": {
@@ -2716,7 +2716,7 @@
   "ar": "تراجع اللجنة وضع المخاطر والتهديدات الناشئة والمستجدات التنظيمية وسير المعالجة."
  },
  "tprm:3.3.2.2": {
-  "en": "The committee is chaired by a senior executive with third party risk and compliance expertise.",
+  "en": "The committee is chaired by a senior executive with third-party risk and compliance expertise.",
   "ar": "يرأس اللجنة تنفيذي كبير ذو خبرة في مخاطر الأطراف الخارجية والالتزام."
  },
  "tprm:3.3.2.3": {
@@ -2732,11 +2732,11 @@
   "ar": "تنفذ الإدارة العليا الإطار، وتجعله جزءا من إدارة المخاطر في الجهة."
  },
  "tprm:3.3.3.2": {
-  "en": "Senior management allocates enough resources across the third party lifecycle.",
+  "en": "Senior management allocates enough resources across the third-party lifecycle.",
   "ar": "تخصص الإدارة العليا موارد كافية لكل مراحل التعامل مع الأطراف الخارجية."
  },
  "tprm:3.3.3.3": {
-  "en": "Senior management fosters risk awareness and ethical conduct in third party engagements.",
+  "en": "Senior management fosters risk awareness and ethical conduct in third-party engagements.",
   "ar": "تعزز الإدارة العليا الوعي بالمخاطر والسلوك الأخلاقي في التعاقدات مع الأطراف الخارجية."
  },
  "tprm:3.3.3.4": {
@@ -2756,7 +2756,7 @@
   "ar": "في الوظيفة موظفون يعرفون مخاطر الموردين والالتزام والقانون والأمن."
  },
  "tprm:3.3.4.4": {
-  "en": "The function owns the policies, procedures and tools for identifying, assessing and monitoring third party risk.",
+  "en": "The function owns the policies, procedures and tools for identifying, assessing and monitoring third-party risk.",
   "ar": "لدى الوظيفة السياسات والإجراءات والأدوات التي تحدد بها مخاطر الأطراف الخارجية وتقيمها وتراقبها."
  },
  "tprm:3.3.4.5": {
@@ -2784,7 +2784,7 @@
   "ar": "تراجع تقييمات المخاطر دوريا، ومنها نتائج العناية الواجبة وتصنيف المخاطر المتبقية."
  },
  "tprm:3.4.2.2": {
-  "en": "Controls mitigating third party risk are evaluated regularly for effectiveness.",
+  "en": "Controls mitigating third-party risk are evaluated regularly for effectiveness.",
   "ar": "تقيم بانتظام فاعلية الضوابط التي تخفف مخاطر الأطراف الخارجية."
  },
  "tprm:3.4.2.3": {
@@ -2844,7 +2844,7 @@
   "ar": "لدى المورد كل ما تحتاج إليه خدمته من موافقات وتراخيص وتصاريح، ويقدم ما يثبتها."
  },
  "tprm:5.2.1.1": {
-  "en": "A consolidated repository holds all third party contracts including purchase orders and non purchase order engagements.",
+  "en": "A consolidated repository holds all third-party contracts including purchase orders and non-purchase-order engagements.",
   "ar": "عقود الأطراف الخارجية كلها محفوظة في مستودع واحد، ومنها أوامر الشراء وما تعاقدت عليه الجهة دون أمر شراء."
  },
  "tprm:5.2.1.2": {
@@ -2868,7 +2868,7 @@
   "ar": "المراقبة موثقة، وتصعد المخالفات وتصحح."
  },
  "tprm:5.4.1.1": {
-  "en": "The agreement carries environmental, health and safety obligations for on site work.",
+  "en": "The agreement carries environmental, health and safety obligations for on-site work.",
   "ar": "يتضمن الاتفاق التزامات البيئة والصحة والسلامة للعمل في الموقع."
  },
  "tprm:5.5.1.1": {
@@ -2876,7 +2876,7 @@
   "ar": "المتانة المالية للمورد مقيمة بحسب المخاطر طوال التعاقد."
  },
  "tprm:5.6.1.1": {
-  "en": "An anti bribery and anti corruption policy proportionate to the engagement is documented and approved.",
+  "en": "An anti-bribery and anti-corruption policy proportionate to the engagement is documented and approved.",
   "ar": "سياسة مكافحة الرشوة والفساد موثقة ومعتمدة ومتناسبة مع التعاقد."
  },
  "tprm:5.6.1.2": {
@@ -2896,7 +2896,7 @@
   "ar": "لدى المورد سجل التزام يراجعه عند تغير القوانين، وله مالك محدد."
  },
  "tprm:5.7.1.1": {
-  "en": "The vendor discloses regulatory investigations or audits for alleged non compliance.",
+  "en": "The vendor discloses regulatory investigations or audits for alleged non-compliance.",
   "ar": "يفصح المورد عن كل تحقيق أو تدقيق تجريه جهة تنظيمية في مخالفات مزعومة."
  },
  "tprm:6.1.1.1": {
@@ -2932,7 +2932,7 @@
   "ar": "يراقب الالتزام بالعقد واللوائح والسياسة، وتحدد المخاطر الناشئة مثل الضغوط الجيوسياسية أو المالية."
  },
  "tprm:6.3.3.1": {
-  "en": "Risk intelligence tooling provides real time alerts and external signals about the vendor.",
+  "en": "Risk intelligence tooling provides real-time alerts and external signals about the vendor.",
   "ar": "توفر أدوات استخبارات المخاطر تنبيهات فورية وإشارات خارجية عن المورد."
  },
  "tprm:7.1.1.1": {
@@ -2956,7 +2956,7 @@
   "ar": "لدى المورد مركز للتعافي من الكوارث يستخدمه في الاضطرابات الكبرى."
  },
  "tprm:7.3.1.2": {
-  "en": "Key infrastructure runs in high availability mode.",
+  "en": "Key infrastructure runs in high-availability mode.",
   "ar": "تعمل البنية التحتية الرئيسية بإعدادات التوافر العالي."
  },
  "tprm:7.3.2.1": {
@@ -2988,7 +2988,7 @@
   "ar": "ضوابط الكشف والمراقبة المنطبقة من الضوابط الأساسية السيبرانية مقيمة لهذا المورد."
  },
  "tprm:8.1.1.2": {
-  "en": "The vendor runs real time security monitoring that alerts on unauthorised or anomalous activity.",
+  "en": "The vendor runs real-time security monitoring that alerts on unauthorised or anomalous activity.",
   "ar": "لدى المورد مراقبة أمنية لحظة بلحظة تنبه على النشاط غير المصرح به أو غير المعتاد."
  },
  "tprm:8.1.1.3": {
@@ -3000,11 +3000,11 @@
   "ar": "يبني المورد كشفه على استخبارات تهديدات يمكن العمل بها."
  },
  "tprm:8.1.2.1": {
-  "en": "The vendor keeps centralised tamper resistant logs with defined retention and review schedules.",
+  "en": "The vendor keeps centralised tamper-resistant logs with defined retention and review schedules.",
   "ar": "لدى المورد سجلات مركزية محمية من العبث، ولها مدد احتفاظ وجداول مراجعة محددة."
  },
  "tprm:8.1.2.2": {
-  "en": "Heightened monitoring covers the vendor's mission critical systems such as finance and authentication.",
+  "en": "Heightened monitoring covers the vendor's mission-critical systems such as finance and authentication.",
   "ar": "تشمل المراقبة المعززة الأنظمة الحرجة لدى المورد مثل الأنظمة المالية وأنظمة المصادقة."
  },
  "tprm:8.1.2.3": {
@@ -3017,7 +3017,7 @@
  },
  "tprm:8.1.2.5": {
   "en": "Unauthorised or unusual internal user actions are detected with context.",
-  "ar": "يكشف ما يقوم به المستخدمون الداخليون دون تصريح أو على غير المعتاد مع سياقه."
+  "ar": "يكشف ما يفعله المستخدمون الداخليون دون تصريح أو على غير المعتاد مع سياقه."
  },
  "tprm:8.1.2.6": {
   "en": "Cloud platforms capture administrative actions, user activity and configuration changes.",
@@ -3029,7 +3029,7 @@
  },
  "tprm:8.1.2.8": {
   "en": "Secure anonymous channels let employees and third parties report suspected incidents.",
-  "ar": "يستطيع الموظفون والأطراف الخارجية الإبلاغ عن الحوادث المشتبه بها عبر قنوات آمنة دون كشف هويتهم."
+  "ar": "يستطيع الموظفون والأطراف الخارجية الإبلاغ عن الحوادث المشتبه بها بقنوات آمنة دون كشف هويتهم."
  },
  "tprm:8.2.1.1": {
   "en": "An incident escalation matrix with severity levels, responsibilities and timelines is agreed with the vendor.",
@@ -3081,15 +3081,15 @@
  },
  "tprm:8.3.2.1": {
   "en": "Forensic evidence is collected and preserved with a documented chain of custody.",
-  "ar": "تجمع الأدلة الجنائية الرقمية وتحفظ بسلسلة حيازة موثقة."
+  "ar": "تجمع الأدلة الرقمية وتحفظ بسلسلة حيازة موثقة."
  },
  "tprm:8.3.2.2": {
   "en": "Incident timelines from detection to recovery are reconstructed from logs and communications.",
-  "ar": "يعاد ترتيب أحداث الحادث زمنيا من الكشف إلى الاستعادة بالرجوع إلى السجلات والاتصالات."
+  "ar": "يعاد ترتيب وقائع الحادثة زمنيا من الكشف إلى الاستعادة بالرجوع إلى السجلات والاتصالات."
  },
  "tprm:8.3.2.3": {
   "en": "Control failures and process weaknesses behind the incident are documented.",
-  "ar": "ما أخفق من الضوابط وما ضعف من العمليات فأدى إلى الحادث موثق."
+  "ar": "ما أخفق من الضوابط وما ضعف من العمليات فأدى إلى الحادثة موثق."
  },
  "tprm:8.3.3.1": {
   "en": "Past incidents are reviewed for trends and recurring weaknesses.",
@@ -3124,7 +3124,7 @@
   "ar": "البيانات الشخصية المخزنة في قواعد البيانات والملفات والأجهزة والوسائط مشفرة بخوارزميات معتمدة."
  },
  "tprm:9.1.1.5": {
-  "en": "Encryption is enforced on all end user devices that hold personal data.",
+  "en": "Encryption is enforced on all end-user devices that hold personal data.",
   "ar": "التشفير مفروض على كل أجهزة المستخدمين التي تحمل بيانات شخصية."
  },
  "tprm:9.1.1.6": {
@@ -3144,8 +3144,8 @@
   "ar": "النسخ الاحتياطية واللقطات التي تحوي بيانات شخصية مشفرة أثناء التخزين."
  },
  "tprm:9.1.1.10": {
-  "en": "Standardised approved algorithms such as AES-256 are used, with a post quantum roadmap for interim examples such as RSA 2048.",
-  "ar": "تستخدم خوارزميات معتمدة وموحدة مثل AES-256، ولما هو مؤقت منها مثل RSA 2048 خارطة طريق للانتقال إلى ما بعد الحوسبة الكمية."
+  "en": "Standardised approved algorithms such as AES-256 are used, with a post-quantum roadmap for interim examples such as RSA 2048.",
+  "ar": "تستخدم خوارزميات معتمدة وموحدة مثل AES-256، ولما هو مؤقت منها مثل RSA 2048 خارطة طريق للانتقال إلى التشفير المقاوم للحوسبة الكمية."
  },
  "tprm:9.1.1.11": {
   "en": "Access to encrypted personal data is limited to authorised staff and decryption activity is monitored.",
@@ -3204,7 +3204,7 @@
   "ar": "الاحتفاظ والتخلص الآمن جزء من تدريب الخصوصية لدى المورد، ويتابع فهم المتدربين."
  },
  "tprm:9.3.1.1": {
-  "en": "The vendor keeps a central real time inventory of sensitive data assets with source, classification and location.",
+  "en": "The vendor keeps a central real-time inventory of sensitive data assets with source, classification and location.",
   "ar": "لدى المورد جرد مركزي محدث لحظة بلحظة لأصول البيانات الحساسة، وفيه المصدر والتصنيف والموقع."
  },
  "tprm:9.3.1.2": {
@@ -3224,7 +3224,7 @@
   "ar": "مواقع تخزين البيانات الشخصية في كل البيئات مرسومة ويمكن تتبعها."
  },
  "tprm:9.3.1.6": {
-  "en": "Role based access limits access to personal data by classification.",
+  "en": "Role-based access limits access to personal data by classification.",
   "ar": "الوصول إلى البيانات الشخصية مقيد بحسب الأدوار والتصنيف."
  },
  "tprm:9.3.1.7": {
@@ -3236,7 +3236,7 @@
   "ar": "تغطي إجراءات التداول لكل مستوى تصنيف التخزين والنقل والتشفير والتخلص."
  },
  "tprm:9.3.2.2": {
-  "en": "Cross border personal data transfers are mapped with their mechanisms and destinations.",
+  "en": "Cross-border personal data transfers are mapped with their mechanisms and destinations.",
   "ar": "عمليات نقل البيانات الشخصية عبر الحدود مرسومة بآلياتها ووجهاتها."
  },
  "tprm:9.3.2.3": {
@@ -3260,27 +3260,27 @@
   "ar": "اتفاق التعاقد من الباطن موقع، ومخاطر المقاولين من الباطن مقيمة ومراقبة."
  },
  "tprm:11.1.1.1": {
-  "en": "An off boarding process covers deactivation and blacklisting scenarios while preserving service continuity.",
+  "en": "An offboarding process covers deactivation and blacklisting scenarios while preserving service continuity.",
   "ar": "توجد عملية لإنهاء التعاقد تغطي حالات التعطيل والحظر وتحافظ على استمرارية الخدمة."
  },
  "tprm:11.1.1.2": {
-  "en": "A formal off boarding checklist exists for this engagement.",
+  "en": "A formal offboarding checklist exists for this engagement.",
   "ar": "توجد قائمة تحقق رسمية لإنهاء هذا التعاقد."
  },
  "tprm:11.1.1.3": {
-  "en": "The agreement carries exit, end of agreement and termination clauses.",
+  "en": "The agreement carries exit, end-of-agreement and termination clauses.",
   "ar": "يتضمن الاتفاق بنود الخروج وانتهاء الاتفاق والإنهاء."
  },
  "tprm:11.1.1.4": {
-  "en": "Knowledge transfer sessions hand over process documents and know how at exit.",
+  "en": "Knowledge transfer sessions hand over process documents and know-how at exit.",
   "ar": "تسلم وثائق العمليات والخبرة العملية في جلسات لنقل المعرفة عند الخروج."
  },
  "tprm:11.1.1.5": {
   "en": "A disposal certificate is obtained after the vendor deletes the entity's information.",
-  "ar": "تؤخذ من المورد شهادة تخلص بعد أن يحذف معلومات الجهة."
+  "ar": "يقدم المورد شهادة إتلاف بعد أن يحذف معلومات الجهة."
  },
  "tprm:12.1.1.1": {
-  "en": "Role based access control governs every storage environment holding the entity's data.",
+  "en": "Role-based access control governs every storage environment holding the entity's data.",
   "ar": "الوصول إلى كل بيئة تخزين تحمل بيانات الجهة مضبوط بحسب الأدوار."
  },
  "tprm:12.1.1.2": {
@@ -3324,7 +3324,7 @@
   "ar": "لا تبقي سياسات الأرشفة من البيانات غير النشطة إلا الضروري، ويبقى الوصول إليه متاحا."
  },
  "tprm:12.2.2.2": {
-  "en": "Scheduled reviews purge non essential or obsolete records under data minimisation.",
+  "en": "Scheduled reviews purge non-essential or obsolete records under data minimisation.",
   "ar": "تحذف في مراجعات مجدولة السجلات المتقادمة وما لا حاجة إليه، تطبيقا لمبدأ تقليل البيانات."
  },
  "tprm:12.2.2.3": {
@@ -3356,11 +3356,11 @@
   "ar": "تتحمل أنظمة التخزين الأعطال بوسائل مثل الانتقال إلى البديل والنسخ المتماثل."
  },
  "tprm:12.3.1.4": {
-  "en": "Time bound objectives for restoring data access are defined and monitored.",
+  "en": "Time-bound objectives for restoring data access are defined and monitored.",
   "ar": "أهداف زمنية لاستعادة الوصول إلى البيانات محددة ومراقبة."
  },
  "tprm:12.3.1.5": {
-  "en": "Critical logs, audit trails and evidence use write once or immutable storage.",
+  "en": "Critical logs, audit trails and evidence use write-once or immutable storage.",
   "ar": "تحفظ السجلات الحرجة وسجلات التدقيق والأدلة في تخزين يكتب عليه مرة واحدة أو لا يقبل التعديل."
  },
  "tprm:12.3.1.6": {
@@ -3368,7 +3368,7 @@
   "ar": "البنية التحتية للتخزين مشمولة في خطة التعافي من الكوارث في الجهة."
  },
  "tprm:13.1.1.1": {
-  "en": "Cross border payments route only through licensed payment systems recognised by CBK.",
+  "en": "Cross-border payments route only through licensed payment systems recognised by CBK.",
   "ar": "لا تمر المدفوعات عبر الحدود إلا في أنظمة دفع مرخصة يعترف بها بنك الكويت المركزي."
  },
  "tprm:13.1.1.2": {
@@ -3384,23 +3384,23 @@
   "ar": "تجمع معرفات الكيانات القانونية السارية للأطراف المقابلة فوق الحدود المقررة، ويتحقق منها."
  },
  "tprm:13.1.1.5": {
-  "en": "Cross border transactions carry the required CBK approvals and foreign exchange authorisations.",
+  "en": "Cross-border transactions carry the required CBK approvals and foreign exchange authorisations.",
   "ar": "للمعاملات عبر الحدود ما يلزم من موافقات بنك الكويت المركزي وتصاريح الصرف الأجنبي."
  },
  "tprm:13.2.1.1": {
-  "en": "Full KYC including beneficial ownership comes before cross border transactions.",
-  "ar": "تسبق كل معاملة عبر الحدود معرفة كاملة بالعميل، ومنه المستفيد الحقيقي."
+  "en": "Full KYC including beneficial ownership comes before cross-border transactions.",
+  "ar": "تسبق كل معاملة عبر الحدود معرفة كاملة بالعميل وبالمستفيد الحقيقي."
  },
  "tprm:13.2.1.2": {
-  "en": "Risk based due diligence weighs jurisdiction, transaction size and customer profile with findings documented.",
+  "en": "Risk-based due diligence weighs jurisdiction, transaction size and customer profile with findings documented.",
   "ar": "تراعي العناية الواجبة المبنية على المخاطر الدولة وحجم المعاملة وملف العميل، ونتائجها موثقة."
  },
  "tprm:13.2.1.3": {
-  "en": "Enhanced due diligence with source of funds and senior approval applies to politically exposed persons, high risk countries and large transactions.",
+  "en": "Enhanced due diligence with source of funds and senior approval applies to politically exposed persons, high-risk countries and large transactions.",
   "ar": "تطبق عناية واجبة مشددة، فيها مصدر الأموال وموافقة الإدارة العليا، على الأشخاص المعرضين سياسيا والدول عالية المخاطر والمعاملات الكبيرة."
  },
  "tprm:13.2.1.4": {
-  "en": "Full originator and beneficiary details travel with every cross border transaction per FATF Recommendation 16.",
+  "en": "Full originator and beneficiary details travel with every cross-border transaction per FATF Recommendation 16.",
   "ar": "تنتقل تفاصيل الآمر والمستفيد الكاملة مع كل معاملة عبر الحدود وفق توصية FATF رقم 16."
  },
  "tprm:13.2.1.5": {
@@ -3408,11 +3408,11 @@
   "ar": "ضوابط مكافحة غسل الأموال وتمويل الإرهاب لدى البنوك المراسلة مقيمة وموثقة وفق إرشادات FATF وBIS."
  },
  "tprm:13.3.1.1": {
-  "en": "Cross border data is limited to what is strictly necessary and proportionate.",
+  "en": "Cross-border data is limited to what is strictly necessary and proportionate.",
   "ar": "لا ينقل من البيانات عبر الحدود إلا الضروري والمتناسب."
  },
  "tprm:13.3.1.2": {
-  "en": "Cross border payment data travels over encrypted and authenticated interfaces such as TLS 1.2 or later.",
+  "en": "Cross-border payment data travels over encrypted and authenticated interfaces such as TLS 1.2 or later.",
   "ar": "تنقل بيانات المدفوعات عبر الحدود في واجهات مشفرة ومصادق عليها مثل TLS 1.2 أو أحدث."
  },
  "tprm:13.3.1.3": {
@@ -3420,23 +3420,23 @@
   "ar": "تغطي آليات النقل القانونية أو تصاريح بنك الكويت المركزي عمليات نقل البيانات."
  },
  "tprm:13.3.1.4": {
-  "en": "Privacy impact assessments are done for new or high risk cross border transfers with mitigations recorded.",
+  "en": "Privacy impact assessments are done for new or high-risk cross-border transfers with mitigations recorded.",
   "ar": "يقيم الأثر على الخصوصية لكل نقل جديد أو عالي المخاطر عبر الحدود، ويسجل ما يخفف المخاطر."
  },
  "tprm:13.4.1.1": {
-  "en": "Real time AML and CFT systems detect unusual cross border patterns and raise alerts.",
+  "en": "Real-time AML and CFT systems detect unusual cross-border patterns and raise alerts.",
   "ar": "تكشف أنظمة مكافحة غسل الأموال وتمويل الإرهاب لحظة بلحظة كل نمط غير معتاد عبر الحدود، وتطلق التنبيهات."
  },
  "tprm:13.4.1.2": {
-  "en": "Tamper evident timestamped logs cover initiation, approval, messaging and settlement.",
+  "en": "Tamper-evident timestamped logs cover initiation, approval, messaging and settlement.",
   "ar": "خطوات البدء والموافقة والمراسلة والتسوية مسجلة بأوقاتها في سجلات تكشف العبث."
  },
  "tprm:13.4.2.1": {
-  "en": "Cross border reports reach CBK and affiliated authorities within the deadlines.",
+  "en": "Cross-border reports reach CBK and affiliated authorities within the deadlines.",
   "ar": "تصل تقارير المعاملات عبر الحدود إلى بنك الكويت المركزي والجهات المرتبطة في المواعيد."
  },
  "tprm:13.4.2.2": {
-  "en": "Cross border compliance controls are audited and the findings and remediation plans are submitted.",
+  "en": "Cross-border compliance controls are audited and the findings and remediation plans are submitted.",
   "ar": "تدقق ضوابط الالتزام عبر الحدود، وتقدم النتائج وخطط المعالجة."
  },
  "tprm:14.1.1.1": {
@@ -3464,7 +3464,7 @@
   "ar": "ملكية الضوابط محددة في نموذج مسؤولية مشتركة موثق."
  },
  "tprm:14.1.1.7": {
-  "en": "Strategies mitigate vendor lock in and cover data portability.",
+  "en": "Strategies mitigate vendor lock-in and cover data portability.",
   "ar": "توجد استراتيجيات تخفف الارتباط بمزود واحد، وتشمل إمكان نقل البيانات."
  },
  "tprm:14.1.1.8": {
@@ -3484,7 +3484,7 @@
   "ar": "نطاق العناية الواجبة على الشركة التابعة محدد، ومعه اتفاقيات مستوى الخدمة ومراجعات دورية."
  },
  "tprm:15.1.1.2": {
-  "en": "Prior CBK approval was obtained for this material or high risk affiliate arrangement.",
+  "en": "Prior CBK approval was obtained for this material or high-risk affiliate arrangement.",
   "ar": "أخذت موافقة مسبقة من بنك الكويت المركزي على هذا الترتيب الجوهري أو عالي المخاطر مع الشركة التابعة."
  },
  "tprm:15.2.1.1": {

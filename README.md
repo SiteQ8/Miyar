@@ -19,19 +19,19 @@ Open it at **https://miyar.3li.info**
 
 ## Three checklists
 
-All 875 controls of the three CORF baselines (cyber resilience, operational resilience, third party risk) are in at least one of them, and most are in more than one.
+All 875 controls of the three CORF baselines (cyber resilience, operational resilience, third-party risk) are in at least one of them, and most are in more than one.
 
 | Checklist | Controls | What it is for |
 | --- | --- | --- |
 | On-premises application | 653 | An application hosted by the entity itself |
 | Cloud application | 674 | The same controls, plus cloud security and the oversight of the provider |
-| Vendor or third party | 533 | The third party risk baseline, plus the supplier controls of the cyber baseline |
+| Vendor or third party | 533 | The third-party risk baseline, plus the supplier controls of the cyber baseline |
 
 - **Level.** Each control says where its evidence comes from: the application, the hosting environment, or a programme of the whole entity. Entity controls show as inherited and stay out of the score unless you count them in.
 - **Profiles.** 18 switches in each checklist, such as payments, personal data, AI or a vendor with subcontractors. A control tied to a profile appears only when that profile is on.
 - **Status.** Compliant, non-compliant, not applicable with a written justification, or an exception requested. There is no partial credit, as in the assessment toolkit of the framework.
 - **Approvals.** Ten points where the framework asks for an approval of the central bank or a formal request. They show on the cover page when your answers call for them.
-- **Architecture extensions.** 17 checks this project adds on post quantum readiness, design documents and AI applications. They are not controls of the central bank and have a score of their own.
+- **Architecture extensions.** 17 checks this project adds on post-quantum readiness, design documents and AI applications. They are not controls of the central bank and have a score of their own.
 
 ![The controls in English, each with its page in the official document and its status](media/controls-en.png)
 
@@ -88,12 +88,12 @@ The numbers, titles and pages come from the CORF, version 1.0 of 3 December 2025
 
 Miyar is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a review raises a question the checklists do not ask, it is added to them first and then becomes an example or an exercise in the architecture chapter. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). A review sometimes raises a question the checklists missed. It is added to them, and becomes an example or an exercise in the architecture chapter. It adds:
 
 - The difference between evidence of design and evidence that it works, with room for both beside every control (chapter 5, Principles of Security Engineering and Risk)
 - A full security review of one application, from the cover page to the sign-off (chapter 11, Security Architecture in Practice)
 - What to ask a vendor before the contract, during it and when it ends (chapter 11, Security Architecture in Practice)
-- Eight checks for the move to post quantum cryptography, from the inventory to the signatures that must last for years (chapter 13, Post Quantum Migration)
+- Eight checks for the move to post-quantum cryptography, from the inventory to the signatures that must last for years (chapter 13, Post Quantum Migration)
 
 The [About page](https://miyar.3li.info/about/en/) shows where each of these lands in the book.
 
@@ -111,11 +111,11 @@ The [About page](https://miyar.3li.info/about/en/) shows where each of these lan
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-إذا ظهر في مراجعة سؤال لا تسأله القوائم أضيف إليها أولا، ثم دخل مثالا أو تمرينا في فصل المعمارية الأمنية.
+قد تكشف مراجعة تطبيق سؤالا غاب عن القوائم، فيضاف إليها ويصير مثالا أو تمرينا في فصل المعمارية الأمنية.
 
 - الفرق بين دليل التصميم ودليل الفاعلية، ولكل منهما مكانه بجانب كل ضابط (الفصل 3، إدارة المخاطر)
 - أسئلة المورد قبل التعاقد وأثناءه وعند نهايته (الفصل 3، إدارة المخاطر)
-- ثمانية بنود للاستعداد لما بعد الحوسبة الكمية، أولها جرد التشفير وآخرها التوقيعات التي تبقى سنوات (الفصل 5، التشفير)
+- ثمانية بنود للانتقال إلى التشفير المقاوم للحوسبة الكمية، أولها جرد التشفير القائم وآخرها التوقيعات التي تبقى سنوات (الفصل 5، التشفير)
 - مراجعة أمنية كاملة لتطبيق واحد، من صفحة الغلاف إلى الاعتماد (الفصل 13، المعمارية الأمنية)
 
 في [صفحة عن الأداة](https://miyar.3li.info/about/) موضع كل إضافة من فصول الكتاب.

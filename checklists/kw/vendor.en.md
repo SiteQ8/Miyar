@@ -40,9 +40,9 @@ Fill in the counts after assessing every applicable row.
 - [ ] CRB 7.1.1.2: CBK approval at least one month before go-live for any new or emerging technology, with the technology, its use, the risk assessment and the risk responses.
 - [ ] CRB 7.2.1.3: CBK approval at least one month before signing the cloud agreement with this provider when sensitive data is involved.
 - [ ] CRB 5.9.1.8 and 5.9.1.9: CBK approval in advance for a major change affecting core business services or customers, with the description, impact assessment, risk analysis and mitigation.
-- [ ] CRB 6.1.1.2: CBK approval before engaging in a significant IT related third party agreement.
+- [ ] CRB 6.1.1.2: CBK approval before engaging in a significant IT-related third-party agreement.
 - [ ] CRB 8.3.1.4: A new OTP delivery technology needs CBK evaluation and approval before use.
-- [ ] TPRM 15.1.1.2: Prior CBK approval before a material or high risk service arrangement with an affiliate.
+- [ ] TPRM 15.1.1.2: Prior CBK approval before a material or high-risk service arrangement with an affiliate.
 - [ ] CRB 10, ORB 11 and TPRM 16: Every exception to a control needs a formally justified request with compensating controls, submitted to CBK and approved before the exception is relied on.
 - [ ] Toolkit 5.2.1: A control marked not applicable needs a written justification and CBK approval in the assessment report.
 
@@ -58,20 +58,20 @@ Fill in the counts after assessing every applicable row.
 
 - **ai**: AI and machine learning. Uses AI or ML models, including language models and agents
 - **api**: APIs. Offers application programming interfaces or uses those of others
-- **cots**: Acquired software. Commercial off the shelf or outsourced development
-- **critical**: Business critical. Supports a critical business service with defined recovery objectives
-- **crossborder**: Cross border. Moves data or transactions across borders
-- **digital**: Customer digital channel. Internet facing web or mobile channel used by customers
+- **cots**: Acquired software. Commercial off-the-shelf software or outsourced development
+- **critical**: Business-critical. Supports a critical business service with defined recovery objectives
+- **crossborder**: Cross-border. Moves data or transactions across borders
+- **digital**: Customer digital channel. Internet-facing web or mobile channel used by customers
 - **dlt**: Blockchain or DLT. Uses blockchain, distributed ledgers or smart contracts
 - **fiveg**: 5G connectivity. Relies on 5G networks or edge computing
 - **iot**: IoT or OT devices. Connects IoT or operational technology devices
 - **newtech**: Other new technology. Adopts any other technology new to the entity
-- **openbanking**: Open banking. Offers open banking APIs or uses those of third party providers
+- **openbanking**: Open banking. Offers open banking APIs or uses those of third-party providers
 - **pii**: Personal data. Stores or processes personal data of customers or staff
 - **vaffiliate**: Group affiliate. The counterparty is an affiliate inside the group
 - **vcloud**: Cloud service provider. The vendor delivers a cloud service
 - **vcritical**: Critical service. The vendor supports a critical business service
-- **vonsite**: On site presence. Vendor staff work on the entity premises
+- **vonsite**: On-site presence. Vendor staff work on the entity premises
 - **vpay**: Payment processor. The vendor is a payment gateway, aggregator or card processor
 - **vsub**: Uses subcontractors. The vendor relies on subcontractors or fourth parties
 
@@ -101,7 +101,7 @@ Risk identification considers internal and external threats and vulnerabilities 
 | 4.2.2.3 | [232](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=232) | Application | base | The identified risks, threats, vulnerabilities and controls are recorded in the central risk register. | [ ] | |
 | 4.2.2.4 | [232](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=232) | Application | base | Each risk is rated by severity, business impact and likelihood with the residual risk value recorded. | [ ] | |
 | 4.2.2.5 | [232](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=232) | Application | base | Assessment outcomes are reported to and agreed with the business and technology risk owners. | [ ] | |
-| 4.2.2.6 | [232](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=232) | Application | base | The assessment is repeated annually and on new products, technologies, significant change, incidents or new third party agreements. | [ ] | |
+| 4.2.2.6 | [232](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=232) | Application | base | The assessment is repeated annually and on new products, technologies, significant change, incidents or new third-party agreements. | [ ] | |
 
 **4.2.3 Cybersecurity Risk Treatment and Monitoring** (page 232)
 
@@ -145,7 +145,7 @@ Background screening in line with law and role sensitivity, signed confidentiali
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 4.5.1.1 | [236](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=236) | Application | base | Background screening is completed before hiring in line with law and internal requirements. | [ ] | |
-| 4.5.1.2 | [236](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=236) | Application | base | Confidentiality or non disclosure agreements are signed by employees, contractors and vendor staff before onboarding. | [ ] | |
+| 4.5.1.2 | [236](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=236) | Application | base | Confidentiality or non-disclosure agreements are signed by employees, contractors and vendor staff before onboarding. | [ ] | |
 | 4.5.1.3 | [236](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=236) | Application | base | Employees, contractors and vendor staff formally acknowledge the security policies and procedures. | [ ] | |
 | 4.5.1.4 | [236](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=236) | Application | base | A formal disciplinary process covers violations of the code of conduct and internal policies. | [ ] | |
 | 4.5.1.5 | [236](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=236) | Application | base | On termination, assets are returned and every access privilege is revoked promptly. | [ ] | |
@@ -173,11 +173,11 @@ The architecture protects confidentiality, integrity and availability through pr
 
 **5.1.3 Security-by-Design Considerations** (page 239)
 
-Security by design applies across on premises, cloud and hybrid environments so that new systems and integrations inherit the required controls from the start.
+Security by design applies in on-premises, cloud and hybrid environments so that new systems and integrations inherit the required controls from the start.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 5.1.3.1 | [239](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=239) | Application | base | The architecture follows zero trust and secure by design principles in every environment it spans. | [ ] | |
+| 5.1.3.1 | [239](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=239) | Application | base | The architecture follows zero trust and secure-by-design principles in every environment it spans. | [ ] | |
 
 #### 5.2 Asset Management
 
@@ -188,7 +188,7 @@ A complete inventory of information and IT assets recording at least name, descr
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 5.2.2.1 | [240](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=240) | Application | base | Every component of this system is recorded in the enterprise asset inventory. | [ ] | |
-| 5.2.2.2 | [240](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=240) | Application | base | The inventory record carries name, description, owner, custodian, classification and end of life or end of support dates. | [ ] | |
+| 5.2.2.2 | [240](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=240) | Application | base | The inventory record carries name, description, owner, custodian, classification and end-of-life or end-of-support dates. | [ ] | |
 | 5.2.2.3 | [240](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=240) | Application | base | Endpoints that access this system are in the inventory with their classification managed by the endpoint process. | [ ] | |
 | 5.2.2.4 | [240](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=240) | Application | base | Lifecycle events such as acquisition, movement, change and decommissioning update the inventory. | [ ] | |
 | 5.2.2.5 | [241](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=241) | Application | base | The inventory entry is reviewed at least quarterly and after any relevant change. | [ ] | |
@@ -257,18 +257,18 @@ A portable device policy with enrolment, encryption, remote wipe, app control an
 | 5.4.1.5 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | Every device is tagged and assigned to one named person with the identity logged. | [ ] | |
 | 5.4.1.6 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | Connected devices are continuously monitored for unauthorised access or malicious behaviour. | [ ] | |
 | 5.4.1.7 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | Lost, rooted and jailbroken devices are blocked from enterprise resources. | [ ] | |
-| 5.4.1.8 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | Entity owned devices of leavers are returned and wiped promptly. | [ ] | |
+| 5.4.1.8 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | Entity-owned devices of leavers are returned and wiped promptly. | [ ] | |
 | 5.4.1.9 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | Entity data on personal devices is backed up and securely removed on exit. | [ ] | |
 | 5.4.1.10 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | Devices reprovisioned to new users have the configuration standards reinstalled first. | [ ] | |
-| 5.4.1.11 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | Only pre approved applications and authorised users can reach important records on portable devices. | [ ] | |
+| 5.4.1.11 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | Only pre-approved applications and authorised users can reach important records on portable devices. | [ ] | |
 | 5.4.1.12 | [244](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=244) | Application | base | A maximum number of devices per employee is set on business need. | [ ] | |
-| 5.4.1.13 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | Connected portable devices use full disk encryption. | [ ] | |
+| 5.4.1.13 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | Connected portable devices use full-disk encryption. | [ ] | |
 | 5.4.1.14 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | Devices support remote wipe for loss or theft. | [ ] | |
 | 5.4.1.15 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | Devices lock automatically after a defined period of inactivity. | [ ] | |
 | 5.4.1.16 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | A central mobile device management platform tracks usage, configuration and compliance of all mobile devices. | [ ] | |
-| 5.4.1.17 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | Employee owned devices are governed by device management controls that enforce the policies. | [ ] | |
+| 5.4.1.17 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | Employee-owned devices are governed by device management controls that enforce the policies. | [ ] | |
 | 5.4.1.18 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | Endpoint protection against malware is installed on all portable devices. | [ ] | |
-| 5.4.1.19 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | Personal firewalls run on all end user platforms with rules aligned to the network policy. | [ ] | |
+| 5.4.1.19 | [245](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=245) | Application | base | Personal firewalls run on all end-user platforms with rules aligned to the network policy. | [ ] | |
 
 **5.4.2 Removable Media** (page 245)
 
@@ -288,7 +288,7 @@ Removable media is blocked by default, allowed only with justification and appro
 
 **5.6.1 Identity and Access Control Management** (page 246)
 
-An access management policy covering the full identity lifecycle, least privilege, role based access, privileged account control, segregation of duties and periodic access reviews.
+An access management policy covering the full identity lifecycle, least privilege, role-based access, privileged account control, segregation of duties and periodic access reviews.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -312,17 +312,17 @@ An access management policy covering the full identity lifecycle, least privileg
 
 **5.6.2 Remote Access Management** (page 248)
 
-A remote access policy that validates business need, uses multi factor authentication and encrypted channels, restricts sessions and monitors and logs all remote activity.
+A remote access policy that validates business need, uses multi-factor authentication and encrypted channels, restricts sessions and monitors and logs all remote activity.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 5.6.2.1 | [248](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=248) | Entity | base | A remote access policy defines how remote access is granted, managed, monitored and revoked. | [ ] | |
 | 5.6.2.2 | [248](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=248) | Application | base | Every remote access grant has a validated business reason, a risk assessment and stakeholder approval. | [ ] | |
-| 5.6.2.3 | [248](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=248) | Application | base | Multi factor authentication protects all remote access including contractors and vendors. | [ ] | |
-| 5.6.2.4 | [248](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=248) | Application | base | Context aware controls such as device posture, behaviour and location govern remote access by risk. | [ ] | |
-| 5.6.2.5 | [248](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=248) | Application | base | Entity owned devices are preferred for remote access and zero trust applies to personal devices too. | [ ] | |
+| 5.6.2.3 | [248](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=248) | Application | base | Multi-factor authentication protects all remote access including contractors and vendors. | [ ] | |
+| 5.6.2.4 | [248](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=248) | Application | base | Context-aware controls such as device posture, behaviour and location govern remote access by risk. | [ ] | |
+| 5.6.2.5 | [248](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=248) | Application | base | Entity-owned devices are preferred for remote access and zero trust applies to personal devices too. | [ ] | |
 | 5.6.2.6 | [248](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=248) | Application | base | Devices used for remote access are patched, and unpatched devices are quarantined or remediated. | [ ] | |
-| 5.6.2.7 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | Vendor remote sessions are time limited, recorded and monitored. | [ ] | |
+| 5.6.2.7 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | Vendor remote sessions are time-limited, recorded and monitored. | [ ] | |
 | 5.6.2.8 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | All remote access and the activity within it is logged and monitored. | [ ] | |
 | 5.6.2.9 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | Remote access reaches production only through approved gateways such as jump hosts, never directly. | [ ] | |
 | 5.6.2.10 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | Remote sessions are encrypted end to end with current protocols. | [ ] | |
@@ -337,8 +337,8 @@ A password policy defining complexity, history, lockout, expiry and secure stora
 | 5.6.3.1 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Entity | base | A password management policy is approved and reviewed at least annually or after a significant incident. | [ ] | |
 | 5.6.3.2 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | The system enforces history, lockout, maximum age, minimum length and prohibited password lists. | [ ] | |
 | 5.6.3.3 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | Passwords are at least 12 characters, mix letters, numbers and symbols and exclude guessable content. | [ ] | |
-| 5.6.3.4 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | Multi factor authentication such as OTP, tokens, certificates or biometrics protects the accounts the policy requires. | [ ] | |
-| 5.6.3.5 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | All default, vendor supplied and documented passwords including service accounts were changed before deployment. | [ ] | |
+| 5.6.3.4 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | Multi-factor authentication such as OTP, tokens, certificates or biometrics protects the accounts the policy requires. | [ ] | |
+| 5.6.3.5 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | All default, vendor-supplied and documented passwords including service accounts were changed before deployment. | [ ] | |
 | 5.6.3.6 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | Passwords are issued and reset securely to the intended user only. | [ ] | |
 | 5.6.3.7 | [249](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=249) | Application | base | Stored passwords are hashed with a salted algorithm such as PBKDF2. | [ ] | |
 
@@ -354,7 +354,7 @@ A cryptographic policy reviewed annually with approved algorithms, key generatio
 | 5.7.1.2 | [250](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=250) | Application | base | Procedures cover selection, implementation, key management and protection of the cryptographic setup of this system. | [ ] | |
 | 5.7.1.3 | [250](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=250) | Application | base | Key lengths follow current global practice and are reviewed at least annually for adequacy. | [ ] | |
 | 5.7.1.4 | [250](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=250) | Application | base | Sensitive data is encrypted wherever it lives: logs, configuration files, databases, networks, applications and backups. | [ ] | |
-| 5.7.1.5 | [250](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=250) | Application | base | Key encrypting keys are stored apart from data encrypting keys and encrypted data does not share storage with its keys. | [ ] | |
+| 5.7.1.5 | [250](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=250) | Application | base | Key-encrypting keys are stored apart from data-encrypting keys and encrypted data does not share storage with its keys. | [ ] | |
 | 5.7.1.6 | [250](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=250) | Application | base | Keys are reviewed periodically and rotated on suspicion of compromise. | [ ] | |
 
 #### 5.8 Application Security and Secure SDLC
@@ -367,7 +367,7 @@ A secure development lifecycle that embeds security and privacy design, threat m
 | --- | --- | --- | --- | --- | --- | --- |
 | 5.8.1.1 | [250](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=250) | Entity | base | A secure software lifecycle process is approved, implemented, monitored and reviewed annually. | [ ] | |
 | 5.8.1.2 | [251](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=251) | Application | base | Security and privacy design principles and classification requirements shaped the design of this application. | [ ] | |
-| 5.8.1.3 | [251](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=251) | Application | base | An up to date software bill of materials exists for this application whether built in house or acquired. | [ ] | |
+| 5.8.1.3 | [251](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=251) | Application | base | An up-to-date software bill of materials exists for this application whether built in-house or acquired. | [ ] | |
 | 5.8.1.4 | [251](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=251) | Application | base | Secure design reviews took place at the architecture and design phases. | [ ] | |
 | 5.8.1.5 | [251](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=251) | Application | base | The information security team was involved in every lifecycle phase from design to retirement. | [ ] | |
 | 5.8.1.6 | [251](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=251) | Application | base | Security is integrated into the development and operations pipeline in a DevSecOps manner. | [ ] | |
@@ -396,16 +396,16 @@ APIs follow secure coding practices, are inventoried, authenticated, authorised,
 | --- | --- | --- | --- | --- | --- | --- |
 | 5.8.3.1 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | APIs follow secure design practices such as the OWASP API Security Top 10. | [ ] | |
 | 5.8.3.2 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | An inventory of the APIs this system exposes and consumes is maintained. | [ ] | |
-| 5.8.3.3 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | APIs enforce strong authentication such as OAuth 2.0 or mTLS and role based access control. | [ ] | |
+| 5.8.3.3 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | APIs enforce strong authentication such as OAuth 2.0 or mTLS and role-based access control. | [ ] | |
 | 5.8.3.4 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | All API inputs are validated and outputs encoded to prevent injection. | [ ] | |
 | 5.8.3.5 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | Rate limiting and throttling protect the APIs against denial of service and abuse. | [ ] | |
-| 5.8.3.6 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | API traffic is encrypted with industry standard algorithms. | [ ] | |
+| 5.8.3.6 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | API traffic is encrypted with industry-standard algorithms. | [ ] | |
 | 5.8.3.7 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | APIs are registered on a gateway that enforces policy, manages traffic and monitors usage. | [ ] | |
 | 5.8.3.8 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | APIs are security tested periodically and after major change. | [ ] | |
 | 5.8.3.9 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | API activity including authentication attempts, data access and errors is logged and monitored for anomalies. | [ ] | |
 | 5.8.3.10 | [252](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=252) | Application | api | An API lifecycle process covers secure deprecation and retirement. | [ ] | |
 | 5.8.3.11 | [253](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=253) | Application | api | API errors never expose stack traces, database errors or other sensitive detail. | [ ] | |
-| 5.8.3.12 | [253](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=253) | Application | api | Third party APIs consumed by this system are assessed for security posture and contractual compliance. | [ ] | |
+| 5.8.3.12 | [253](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=253) | Application | api | Third-party APIs consumed by this system are assessed for security posture and contractual compliance. | [ ] | |
 
 #### 5.9 Change and Release Management
 
@@ -473,7 +473,7 @@ A data privacy policy aligned with applicable law, privacy by design, consent an
 
 **5.12.1 Logging and Monitoring** (page 257)
 
-A logging and monitoring policy with logs enabled on all critical assets on premises and in the cloud, protected, retained and time synchronised.
+A logging and monitoring policy with logs enabled on all critical assets on premises and in the cloud, protected, retained and time-synchronised.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -522,13 +522,13 @@ Forensic procedures reviewed annually define roles, evidence handling, chain of 
 | 5.12.4.7 | [259](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=259) | Application | base | Chain of custody is documented for all evidence with transfers, dates and people. | [ ] | |
 | 5.12.4.8 | [259](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=259) | Application | base | Evidence is protected with cryptographic hashes such as SHA-256 and integrity is verified. | [ ] | |
 | 5.12.4.9 | [259](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=259) | Application | base | Every forensic task is logged with tools, versions, configurations and findings. | [ ] | |
-| 5.12.4.10 | [259](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=259) | Application | base | Digital forensics and incident response capability is available around the clock, in house or contracted. | [ ] | |
+| 5.12.4.10 | [259](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=259) | Application | base | Digital forensics and incident response capability is available around the clock, in-house or contracted. | [ ] | |
 
 #### 5.13 Cybersecurity Testing and Threat Management
 
 **5.13.1 Vulnerability Management** (page 259)
 
-A vulnerability management process with regular assessments, risk based prioritisation, remediation tracking and reporting across infrastructure and applications.
+A vulnerability management process with regular assessments, risk-based prioritisation, remediation tracking and reporting across infrastructure and applications.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -537,18 +537,18 @@ A vulnerability management process with regular assessments, risk based prioriti
 | 5.13.1.3 | [259](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=259) | Application | base | Remediation timelines depend on test type, asset criticality and severity. | [ ] | |
 | 5.13.1.4 | [259](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=259) | Application | base | External threat feeds and trusted sources notify the team of new vulnerabilities affecting this system. | [ ] | |
 | 5.13.1.5 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Application | base | Remediation is validated afterwards against the documented mitigation. | [ ] | |
-| 5.13.1.6 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Application | digital api | External attack surface management discovers and monitors the public facing assets of this system. | [ ] | |
+| 5.13.1.6 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Application | digital api | External attack surface management discovers and monitors the public-facing assets of this system. | [ ] | |
 | 5.13.1.7 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Application | base | Findings are documented, reported and tracked to closure. | [ ] | |
 | 5.13.1.8 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Entity | base | The board and senior management receive quarterly updates on vulnerability management effectiveness. | [ ] | |
 
 **5.13.2 Security Patch Management** (page 260)
 
-A security patch process with a risk based schedule, testing, deployment deadlines by severity, exception handling and verification of patch coverage.
+A security patch process with a risk-based schedule, testing, deployment deadlines by severity, exception handling and verification of patch coverage.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 5.13.2.1 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Entity | base | A patch management process is approved and reviewed annually with its effectiveness monitored. | [ ] | |
-| 5.13.2.2 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Application | base | A risk based patching schedule reflects asset criticality and vulnerability severity. | [ ] | |
+| 5.13.2.2 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Application | base | A risk-based patching schedule reflects asset criticality and vulnerability severity. | [ ] | |
 | 5.13.2.3 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Application | base | Emergency patches for actively exploited vulnerabilities are deployed within an escalated timeframe. | [ ] | |
 | 5.13.2.4 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Application | base | Patch exceptions or delays are justified, documented, approved and reported to senior management. | [ ] | |
 | 5.13.2.5 | [260](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=260) | Application | critical | Red teaming simulates real adversary tactics against this critical system. | [ ] | |
@@ -572,9 +572,9 @@ A physical and environmental security policy with defined perimeters and zones, 
 | 5.14.1.3 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Hosting | base | The list of people with physical access to restricted areas is approved and reviewed quarterly. | [ ] | |
 | 5.14.1.4 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Hosting | base | Every access point to the data centre and secure areas is controlled against unauthorised entry. | [ ] | |
 | 5.14.1.5 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Entity | base | Facilities comply with health and safety guidelines. | [ ] | |
-| 5.14.1.6 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Hosting | base | The same security measures apply to on site and off site equipment. | [ ] | |
+| 5.14.1.6 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Hosting | base | The same security measures apply to on-site and off-site equipment. | [ ] | |
 | 5.14.1.7 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Hosting | base | Restricted areas are monitored by CCTV in line with Law No 61 of 2015. | [ ] | |
-| 5.14.1.8 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Hosting | base | Environmental factors were built into the facility design and its IT enabled environmental systems are secured. | [ ] | |
+| 5.14.1.8 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Hosting | base | Environmental factors were built into the facility design and its IT-enabled environmental systems are secured. | [ ] | |
 | 5.14.1.9 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Hosting | base | Secure areas have temperature, humidity, fire and water leakage protection. | [ ] | |
 | 5.14.1.10 | [261](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=261) | Hosting | base | Secure areas have working power backup for partial or total electrical failure. | [ ] | |
 | 5.14.1.11 | [262](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=262) | Hosting | base | Physical and environmental controls are tested at least quarterly with preventive maintenance. | [ ] | |
@@ -589,7 +589,7 @@ IoT and OT networks such as CCTV and building systems are segregated from corpor
 | 5.14.2.1 | [262](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=262) | Application | iot | IoT and OT networks used by this system are segmented from IT networks with firewalls. | [ ] | |
 | 5.14.2.2 | [262](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=262) | Application | iot | Every IoT and OT device is inventoried and categorised by criticality with the inventory reviewed regularly. | [ ] | |
 | 5.14.2.3 | [262](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=262) | Application | iot | IoT and OT devices and networks get quarterly vulnerability assessments and annual penetration tests. | [ ] | |
-| 5.14.2.4 | [262](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=262) | Application | iot | Access to IoT and OT devices is restricted to authorised staff with strong authentication and multi factor. | [ ] | |
+| 5.14.2.4 | [262](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=262) | Application | iot | Access to IoT and OT devices is restricted to authorised staff with strong authentication and multi-factor. | [ ] | |
 
 #### 5.15 Cyber Threat Intelligence
 
@@ -610,16 +610,16 @@ A process to collect, analyse, prioritise and share threat intelligence from tru
 
 **6.1.1 Third-Party Risk Management** (page 265)
 
-A third party risk management framework covering due diligence, CBK approval for significant outsourcing, contractual security clauses, ongoing monitoring and exit.
+A third-party risk management framework covering due diligence, CBK approval for significant outsourcing, contractual security clauses, ongoing monitoring and exit.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 6.1.1.1 | [265](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=265) | Entity | base | A third party risk management framework with its policies and procedures is approved, communicated and implemented. | [ ] | |
-| 6.1.1.2 | [265](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=265) | Application | base | CBK approval was obtained before this significant IT related third party agreement. | [ ] | |
+| 6.1.1.1 | [265](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=265) | Entity | base | A third-party risk management framework with its policies and procedures is approved, communicated and implemented. | [ ] | |
+| 6.1.1.2 | [265](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=265) | Application | base | CBK approval was obtained before this significant IT-related third-party agreement. | [ ] | |
 | 6.1.1.3 | [265](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=265) | Application | base | Due diligence during selection assessed the vendor's suitability, security posture and financial standing. | [ ] | |
-| 6.1.1.4 | [265](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=265) | Application | base | A risk assessment of this third party service was done under the framework and repeated periodically. | [ ] | |
+| 6.1.1.4 | [265](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=265) | Application | base | A risk assessment of this third-party service was done under the framework and repeated periodically. | [ ] | |
 | 6.1.1.5 | [265](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=265) | Application | base | A written agreement sets minimum cybersecurity requirements, scope and governance. | [ ] | |
-| 6.1.1.6 | [266](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=266) | Entity | base | An accurate register of all third party agreements is maintained. | [ ] | |
+| 6.1.1.6 | [266](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=266) | Entity | base | An accurate register of all third-party agreements is maintained. | [ ] | |
 | 6.1.1.7 | [266](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=266) | Application | base | The vendor's implemented and planned controls were assessed against the security requirements. | [ ] | |
 | 6.1.1.8 | [266](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=266) | Application | base | Existing agreements were risk assessed and gaps addressed promptly. | [ ] | |
 | 6.1.1.9 | [266](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=266) | Application | base | Vendor activity is continuously monitored including performance, security incidents and compliance. | [ ] | |
@@ -636,9 +636,9 @@ Suppliers and dependencies are mapped to find single points of failure, reliance
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 6.2.1.1 | [266](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=266) | Application | base | The suppliers and dependencies behind this system are identified with their failure points and supply chain risks in the register. | [ ] | |
-| 6.2.1.2 | [267](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=267) | Application | base | Single source dependencies have alternative sourcing or backup arrangements. | [ ] | |
-| 6.2.1.3 | [267](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=267) | Application | base | Real time monitoring and threat intelligence detect supply chain issues early. | [ ] | |
-| 6.2.1.4 | [267](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=267) | Entity | base | Suppliers are segmented by risk and criticality with enhanced controls for high risk ones. | [ ] | |
+| 6.2.1.2 | [267](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=267) | Application | base | Single-source dependencies have alternative sourcing or backup arrangements. | [ ] | |
+| 6.2.1.3 | [267](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=267) | Application | base | Real-time monitoring and threat intelligence detect supply chain issues early. | [ ] | |
+| 6.2.1.4 | [267](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=267) | Entity | base | Suppliers are segmented by risk and criticality with enhanced controls for high-risk ones. | [ ] | |
 | 6.2.1.5 | [267](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=267) | Application | base | Suppliers extend the security obligations to their subcontractors and fourth parties. | [ ] | |
 
 ### 7. Emerging Technologies
@@ -668,7 +668,7 @@ AI and ML models are protected from tampering and poisoning, defended against ad
 | 7.1.2.1 | [269](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=269) | Application | ai | AI and ML models are protected from tampering, poisoning and manipulation across training, validation and deployment. | [ ] | |
 | 7.1.2.2 | [269](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=269) | Application | ai | Defences against adversarial attacks such as evasion, poisoning and inference are in place per industry practice. | [ ] | |
 | 7.1.2.3 | [269](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=269) | Application | ai | Training and inference data is protected in compliance with privacy regulation and governance. | [ ] | |
-| 7.1.2.4 | [269](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=269) | Application | ai | Models behind high impact decisions are explainable and auditable. | [ ] | |
+| 7.1.2.4 | [269](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=269) | Application | ai | Models behind high-impact decisions are explainable and auditable. | [ ] | |
 | 7.1.2.5 | [269](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=269) | Application | ai | Models are continuously monitored for drift, reliability and performance and audited regularly. | [ ] | |
 
 **7.1.3 Blockchain and Distributed Ledger Technology (DLT) Security** (page 269)
@@ -685,16 +685,16 @@ Blockchain deployments secure the network and consensus, review smart contracts 
 
 **7.1.4 Other Emerging Technologies (Quantum Computing, 5G, etc.) Security** (page 269)
 
-The entity tracks threats from quantum computing, 5G and similar advances, assesses cryptographic readiness for a post quantum world and plans transitions.
+The entity tracks threats from quantum computing, 5G and similar advances, assesses cryptographic readiness for a post-quantum world and plans transitions.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 7.1.4.1 | [269](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=269) | Application | base | Adoption of quantum resistant cryptographic algorithms has started in this system, at least for new components and long lived data. | [ ] | |
+| 7.1.4.1 | [269](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=269) | Application | base | Adoption of quantum-resistant cryptographic algorithms has started in this system, at least for new components and long-lived data. | [ ] | |
 | 7.1.4.2 | [270](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=270) | Application | base | The cryptographic practices of this system are periodically assessed for resistance to quantum computing. | [ ] | |
-| 7.1.4.3 | [270](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=270) | Entity | base | A quantum readiness strategy with timelines, systems and data at risk, third party dependencies and operational preparedness exists. | [ ] | |
-| 7.1.4.4 | [270](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=270) | Application | base | Quantum resistant algorithms were tested in a test environment for compatibility and performance before deployment. | [ ] | |
+| 7.1.4.3 | [270](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=270) | Entity | base | A quantum readiness strategy with timelines, systems and data at risk, third-party dependencies and operational preparedness exists. | [ ] | |
+| 7.1.4.4 | [270](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=270) | Application | base | Quantum-resistant algorithms were tested in a test environment for compatibility and performance before deployment. | [ ] | |
 | 7.1.4.5 | [270](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=270) | Application | fiveg | The risks of 5G including expanded bandwidth, edge computing and low latency were assessed. | [ ] | |
-| 7.1.4.6 | [270](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=270) | Application | fiveg | Data over 5G is protected with end to end encryption. | [ ] | |
+| 7.1.4.6 | [270](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=270) | Application | fiveg | Data over 5G is protected with end-to-end encryption. | [ ] | |
 
 #### 7.2 Cloud Security
 
@@ -715,11 +715,11 @@ Provider certifications and audit reports are reviewed, contracts secure audit r
 
 **8.2.2 Fraud Management** (page 277)
 
-A risk based fraud management framework with real time detection systems, AI assisted analytics, a fraud response playbook and annual review of that playbook.
+A risk-based fraud management framework with real-time detection systems, AI-assisted analytics, a fraud response playbook and annual review of that playbook.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.2.2.1 | [277](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=277) | Entity | vpay | A risk based fraud management framework prioritises detection by transaction type, channel and customer. | [ ] | |
+| 8.2.2.1 | [277](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=277) | Entity | vpay | A risk-based fraud management framework prioritises detection by transaction type, channel and customer. | [ ] | |
 | 8.2.2.2 | [277](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=277) | Application | vpay | Fraud detection analyses transactions in real time and blocks fraud before completion. | [ ] | |
 | 8.2.2.3 | [277](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=277) | Application | vpay | Automated detection using AI or ML adapts continuously to new fraud patterns. | [ ] | |
 | 8.2.2.4 | [277](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=277) | Application | vpay | A fraud response playbook defines how fraud incidents are handled and communicated. | [ ] | |
@@ -731,15 +731,15 @@ A risk based fraud management framework with real time detection systems, AI ass
 
 **8.3.2 Open Banking Security** (page 279)
 
-Open banking restricts third party providers through strong access control, shares only essential customer data with explicit consent and secures and monitors the APIs.
+Open banking restricts third-party providers through strong access control, shares only essential customer data with explicit consent and secures and monitors the APIs.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.3.2.1 | [279](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=279) | Application | openbanking | Only authorised third party providers reach customer data and only within the consented scope. | [ ] | |
+| 8.3.2.1 | [279](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=279) | Application | openbanking | Only authorised third-party providers reach customer data and only within the consented scope. | [ ] | |
 | 8.3.2.2 | [279](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=279) | Application | openbanking | Only essential data is shared with providers and explicit customer consent is obtained. | [ ] | |
 | 8.3.2.3 | [280](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=280) | Application | openbanking | Each provider is risk assessed against the security requirements before access is granted. | [ ] | |
 | 8.3.2.4 | [280](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=280) | Application | openbanking | Open banking APIs are developed and maintained with strong authentication, authorisation and encryption. | [ ] | |
-| 8.3.2.5 | [280](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=280) | Application | openbanking | Real time monitoring of the APIs detects unauthorised access and unusual activity. | [ ] | |
+| 8.3.2.5 | [280](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=280) | Application | openbanking | Real-time monitoring of the APIs detects unauthorised access and unusual activity. | [ ] | |
 | 8.3.2.6 | [280](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=280) | Application | openbanking | The APIs and their infrastructure are redundant and resilient to operational failure. | [ ] | |
 | 8.3.2.7 | [280](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=280) | Application | openbanking | Penetration testing and vulnerability assessment of the APIs run periodically. | [ ] | |
 | 8.3.2.8 | [280](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=280) | Application | openbanking | Detailed logs of API access, consent and data sharing events are retained and monitored. | [ ] | |
@@ -797,7 +797,7 @@ Restoration tests and annual continuity and disaster recovery exercises validate
 | 9.1.4.5 | [284](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=284) | Entity | vcritical | The alternate site has physical security and access controls per the risk process. | [ ] | |
 | 9.1.4.6 | [284](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=284) | Entity | vcritical | An operational resilience testing programme exists and goes beyond continuity testing. | [ ] | |
 | 9.1.4.7 | [285](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=285) | Entity | vcritical | The programme covers all critical services and processes with their interdependencies. | [ ] | |
-| 9.1.4.8 | [285](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=285) | Entity | vcritical | Scenario based testing simulates a wide range of disruptions including cyber incidents. | [ ] | |
+| 9.1.4.8 | [285](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=285) | Entity | vcritical | Scenario-based testing simulates a wide range of disruptions including cyber incidents. | [ ] | |
 | 9.1.4.9 | [285](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=285) | Entity | vcritical | Resilience testing runs at least annually or on significant change. | [ ] | |
 | 9.1.4.10 | [285](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=285) | Application | vcritical | Critical third parties are included in the resilience testing programme. | [ ] | |
 
@@ -815,7 +815,7 @@ An approved backup plan reviewed annually defines scope, frequency, retention, p
 | --- | --- | --- | --- | --- | --- | --- |
 | 6.2.1.1 | [314](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=314) | Entity | base | A backup plan is approved and reviewed annually or on significant change. | [ ] | |
 | 6.2.1.2 | [314](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=314) | Application | base | The backup plan for this system sets frequency by criticality and recovery point, secure storage, disposal and restoration steps. | [ ] | |
-| 6.2.1.3 | [315](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=315) | Application | base | Critical data has immutable or air gapped backups that a cyber incident cannot compromise. | [ ] | |
+| 6.2.1.3 | [315](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=315) | Application | base | Critical data has immutable or air-gapped backups that a cyber incident cannot compromise. | [ ] | |
 | 6.2.1.4 | [315](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=315) | Application | base | Backups follow the plan and are stored and retained per organisational and regulatory requirements. | [ ] | |
 | 6.2.1.5 | [315](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=315) | Application | base | Backups are tested at least quarterly, covering all critical systems over the year. | [ ] | |
 
@@ -827,13 +827,13 @@ An approved backup plan reviewed annually defines scope, frequency, retention, p
 
 **3.1.1 TPRM Policy** (page 345)
 
-A third party risk management policy that is approved, communicated, enforced and accessible, defining scope, risk appetite, lifecycle stages and responsibilities.
+A third-party risk management policy that is approved, communicated, enforced and accessible, defining scope, risk appetite, lifecycle stages and responsibilities.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3.1.1.1 | [349](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=349) | Entity | base | The TPRM policy defines scope, what may and may not be outsourced, roles and the risk appetite for third parties. | [ ] | |
 | 3.1.1.2 | [349](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=349) | Entity | base | The policy is approved, implemented, communicated, enforced and accessible to all employees. | [ ] | |
-| 3.1.1.3 | [349](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=349) | Entity | base | The policy is reviewed annually or when the third party ecosystem changes significantly. | [ ] | |
+| 3.1.1.3 | [349](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=349) | Entity | base | The policy is reviewed annually or when the third-party ecosystem changes significantly. | [ ] | |
 | 3.1.1.4 | [349](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=349) | Entity | base | Supporting procedures, processes and guidelines carry out the policy. | [ ] | |
 | 3.1.1.5 | [349](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=349) | Entity | base | The policy is approved by senior management and authorised by the board. | [ ] | |
 
@@ -850,23 +850,23 @@ An approved strategy aligned with business goals that sets objectives, sourcing 
 
 **3.2.1 Defined Ownership** (page 350)
 
-Explicit ownership of third party risk is assigned to designated functions and individuals for each stage of the relationship.
+Explicit ownership of third-party risk is assigned to designated functions and individuals for each stage of the relationship.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3.2.1.1 | [350](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=350) | Entity | base | Ownership of third party risk is explicitly assigned to risk, procurement, legal, business, finance and IT functions. | [ ] | |
+| 3.2.1.1 | [350](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=350) | Entity | base | Ownership of third-party risk is explicitly assigned to risk, procurement, legal, business, finance and IT functions. | [ ] | |
 
 **3.2.2 Three Lines of Defense Model** (page 350)
 
-Third party risk governance follows the three lines of defence with business ownership, independent risk oversight and internal audit assurance.
+Third-party risk governance follows the three lines of defence with business ownership, independent risk oversight and internal audit assurance.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3.2.2.1 | [350](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=350) | Entity | base | Third party risk governance follows the three lines of defence model. | [ ] | |
+| 3.2.2.1 | [350](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=350) | Entity | base | Third-party risk governance follows the three lines of defence model. | [ ] | |
 
 **3.2.3 Documentation and Communication** (page 350)
 
-Roles and responsibilities are documented in policies and procedures and communicated to everyone involved in third party engagements.
+Roles and responsibilities are documented in policies and procedures and communicated to everyone involved in third-party engagements.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -876,35 +876,35 @@ Roles and responsibilities are documented in policies and procedures and communi
 
 **3.3.1 Board of Directors** (page 351)
 
-The board is the ultimate approving authority for the third party risk framework, allocates adequate resources and oversees material engagements and their risks.
+The board is the ultimate approving authority for the third-party risk framework, allocates adequate resources and oversees material engagements and their risks.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3.3.1.1 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The board is the ultimate approving authority for the TPRM framework. | [ ] | |
 | 3.3.1.2 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The board allocates the financial, technological and human resources the framework needs. | [ ] | |
 | 3.3.1.3 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The board has mandated a dedicated TPRM oversight committee with defined authority. | [ ] | |
-| 3.3.1.4 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The board receives at least quarterly reports on third party risk from the committee or executives. | [ ] | |
+| 3.3.1.4 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The board receives at least quarterly reports on third-party risk from the committee or executives. | [ ] | |
 
 **3.3.2 TPRM Oversight Committee** (page 351)
 
-An oversight committee chaired by a senior executive with third party risk expertise and drawn from risk, compliance, procurement, technology and business, meeting on a defined cadence.
+An oversight committee chaired by a senior executive with third-party risk expertise and drawn from risk, compliance, procurement, technology and business, meeting on a defined cadence.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3.3.2.1 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The committee reviews risk posture, emerging threats, regulatory developments and remediation. | [ ] | |
-| 3.3.2.2 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The committee is chaired by a senior executive with third party risk and compliance expertise. | [ ] | |
+| 3.3.2.2 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The committee is chaired by a senior executive with third-party risk and compliance expertise. | [ ] | |
 | 3.3.2.3 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The committee has a formal charter approved by the board. | [ ] | |
 | 3.3.2.4 | [351](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=351) | Entity | base | The charter states mandate, membership, quarterly meeting frequency and quorum. | [ ] | |
 
 **3.3.3 Executive and Senior Management** (page 352)
 
-Senior management executes the framework effectively, allocates financial, technical and human resources and reports material third party risks upward.
+Senior management executes the framework effectively, allocates financial, technical and human resources and reports material third-party risks upward.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3.3.3.1 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | Senior management executes the framework and integrates it with enterprise risk management. | [ ] | |
-| 3.3.3.2 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | Senior management allocates enough resources across the third party lifecycle. | [ ] | |
-| 3.3.3.3 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | Senior management fosters risk awareness and ethical conduct in third party engagements. | [ ] | |
+| 3.3.3.2 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | Senior management allocates enough resources across the third-party lifecycle. | [ ] | |
+| 3.3.3.3 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | Senior management fosters risk awareness and ethical conduct in third-party engagements. | [ ] | |
 | 3.3.3.4 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | Senior management reviews and implements actions arising from assessments and audits. | [ ] | |
 
 **3.3.4 Third-Party Risk Management Function** (page 352)
@@ -916,7 +916,7 @@ A dedicated function with a head accountable for defining and reviewing the fram
 | 3.3.4.1 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | The head of the TPRM function defines and reviews the strategy. | [ ] | |
 | 3.3.4.2 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | A TPRM function exists with defined roles and executive empowerment. | [ ] | |
 | 3.3.4.3 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | The function is staffed with vendor risk, compliance, legal and security knowledge. | [ ] | |
-| 3.3.4.4 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | The function owns the policies, procedures and tools for identifying, assessing and monitoring third party risk. | [ ] | |
+| 3.3.4.4 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | The function owns the policies, procedures and tools for identifying, assessing and monitoring third-party risk. | [ ] | |
 | 3.3.4.5 | [352](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=352) | Entity | base | The function coordinates with business, procurement, legal, compliance, finance, IT and security. | [ ] | |
 | 3.3.4.6 | [353](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=353) | Entity | base | Assessments, due diligence and monitoring are performed consistently under the head of TPRM. | [ ] | |
 | 3.3.4.7 | [353](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=353) | Entity | base | Periodic reports on risk posture, emerging risks and remediation reach the oversight committee. | [ ] | |
@@ -934,12 +934,12 @@ The policy and strategy are reviewed and formally approved by senior management 
 
 **3.4.2 Periodic Risk Assessment Reviews** (page 353)
 
-Third party risk assessments including due diligence outcomes and control effectiveness are reviewed periodically, and mitigating controls are re evaluated to stay effective.
+Third-party risk assessments including due diligence outcomes and control effectiveness are reviewed periodically, and mitigating controls are re-evaluated to stay effective.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3.4.2.1 | [353](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=353) | Entity | base | Risk assessments including due diligence outcomes and residual ratings are reviewed periodically. | [ ] | |
-| 3.4.2.2 | [353](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=353) | Entity | base | Controls mitigating third party risk are evaluated regularly for effectiveness. | [ ] | |
+| 3.4.2.2 | [353](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=353) | Entity | base | Controls mitigating third-party risk are evaluated regularly for effectiveness. | [ ] | |
 | 3.4.2.3 | [353](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=353) | Entity | base | Approvals, reviews and updates to policy, strategy and assessments are documented. | [ ] | |
 
 ### 4. Risk Management Framework
@@ -983,7 +983,7 @@ A centralised inventory of all third parties maintained by the TPRM function, up
 
 **4.2.1 Multi-Dimensional Risk Assessment** (page 354)
 
-Third party risk is evaluated across dimensions such as cyber, operational, financial, legal, reputational, concentration and geopolitical risk.
+Third-party risk is evaluated across dimensions such as cyber, operational, financial, legal, reputational, concentration and geopolitical risk.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1041,11 +1041,11 @@ Contracts define scope of service, termination rights and the right to audit, an
 
 **5.2.1 Contract Repository** (page 356)
 
-A consolidated repository holds all third party contracts, and every engagement is governed by a legally binding agreement.
+A consolidated repository holds all third-party contracts, and every engagement is governed by a legally binding agreement.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 5.2.1.1 | [356](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=356) | Entity | base | A consolidated repository holds all third party contracts including purchase orders and non purchase order engagements. | [ ] | |
+| 5.2.1.1 | [356](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=356) | Entity | base | A consolidated repository holds all third-party contracts including purchase orders and non-purchase-order engagements. | [ ] | |
 | 5.2.1.2 | [356](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=356) | Application | base | This engagement is governed by a legally binding agreement executed by authorised signatories. | [ ] | |
 
 **5.2.2 Contract Execution and Enforceability** (page 357)
@@ -1076,13 +1076,13 @@ Contracts explicitly include health, safety and environmental obligations approp
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 5.4.1.1 | [358](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=358) | Application | vonsite | The agreement carries environmental, health and safety obligations for on site work. | [ ] | |
+| 5.4.1.1 | [358](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=358) | Application | vonsite | The agreement carries environmental, health and safety obligations for on-site work. | [ ] | |
 
 #### 5.5 Financial Viability
 
 **5.5.1 Assessment of Financial Indicators** (page 358)
 
-A risk based approach assesses the financial viability of third parties using indicators such as financial statements, ratings and market signals.
+A risk-based approach assesses the financial viability of third parties using indicators such as financial statements, ratings and market signals.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1092,11 +1092,11 @@ A risk based approach assesses the financial viability of third parties using in
 
 **5.6.1 Anti-Bribery and Anti-Corruption Policy** (page 359)
 
-A documented anti bribery and anti corruption policy communicated to employees, contractors and agents and reflected in third party obligations.
+A documented anti-bribery and anti-corruption policy communicated to employees, contractors and agents and reflected in third-party obligations.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 5.6.1.1 | [359](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=359) | Application | base | An anti bribery and anti corruption policy proportionate to the engagement is documented and approved. | [ ] | |
+| 5.6.1.1 | [359](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=359) | Application | base | An anti-bribery and anti-corruption policy proportionate to the engagement is documented and approved. | [ ] | |
 | 5.6.1.2 | [359](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=359) | Application | base | The policy is communicated to relevant staff and agents and built into the contract where appropriate. | [ ] | |
 | 5.6.1.3 | [359](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=359) | Application | base | The policy is reviewed at least annually or on significant regulatory or operational change. | [ ] | |
 
@@ -1124,7 +1124,7 @@ Third parties disclose investigations or audits conducted by regulators or autho
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 5.7.1.1 | [360](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=360) | Application | base | The vendor discloses regulatory investigations or audits for alleged non compliance. | [ ] | |
+| 5.7.1.1 | [360](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=360) | Application | base | The vendor discloses regulatory investigations or audits for alleged non-compliance. | [ ] | |
 
 ### 6. Risk Assessment and Monitoring
 
@@ -1132,7 +1132,7 @@ Third parties disclose investigations or audits conducted by regulators or autho
 
 **6.1.1 Conduct Periodic Reassessments** (page 361)
 
-Third party risks are reassessed at intervals defined by risk tier and after significant changes.
+Third-party risks are reassessed at intervals defined by risk tier and after significant changes.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1148,7 +1148,7 @@ New risk vectors including legal, geopolitical, technological and financial chan
 
 **6.1.3 Mitigation Planning** (page 361)
 
-Targeted treatment plans are developed and implemented for identified third party risks with owners and timelines.
+Targeted treatment plans are developed and implemented for identified third-party risks with owners and timelines.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,11 +1200,11 @@ Compliance with contractual obligations, regulatory requirements and risk indica
 
 **6.3.3 Automated Risk Intelligence Tools** (page 362)
 
-Technology platforms may provide real time alerts and external risk intelligence on third parties to strengthen monitoring.
+Technology platforms may provide real-time alerts and external risk intelligence on third parties to strengthen monitoring.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 6.3.3.1 | [362](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=362) | Application | vcritical | Risk intelligence tooling provides real time alerts and external signals about the vendor. | [ ] | |
+| 6.3.3.1 | [362](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=362) | Application | vcritical | Risk intelligence tooling provides real-time alerts and external signals about the vendor. | [ ] | |
 
 ### 7. Business Continuity Management and Disaster Recovery
 
@@ -1238,7 +1238,7 @@ Third parties operate an approved backup policy and procedures that protect the 
 
 **7.2.3 Contingency Environments - Change Management** (page 364)
 
-Third party providers apply formal change management so that contingency environments stay consistent with production.
+Third-party providers apply formal change management so that contingency environments stay consistent with production.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1248,12 +1248,12 @@ Third party providers apply formal change management so that contingency environ
 
 **7.3.1 Availability of Key Infrastructure** (page 364)
 
-Providers maintain a disaster recovery site and deploy key infrastructure in high availability mode to avoid interruption.
+Providers maintain a disaster recovery site and deploy key infrastructure in high-availability mode to avoid interruption.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 7.3.1.1 | [364](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=364) | Application | vcritical | The vendor maintains a disaster recovery centre for major disruptions. | [ ] | |
-| 7.3.1.2 | [364](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=364) | Application | vcritical | Key infrastructure runs in high availability mode. | [ ] | |
+| 7.3.1.2 | [364](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=364) | Application | vcritical | Key infrastructure runs in high-availability mode. | [ ] | |
 
 **7.3.2 Resilience testing** (page 364)
 
@@ -1292,23 +1292,23 @@ Third parties provide contractual guarantees such as service levels, recovery co
 
 **8.1.1 Threat Detection Capability** (page 366)
 
-Third parties apply the applicable detection controls of the Cyber Resilience Baselines and run real time security monitoring on the services they provide.
+Third parties apply the applicable detection controls of the Cyber Resilience Baselines and run real-time security monitoring on the services they provide.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8.1.1.1 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | The applicable detection and monitoring controls of the cyber baseline are evaluated for this vendor. | [ ] | |
-| 8.1.1.2 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | The vendor runs real time security monitoring that alerts on unauthorised or anomalous activity. | [ ] | |
+| 8.1.1.2 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | The vendor runs real-time security monitoring that alerts on unauthorised or anomalous activity. | [ ] | |
 | 8.1.1.3 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | The vendor detects abnormal behaviour that may indicate compromised accounts or insiders. | [ ] | |
 | 8.1.1.4 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | The vendor consumes actionable threat intelligence in its detection. | [ ] | |
 
 **8.1.2 Logging and Monitoring** (page 366)
 
-Third parties keep centralised tamper resistant logs with heightened monitoring and alerting for the entity's systems and data.
+Third parties keep centralised tamper-resistant logs with heightened monitoring and alerting for the entity's systems and data.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 8.1.2.1 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | The vendor keeps centralised tamper resistant logs with defined retention and review schedules. | [ ] | |
-| 8.1.2.2 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | Heightened monitoring covers the vendor's mission critical systems such as finance and authentication. | [ ] | |
+| 8.1.2.1 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | The vendor keeps centralised tamper-resistant logs with defined retention and review schedules. | [ ] | |
+| 8.1.2.2 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | Heightened monitoring covers the vendor's mission-critical systems such as finance and authentication. | [ ] | |
 | 8.1.2.3 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | Alerts are triaged by severity, impact, asset criticality and data sensitivity. | [ ] | |
 | 8.1.2.4 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | The scope of logged systems is defined and reviewed periodically. | [ ] | |
 | 8.1.2.5 | [366](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=366) | Application | base | Unauthorised or unusual internal user actions are detected with context. | [ ] | |
@@ -1388,12 +1388,12 @@ Third parties run an encryption policy that covers centralised key management, s
 | 9.1.1.2 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | pii | A centralised key management system handles generation, rotation, storage, revocation and disposal of keys. | [ ] | |
 | 9.1.1.3 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | pii | Personal data over public or untrusted networks is encrypted with strong protocols. | [ ] | |
 | 9.1.1.4 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | pii | Personal data stored in databases, files, devices and media is encrypted with approved algorithms. | [ ] | |
-| 9.1.1.5 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | pii | Encryption is enforced on all end user devices that hold personal data. | [ ] | |
+| 9.1.1.5 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | pii | Encryption is enforced on all end-user devices that hold personal data. | [ ] | |
 | 9.1.1.6 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | base | Sensitive data is masked or anonymised before use in development, test or sandbox environments. | [ ] | |
 | 9.1.1.7 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | pii | Tokenisation or pseudonymisation reduces the identifiability of personal data where appropriate. | [ ] | |
 | 9.1.1.8 | [370](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=370) | Application | base | Approved masking tools redact or substitute sensitive fields consistently. | [ ] | |
 | 9.1.1.9 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | pii | Backups and snapshots containing personal data are encrypted at rest. | [ ] | |
-| 9.1.1.10 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | base | Standardised approved algorithms such as AES-256 are used, with a post quantum roadmap for interim examples such as RSA 2048. | [ ] | |
+| 9.1.1.10 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | base | Standardised approved algorithms such as AES-256 are used, with a post-quantum roadmap for interim examples such as RSA 2048. | [ ] | |
 | 9.1.1.11 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | pii | Access to encrypted personal data is limited to authorised staff and decryption activity is monitored. | [ ] | |
 | 9.1.1.12 | [371](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=371) | Application | base | Encryption implementation is reviewed regularly against the policy to detect deviations. | [ ] | |
 
@@ -1419,7 +1419,7 @@ Third parties implement a data retention policy that maps retention periods per 
 
 **9.2.2 Awareness and Training** (page 372)
 
-Data retention and secure disposal requirements are part of third party staff training.
+Data retention and secure disposal requirements are part of third-party staff training.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1433,28 +1433,28 @@ Third parties keep a centralised inventory of the entity's data and enforce a cl
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 9.3.1.1 | [372](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=372) | Application | base | The vendor keeps a central real time inventory of sensitive data assets with source, classification and location. | [ ] | |
+| 9.3.1.1 | [372](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=372) | Application | base | The vendor keeps a central real-time inventory of sensitive data assets with source, classification and location. | [ ] | |
 | 9.3.1.2 | [372](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=372) | Application | pii | A classification policy categorises personal data by sensitivity and processing risk. | [ ] | |
 | 9.3.1.3 | [372](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=372) | Application | pii | Personal data is labelled or tagged in storage systems and applications with its classification. | [ ] | |
 | 9.3.1.4 | [372](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=372) | Application | pii | Each personal data category has a responsible data owner. | [ ] | |
 | 9.3.1.5 | [372](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=372) | Application | pii | Personal data storage locations across environments are mapped and traceable. | [ ] | |
-| 9.3.1.6 | [372](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=372) | Application | pii | Role based access limits access to personal data by classification. | [ ] | |
+| 9.3.1.6 | [372](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=372) | Application | pii | Role-based access limits access to personal data by classification. | [ ] | |
 | 9.3.1.7 | [373](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=373) | Application | pii | Inventories, ownership and classification tags are reviewed at least annually or on significant change. | [ ] | |
 
 **9.3.2 Data Handling** (page 373)
 
-Handling procedures exist for each classification level and all cross border personal data flows are identified and mapped.
+Handling procedures exist for each classification level and all cross-border personal data flows are identified and mapped.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 9.3.2.1 | [373](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=373) | Application | pii | Handling procedures per classification level cover storage, transfer, encryption and disposal. | [ ] | |
-| 9.3.2.2 | [373](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=373) | Application | pii | Cross border personal data transfers are mapped with their mechanisms and destinations. | [ ] | |
+| 9.3.2.2 | [373](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=373) | Application | pii | Cross-border personal data transfers are mapped with their mechanisms and destinations. | [ ] | |
 | 9.3.2.3 | [373](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=373) | Application | pii | Automated discovery and classification tools scan repositories and tag personal data. | [ ] | |
 | 9.3.2.4 | [373](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=373) | Application | pii | Each classified personal data item has a documented lawful basis for processing. | [ ] | |
 
 **9.3.3 Awareness on Classification** (page 373)
 
-Third party staff are trained on the classification scheme and how to handle each level.
+Third-party staff are trained on the classification scheme and how to handle each level.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1488,14 +1488,14 @@ A signed subcontracting agreement flows down the entity's requirements and the s
 
 **11.1.1 Exit Plan and Process** (page 375)
 
-A process and checklist govern off boarding, deactivation or blacklisting of third parties, covering data return or destruction, access revocation and transition.
+A process and checklist govern offboarding, deactivation or blacklisting of third parties, covering data return or destruction, access revocation and transition.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11.1.1.1 | [375](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=375) | Application | base | An off boarding process covers deactivation and blacklisting scenarios while preserving service continuity. | [ ] | |
-| 11.1.1.2 | [375](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=375) | Application | base | A formal off boarding checklist exists for this engagement. | [ ] | |
-| 11.1.1.3 | [375](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=375) | Application | base | The agreement carries exit, end of agreement and termination clauses. | [ ] | |
-| 11.1.1.4 | [375](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=375) | Application | base | Knowledge transfer sessions hand over process documents and know how at exit. | [ ] | |
+| 11.1.1.1 | [375](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=375) | Application | base | An offboarding process covers deactivation and blacklisting scenarios while preserving service continuity. | [ ] | |
+| 11.1.1.2 | [375](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=375) | Application | base | A formal offboarding checklist exists for this engagement. | [ ] | |
+| 11.1.1.3 | [375](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=375) | Application | base | The agreement carries exit, end-of-agreement and termination clauses. | [ ] | |
+| 11.1.1.4 | [375](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=375) | Application | base | Knowledge transfer sessions hand over process documents and know-how at exit. | [ ] | |
 | 11.1.1.5 | [375](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=375) | Application | base | A disposal certificate is obtained after the vendor deletes the entity's information. | [ ] | |
 
 ### 12. Storage of Data
@@ -1504,11 +1504,11 @@ A process and checklist govern off boarding, deactivation or blacklisting of thi
 
 **12.1.1 Storage Access and Segmentation** (page 376)
 
-Third parties enforce role based access to storage and logically or physically segregate the entity's data from other customers.
+Third parties enforce role-based access to storage and logically or physically segregate the entity's data from other customers.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 12.1.1.1 | [376](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=376) | Application | base | Role based access control governs every storage environment holding the entity's data. | [ ] | |
+| 12.1.1.1 | [376](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=376) | Application | base | Role-based access control governs every storage environment holding the entity's data. | [ ] | |
 | 12.1.1.2 | [376](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=376) | Application | base | Storage for different data classifications is logically or physically segregated. | [ ] | |
 | 12.1.1.3 | [376](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=376) | Application | base | An inventory of all physical and cloud storage locations holding the entity's data is maintained. | [ ] | |
 | 12.1.1.4 | [376](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=376) | Application | base | Portable storage use is restricted with encryption and tracking enforced. | [ ] | |
@@ -1542,7 +1542,7 @@ Archival policies cover inactive data, and scheduled reviews purge what is no lo
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 12.2.2.1 | [377](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=377) | Application | base | Archival policies keep only essential inactive data and keep it accessible. | [ ] | |
-| 12.2.2.2 | [377](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=377) | Application | base | Scheduled reviews purge non essential or obsolete records under data minimisation. | [ ] | |
+| 12.2.2.2 | [377](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=377) | Application | base | Scheduled reviews purge non-essential or obsolete records under data minimisation. | [ ] | |
 | 12.2.2.3 | [377](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=377) | Application | base | Storage platforms are audited periodically for compliance with retention and deletion policies. | [ ] | |
 | 12.2.2.4 | [377](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=377) | Application | base | Data migration procedures preserve security, classification and integrity across platforms. | [ ] | |
 | 12.2.2.5 | [377](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=377) | Application | base | Stored data sets are evaluated periodically to remove unnecessary personal or duplicate data. | [ ] | |
@@ -1559,8 +1559,8 @@ Third parties establish and test backup and recovery for stored data with automa
 | 12.3.1.1 | [377](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=377) | Application | base | Backup and restoration procedures for all critical data are established and tested. | [ ] | |
 | 12.3.1.2 | [377](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=377) | Application | base | Automated integrity checks such as hashes detect corruption or unauthorised change of stored data. | [ ] | |
 | 12.3.1.3 | [377](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=377) | Application | base | Storage systems have fault tolerance such as failover and replication. | [ ] | |
-| 12.3.1.4 | [378](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=378) | Application | base | Time bound objectives for restoring data access are defined and monitored. | [ ] | |
-| 12.3.1.5 | [378](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=378) | Application | base | Critical logs, audit trails and evidence use write once or immutable storage. | [ ] | |
+| 12.3.1.4 | [378](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=378) | Application | base | Time-bound objectives for restoring data access are defined and monitored. | [ ] | |
+| 12.3.1.5 | [378](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=378) | Application | base | Critical logs, audit trails and evidence use write-once or immutable storage. | [ ] | |
 | 12.3.1.6 | [378](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=378) | Application | base | Storage infrastructure is integrated with the enterprise disaster recovery plan. | [ ] | |
 
 ### 13. Cross-Border Transaction
@@ -1569,62 +1569,62 @@ Third parties establish and test backup and recovery for stored data with automa
 
 **13.1.1 Transactional Controls** (page 379)
 
-Cross border payments route only through licensed payment systems and full supporting documentation is retained for each transaction.
+Cross-border payments route only through licensed payment systems and full supporting documentation is retained for each transaction.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 13.1.1.1 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Cross border payments route only through licensed payment systems recognised by CBK. | [ ] | |
+| 13.1.1.1 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Cross-border payments route only through licensed payment systems recognised by CBK. | [ ] | |
 | 13.1.1.2 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Complete trade documentation such as invoices, bills of lading and customs entries is retained. | [ ] | |
 | 13.1.1.3 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Counterparties and transactions are screened against FATF, UN, US, EU and other sanctions lists. | [ ] | |
 | 13.1.1.4 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Valid legal entity identifiers are collected and validated for counterparties above defined thresholds. | [ ] | |
-| 13.1.1.5 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Cross border transactions carry the required CBK approvals and foreign exchange authorisations. | [ ] | |
+| 13.1.1.5 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Cross-border transactions carry the required CBK approvals and foreign exchange authorisations. | [ ] | |
 
 #### 13.2 Due Diligence & KYC/AML
 
 **13.2.1 Due Diligence Process** (page 379)
 
-Full know your customer checks including beneficial ownership, with risk based due diligence that weighs jurisdiction and transaction risk.
+Full know your customer checks including beneficial ownership, with risk-based due diligence that weighs jurisdiction and transaction risk.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 13.2.1.1 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Full KYC including beneficial ownership comes before cross border transactions. | [ ] | |
-| 13.2.1.2 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Risk based due diligence weighs jurisdiction, transaction size and customer profile with findings documented. | [ ] | |
-| 13.2.1.3 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Enhanced due diligence with source of funds and senior approval applies to politically exposed persons, high risk countries and large transactions. | [ ] | |
-| 13.2.1.4 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Full originator and beneficiary details travel with every cross border transaction per FATF Recommendation 16. | [ ] | |
+| 13.2.1.1 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Full KYC including beneficial ownership comes before cross-border transactions. | [ ] | |
+| 13.2.1.2 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Risk-based due diligence weighs jurisdiction, transaction size and customer profile with findings documented. | [ ] | |
+| 13.2.1.3 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Enhanced due diligence with source of funds and senior approval applies to politically exposed persons, high-risk countries and large transactions. | [ ] | |
+| 13.2.1.4 | [379](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=379) | Application | crossborder | Full originator and beneficiary details travel with every cross-border transaction per FATF Recommendation 16. | [ ] | |
 | 13.2.1.5 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | AML and CFT controls of correspondent banks are assessed and documented per FATF and BIS guidance. | [ ] | |
 
 #### 13.3 Secure Data Transfers & Privacy
 
 **13.3.1 Data Minimization and Secure Transmission** (page 380)
 
-Cross border data is limited to what is necessary and proportionate and payment data is transmitted through encrypted channels.
+Cross-border data is limited to what is necessary and proportionate and payment data is transmitted through encrypted channels.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 13.3.1.1 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Cross border data is limited to what is strictly necessary and proportionate. | [ ] | |
-| 13.3.1.2 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Cross border payment data travels over encrypted and authenticated interfaces such as TLS 1.2 or later. | [ ] | |
+| 13.3.1.1 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Cross-border data is limited to what is strictly necessary and proportionate. | [ ] | |
+| 13.3.1.2 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Cross-border payment data travels over encrypted and authenticated interfaces such as TLS 1.2 or later. | [ ] | |
 | 13.3.1.3 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Legal transfer mechanisms or CBK permissions cover the data transfers. | [ ] | |
-| 13.3.1.4 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Privacy impact assessments are done for new or high risk cross border transfers with mitigations recorded. | [ ] | |
+| 13.3.1.4 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Privacy impact assessments are done for new or high-risk cross-border transfers with mitigations recorded. | [ ] | |
 
 #### 13.4 Monitoring, Reporting & Audit
 
 **13.4.1 Transaction Monitoring & Alerts** (page 380)
 
-Real time anti money laundering systems detect unusual cross border patterns and tamper evident logs record every transaction workflow step.
+Real-time anti-money-laundering systems detect unusual cross-border patterns and tamper-evident logs record every transaction workflow step.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 13.4.1.1 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Real time AML and CFT systems detect unusual cross border patterns and raise alerts. | [ ] | |
-| 13.4.1.2 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Tamper evident timestamped logs cover initiation, approval, messaging and settlement. | [ ] | |
+| 13.4.1.1 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Real-time AML and CFT systems detect unusual cross-border patterns and raise alerts. | [ ] | |
+| 13.4.1.2 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Tamper-evident timestamped logs cover initiation, approval, messaging and settlement. | [ ] | |
 
 **13.4.2 Regulatory Reporting Requirements** (page 380)
 
-Required cross border reports are submitted to the authorities and compliance controls are audited internally or externally.
+Required cross-border reports are submitted to the authorities and compliance controls are audited internally or externally.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 13.4.2.1 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Cross border reports reach CBK and affiliated authorities within the deadlines. | [ ] | |
-| 13.4.2.2 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Cross border compliance controls are audited and the findings and remediation plans are submitted. | [ ] | |
+| 13.4.2.1 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Cross-border reports reach CBK and affiliated authorities within the deadlines. | [ ] | |
+| 13.4.2.2 | [380](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=380) | Application | crossborder | Cross-border compliance controls are audited and the findings and remediation plans are submitted. | [ ] | |
 
 ### 14. Usage of Cloud Services
 
@@ -1642,7 +1642,7 @@ Applicable cloud controls from the Cyber Resilience Baselines are evaluated for 
 | 14.1.1.4 | [381](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=381) | Application | vcloud | Legal and regulatory requirements for the cloud use are identified, especially for data outside Kuwait. | [ ] | |
 | 14.1.1.5 | [381](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=381) | Application | vcloud | The provider is CSA STAR certified or holds an equivalent security certification. | [ ] | |
 | 14.1.1.6 | [381](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=381) | Application | vcloud | Control ownership is defined in a documented shared responsibility model. | [ ] | |
-| 14.1.1.7 | [381](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=381) | Application | vcloud | Strategies mitigate vendor lock in and cover data portability. | [ ] | |
+| 14.1.1.7 | [381](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=381) | Application | vcloud | Strategies mitigate vendor lock-in and cover data portability. | [ ] | |
 | 14.1.1.8 | [381](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=381) | Application | vcloud | The provider supplies a SOC 2 Type II, ISAE 3402 or equivalent audit report. | [ ] | |
 | 14.1.1.9 | [382](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=382) | Application | vcloud | Procedures ensure secure termination and data retrieval when the agreement ends. | [ ] | |
 | 14.1.1.10 | [382](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=382) | Application | vcloud | The provider gives the entity the capability to monitor activity within the cloud environment. | [ ] | |
@@ -1653,12 +1653,12 @@ Applicable cloud controls from the Cyber Resilience Baselines are evaluated for 
 
 **15.1.1 Inter-Affiliates Monitoring and Oversight** (page 383)
 
-Due diligence scope and service agreements cover affiliates, and CBK approval is sought before material or high risk intra group arrangements.
+Due diligence scope and service agreements cover affiliates, and CBK approval is sought before material or high-risk intra-group arrangements.
 
 | Ref | Page | Level | Profiles | Check | Status | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
 | 15.1.1.1 | [383](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=383) | Application | vaffiliate | The scope of due diligence on the affiliate is defined with service level agreements and periodic reviews. | [ ] | |
-| 15.1.1.2 | [383](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=383) | Application | vaffiliate | Prior CBK approval was obtained for this material or high risk affiliate arrangement. | [ ] | |
+| 15.1.1.2 | [383](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf#page=383) | Application | vaffiliate | Prior CBK approval was obtained for this material or high-risk affiliate arrangement. | [ ] | |
 
 #### 15.2 Customer Consent
 
@@ -1694,19 +1694,19 @@ Resource planning and availability ensure services delivered through affiliates 
 
 Checks added by this project. They are not the regulator's controls, and they are scored on their own.
 
-### Post quantum readiness and crypto agility
+### Post-quantum readiness and crypto agility
 
 - [ ] **ARCH-CRYPTO-1** (base): A cryptographic inventory of the application exists and is current: algorithms, key lengths, protocols, certificates, libraries and where each is used, in CBOM form. Relates to 5.7.1.3, 7.1.4.2.
-- [ ] **ARCH-CRYPTO-2** (base): Every use of a quantum vulnerable algorithm that protects long lived confidential data has a named migration date, because such data can be harvested now and decrypted later. Relates to 7.1.4.1, 7.1.4.3.
-- [ ] **ARCH-CRYPTO-3** (base): The design is crypto agile: algorithms, key sizes and libraries are configuration, and a swap does not require redesign or a data migration. Relates to 7.1.4.1.
-- [ ] **ARCH-CRYPTO-4** (base): Transport endpoints support hybrid or post quantum key exchange where the platform allows it, and the remaining endpoints carry a dated plan. Relates to 7.1.4.1, 5.8.3.6.
-- [ ] **ARCH-CRYPTO-6** (base): Post quantum algorithms were tested in a test environment for compatibility and performance and the results are recorded before production use. Relates to 7.1.4.4.
-- [ ] **ARCH-CRYPTO-7** (base): Every vendor and third party component provides a post quantum roadmap, and contract examples such as RSA 2048 are treated as interim minimums. Relates to 7.1.4.3, 9.1.1.10.
+- [ ] **ARCH-CRYPTO-2** (base): Every use of a quantum-vulnerable algorithm that protects long-lived confidential data has a named migration date, because such data can be harvested now and decrypted later. Relates to 7.1.4.1, 7.1.4.3.
+- [ ] **ARCH-CRYPTO-3** (base): The design is crypto-agile: algorithms, key sizes and libraries are configuration, and a swap does not require redesign or a data migration. Relates to 7.1.4.1.
+- [ ] **ARCH-CRYPTO-4** (base): Transport endpoints support hybrid or post-quantum key exchange where the platform allows it, and the remaining endpoints carry a dated plan. Relates to 7.1.4.1, 5.8.3.6.
+- [ ] **ARCH-CRYPTO-6** (base): Post-quantum algorithms were tested in a test environment for compatibility and performance and the results are recorded before production use. Relates to 7.1.4.4.
+- [ ] **ARCH-CRYPTO-7** (base): Every vendor and third-party component provides a post-quantum roadmap, and contract examples such as RSA 2048 are treated as interim minimums. Relates to 7.1.4.3, 9.1.1.10.
 
 ### AI application safety
 
 - [ ] **ARCH-AI-1** (ai): Prompt injection and untrusted content are treated as attacks: model inputs from users, documents and tools are isolated from instructions and outputs are validated before use. Relates to 7.1.2.2.
-- [ ] **ARCH-AI-2** (ai): Model provenance is known: weights, training data sources and third party model services are inventoried with their versions and licences. Relates to 7.1.2.1, 6.2.1.1.
+- [ ] **ARCH-AI-2** (ai): Model provenance is known: weights, training data sources and third-party model services are inventoried with their versions and licences. Relates to 7.1.2.1, 6.2.1.1.
 - [ ] **ARCH-AI-3** (ai): Any agent or tool the model can call is scoped to the minimum permissions, and actions with money or data impact require a human decision. Relates to 7.1.2.4.
 - [ ] **ARCH-AI-4** (ai pii): Prompts, retrieved context and outputs are logged for audit with personal data minimised, and customer data never trains an external model without a lawful basis. Relates to 7.1.2.3, 5.11.2.3.
 
@@ -1714,7 +1714,7 @@ Checks added by this project. They are not the regulator's controls, and they ar
 
 - [CBK Cyber and Operational Resilience Framework, Version 1.0, issued 3 December 2025](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf): Every control identifier, structural title and page number. The control text itself stays in the CBK document and each row links to its page.
 - [Sadu, the CORF working register by the same author](https://github.com/SiteQ8/Sadu): The verified structure of the three baselines and the Arabic titles and area summaries, reused under the MIT licence.
-- [Miftah, the cryptographic inventory and post quantum readiness tool by the same author](https://github.com/SiteQ8/miftah): Produces the CBOM evidence asked for by the cryptographic inventory check.
+- [Miftah, the cryptographic inventory and post-quantum readiness tool by the same author](https://github.com/SiteQ8/miftah): Produces the CBOM evidence asked for by the cryptographic inventory check.
 
 The document body holds 199 control areas and 875 controls, while the CBK summary tables state 200 and 876, and the difference is stated here as it is.
 

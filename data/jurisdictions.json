@@ -16,17 +16,17 @@
   {"id": "gcc", "order": 3, "status": "planned", "en": "Rest of the GCC", "ar": "بقية دول الخليج العربي",
    "members": [
     {"id": "ae", "en": "United Arab Emirates", "ar": "الإمارات", "frameworks": [
-     {"id": "cbuae", "en": "CBUAE cyber and technology risk requirements", "ar": "متطلبات المخاطر السيبرانية والتقنية الصادرة عن مصرف الإمارات المركزي", "url": "https://www.centralbank.ae/", "role": "register"},
+     {"id": "cbuae", "en": "CBUAE cyber and technology risk requirements", "ar": "متطلبات المخاطر السيبرانية والتقنية الصادرة عن مصرف الإمارات العربية المتحدة المركزي", "url": "https://www.centralbank.ae/", "role": "register"},
      {"id": "uae-iar", "en": "UAE Information Assurance Regulation", "ar": "لائحة ضمان المعلومات في الإمارات", "url": "https://tdra.gov.ae/", "role": "register"},
      {"id": "ae-pdpl", "en": "Federal Decree Law No. 45 of 2021 on personal data protection", "ar": "المرسوم بقانون اتحادي رقم 45 لسنة 2021 بشأن حماية البيانات الشخصية", "url": "https://u.ae/", "role": "privacy"}
     ]},
     {"id": "qa", "en": "Qatar", "ar": "قطر", "frameworks": [
      {"id": "qcb", "en": "Qatar Central Bank technology and cyber requirements", "ar": "متطلبات التقنية والأمن السيبراني الصادرة عن مصرف قطر المركزي", "url": "https://www.qcb.gov.qa/", "role": "register"},
-     {"id": "nia", "en": "National Information Assurance Standard", "ar": "معيار ضمان المعلومات الوطني", "url": "https://www.ncsa.gov.qa/", "role": "register"},
+     {"id": "nia", "en": "National Information Assurance Standard", "ar": "معيار تأمين المعلومات الوطنية", "url": "https://www.ncsa.gov.qa/", "role": "register"},
      {"id": "qa-pdppl", "en": "Law No. 13 of 2016 on personal data privacy protection", "ar": "القانون رقم 13 لسنة 2016 بشأن حماية خصوصية البيانات الشخصية", "url": "https://www.almeezan.qa/", "role": "privacy"}
     ]},
     {"id": "bh", "en": "Bahrain", "ar": "البحرين", "frameworks": [
-     {"id": "cbb-om", "en": "CBB Rulebook cyber security module", "ar": "وحدة الأمن السيبراني في كتاب قواعد مصرف البحرين المركزي", "url": "https://cbben.thomsonreuters.com/", "role": "register"},
+     {"id": "cbb-om", "en": "CBB Rulebook cyber security module", "ar": "وحدة الأمن السيبراني في دليل أنظمة مصرف البحرين المركزي", "url": "https://cbben.thomsonreuters.com/", "role": "register"},
      {"id": "bh-pdpl", "en": "Law No. 30 of 2018 on personal data protection", "ar": "القانون رقم 30 لسنة 2018 بشأن حماية البيانات الشخصية", "url": "https://www.pdp.gov.bh/", "role": "privacy"}
     ]},
     {"id": "om", "en": "Oman", "ar": "عمان", "frameworks": [

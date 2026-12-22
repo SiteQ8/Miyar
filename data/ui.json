@@ -61,7 +61,7 @@
  },
  "list_vendor": {
   "en": "Vendor or third party",
-  "ar": "مورد أو جهة خارجية"
+  "ar": "مورد أو طرف خارجي"
  },
  "guide_intro": {
   "en": "One checklist covers one application or one vendor engagement, assessed against the regulator's controls. Take the steps in order.",
@@ -127,7 +127,7 @@
  },
  "guide_score": {
   "en": "The regulator marks a control compliant or non-compliant, with no partial credit. The score is therefore the share of applicable controls marked compliant, after taking out the ones justified as not applicable. A control you have not assessed counts against you until you assess it.",
-  "ar": "الضابط عند الجهة التنظيمية ملتزم أو غير ملتزم بلا درجات جزئية، لذلك تكون النتيجة نسبة الضوابط الملتزمة إلى المنطبقة بعد استبعاد ما برر بأنه غير منطبق، أما ما لم تقيمه فيحسب عليك حتى تقيمه."
+  "ar": "الضابط عند الجهة التنظيمية ملتزم أو غير ملتزم بلا درجات جزئية، لذلك تكون النتيجة نسبة ما حالته ملتزم إلى الضوابط المنطبقة، ويستبعد منها ما برر بأنه غير منطبق، أما ما لم تقيمه فيحسب عليك حتى تقيمه."
  },
  "guide_statuses_title": {
   "en": "Statuses",
@@ -135,7 +135,7 @@
  },
  "status_unassessed": {
   "en": "Not assessed",
-  "ar": "لم يقيم"
+  "ar": "لم يقيم بعد"
  },
  "status_compliant": {
   "en": "Compliant",
@@ -267,7 +267,7 @@
  },
  "flag_significant": {
   "en": "This is a significant IT agreement with a third party",
-  "ar": "هذه اتفاقية جوهرية في تقنية المعلومات مع جهة خارجية"
+  "ar": "هذه اتفاقية جوهرية في تقنية المعلومات مع طرف خارجي"
  },
  "flag_new_otp": {
   "en": "It introduces a new OTP delivery technology",
@@ -338,7 +338,7 @@
   "ar": "المرونة التشغيلية"
  },
  "base_tprm": {
-  "en": "Third party risk",
+  "en": "Third-party risk",
   "ar": "مخاطر الأطراف الخارجية"
  },
  "search": {
@@ -475,7 +475,7 @@
  },
  "saved_local": {
   "en": "Saved in this browser",
-  "ar": "محفوظ في هذا المتصفح"
+  "ar": "محفوظ في المتصفح"
  },
  "sources_title": {
   "en": "Sources",
@@ -634,8 +634,8 @@
   "ar": "آخر تغيير"
  },
  "file_none": {
-  "en": "Nothing assessed yet",
-  "ar": "لم يقيم شيء بعد"
+  "en": "None yet",
+  "ar": "لا شيء بعد"
  },
  "file_lists": {
   "en": "Checklist",

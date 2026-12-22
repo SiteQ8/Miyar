@@ -2,11 +2,11 @@
  "sources": [
   {"id": "corf", "en": "CBK Cyber and Operational Resilience Framework, Version 1.0, issued 3 December 2025", "ar": "إطار المرونة السيبرانية والتشغيلية الصادر عن بنك الكويت المركزي، الإصدار 1.0 بتاريخ 3 ديسمبر 2025", "url": "https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf",
    "use_en": "Every control identifier, structural title and page number. The control text itself stays in the CBK document and each row links to its page.", "use_ar": "منه أرقام الضوابط وعناوينها وأرقام صفحاتها، أما نص الضابط فيبقى في وثيقة البنك وكل صف هنا مربوط بصفحته."},
-  {"id": "sadu", "en": "Sadu, the CORF working register by the same author", "ar": "سدو، سجل العمل لإطار CORF للمؤلف ذاته", "url": "https://github.com/SiteQ8/Sadu",
-   "use_en": "The verified structure of the three baselines and the Arabic titles and area summaries, reused under the MIT licence.", "use_ar": "منه هيكل المجموعات الثلاث بعد التحقق منه والعناوين العربية وملخصات المجالات، برخصة MIT."},
-  {"id": "miftah", "en": "Miftah, the cryptographic inventory and post quantum readiness tool by the same author", "ar": "مفتاح، أداة جرد التشفير والاستعداد لما بعد الحوسبة الكمية للمؤلف ذاته", "url": "https://github.com/SiteQ8/miftah",
+  {"id": "sadu", "en": "Sadu, the CORF working register by the same author", "ar": "سدو، سجل العمل لإطار CORF للمؤلف نفسه", "url": "https://github.com/SiteQ8/Sadu",
+   "use_en": "The verified structure of the three baselines and the Arabic titles and area summaries, reused under the MIT licence.", "use_ar": "منه هيكل المجموعات الثلاث بعد التحقق منه والعناوين العربية وملخصات البنود، برخصة MIT."},
+  {"id": "miftah", "en": "Miftah, the cryptographic inventory and post-quantum readiness tool by the same author", "ar": "مفتاح، أداة جرد التشفير والاستعداد لما بعد الحوسبة الكمية للمؤلف نفسه", "url": "https://github.com/SiteQ8/miftah",
    "use_en": "Produces the CBOM evidence asked for by the cryptographic inventory check.", "use_ar": "تخرج منه وثيقة CBOM التي يطلبها بند جرد التشفير."}
  ],
  "counts_note_en": "The document body holds 199 control areas and 875 controls, while the CBK summary tables state 200 and 876, and the difference is stated here as it is.",
- "counts_note_ar": "في متن الوثيقة 199 مجالا و875 ضابطا، بينما تذكر جداول الملخص لدى البنك 200 و876، وهذا الفرق مذكور هنا كما هو."
+ "counts_note_ar": "في متن الوثيقة 199 بندا و875 ضابطا، بينما تذكر جداول الملخص لدى البنك 200 و876، وهذا الفرق مذكور هنا كما هو."
 }

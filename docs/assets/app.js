@@ -380,7 +380,7 @@
     for (const [id, label, type] of COVER_FIELDS) { const v = A.cover[id] || ''; o.push(`| ${T(label)} | ${(type === 'select' && v ? T(v) : v).replace(/\n/g, ' ')} |`); }
     o.push(`| ${T('cover_flags')} | ${FLAGS.filter((f) => A.flags[f]).map((f) => T('flag_' + f)).join(comma())} |`);
     o.push(`| ${T('profiles_title')} | ${profileNames(A.profiles)} |`);
-    o.push(`| ${T('cover_coverage')} | ${t.pct}% (${t.compliant} / ${t.denom}) |`, '');
+    o.push(`| ${T('cover_coverage')} | ${t.pct}% (${ofText(t.compliant, t.denom)}) |`, '');
     o.push(`## ${T('cover_gates')}`, '');
     const gates = j.gates.filter(gateActive);
     o.push(...(gates.length ? gates.map((g) => `- ${gateRef(g)}: ${ar ? g.ar : g.en}`) : [`- ${T('gates_none')}`]), '');
@@ -427,7 +427,7 @@
         cell('file_name', `${stem()}.json`),
         cell('file_lists', T('list_' + state.list) + comma() + N(jurMeta())),
         cell('file_assessed', assessed + ext ? `${assessed + ext} ${T('of_total')} ${t.counted + e.total}` : T('file_none')),
-        cell('file_profiles', A.profiles.length ? profileNames(A.profiles) : T('base')),
+        cell('file_profiles', A.profiles.length ? profileNames(A.profiles) : T('file_none')),
         cell('file_updated', A.updated ? '\u2068' + A.updated.slice(0, 16).replace('T', ' ') + '\u2069' : T('file_none')),
         cell('cover_coverage', pctText(t.pct))
       )
