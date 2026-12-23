@@ -1,21 +1,14 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="Miyar">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> Miyar | معيار
 
-# Miyar | معيار
+<!-- film -->
+![Ten seconds of Miyar: an invented customer portal gains payments and AI, the questions grow, and the cover page comes out with its coverage and approvals](docs/about/flow-en.gif)
+
+The security questions to put to an application or a vendor before a bank approves it.
+
+**[Open it](https://miyar.3li.info/)** | [How it works](https://miyar.3li.info/about/en/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 Security architecture checklists for one application or one vendor at a time. You go through the controls of the Cyber and Operational Resilience Framework (CORF) of the Central Bank of Kuwait that apply to it, note the evidence for each, and end with a cover page that shows the coverage, the approvals to ask the bank for and a place to sign. It works in Arabic and English, in the browser or on paper.
-
-قوائم تحقق للمعمارية الأمنية، كل قائمة لتطبيق واحد أو مورد واحد، يمر فيها المهندس على ما ينطبق من ضوابط إطار المرونة السيبرانية والتشغيلية لبنك الكويت المركزي، ويسجل دليل كل ضابط، ثم تخرج له صفحة غلاف فيها التغطية والموافقات المطلوبة ومكان للاعتماد.
-
-Open it at **https://miyar.3li.info**
-
-![The cover page in Arabic for a cloud application, with the coverage and the approvals it needs](media/cover-ar.png)
 
 ## Three checklists
 
@@ -74,7 +67,7 @@ npm run preflight  # add --links to visit every external link as well
 
 - Kuwait is the only jurisdiction for now. The others in the menu are there for later and cannot be assessed.
 - The checks are a working aid. The text that counts is the one the Central Bank of Kuwait published, and the number beside each control opens its page there.
-- The body of that document holds 199 areas and 875 controls while its summary tables say 200 and 876. The checklists follow the body.
+- The body of that document holds 199 areas and 875 controls while the figures in its summary tables add up to 200 and 876. The checklists follow the body.
 - The coverage figure is only as good as the evidence behind it. It is not an audit and not an opinion of the regulator.
 
 ## Sources
@@ -82,43 +75,33 @@ npm run preflight  # add --links to visit every external link as well
 The numbers, titles and pages come from the CORF, version 1.0 of 3 December 2025. The structure and the Arabic titles are shared with [Sadu](https://github.com/SiteQ8/Sadu), the register for the whole framework, and [Miftah](https://github.com/SiteQ8/miftah) produces the cryptographic inventory that the first extension check asks for. More in [NOTICE.md](NOTICE.md).
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Miyar is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+The review of one application, from the cover page to the sign-off, is in the chapter on security architecture of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), and eight checks for the move to post quantum cryptography are in a chapter of their own. When a review raises a question the checklists missed, it is added to them and becomes an exercise in the book.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). A review sometimes raises a question the checklists missed. It is added to them, and becomes an example or an exercise in the architecture chapter. It adds:
-
-- The difference between evidence of design and evidence that it works, with room for both beside every control (chapter 5, Principles of Security Engineering and Risk)
-- A full security review of one application, from the cover page to the sign-off (chapter 11, Security Architecture in Practice)
-- What to ask a vendor before the contract, during it and when it ends (chapter 11, Security Architecture in Practice)
-- Eight checks for the move to post quantum cryptography, from the inventory to the signatures that must last for years (chapter 13, Post Quantum Migration)
-
-The [About page](https://miyar.3li.info/about/en/) shows where each of these lands in the book.
+Miyar is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+![عشر ثوان من معيار: بوابة عملاء مختلقة تضاف إليها المدفوعات والذكاء الاصطناعي فتزيد الأسئلة، ثم تخرج صفحة الغلاف وفيها التغطية والموافقات](docs/about/flow.gif)
 
-معيار قوائم تحقق بالعربية والإنجليزية، يقيم بها مهندس المعمارية الأمنية تطبيقا واحدا أو موردا واحدا وفق ضوابط بنك الكويت المركزي، ثم يخرج بصفحة غلاف تعرض على من يعتمدها.
+الأسئلة الأمنية التي تسألها عن أي تطبيق أو مورد قبل أن يعتمده البنك.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+**[افتحها](https://miyar.3li.info/)** | [شرحها](https://miyar.3li.info/about/)
+<!-- /film-ar -->
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-قد تكشف مراجعة تطبيق سؤالا غاب عن القوائم، فيضاف إليها ويصير مثالا أو تمرينا في فصل المعمارية الأمنية.
+تدخل مراجعة تطبيق واحد من صفحة الغلاف إلى الاعتماد في فصل المعمارية الأمنية من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/)، ومعها ثمانية بنود للانتقال إلى التشفير المقاوم للحوسبة الكمية في فصل التشفير، وكل سؤال تكشفه مراجعة ولم يكن في القوائم يزاد عليها ويصير تمرينا في الكتاب.
 
-- الفرق بين دليل التصميم ودليل الفاعلية، ولكل منهما مكانه بجانب كل ضابط (الفصل 3، إدارة المخاطر)
-- أسئلة المورد قبل التعاقد وأثناءه وعند نهايته (الفصل 3، إدارة المخاطر)
-- ثمانية بنود للانتقال إلى التشفير المقاوم للحوسبة الكمية، أولها جرد التشفير القائم وآخرها التوقيعات التي تبقى سنوات (الفصل 5، التشفير)
-- مراجعة أمنية كاملة لتطبيق واحد، من صفحة الغلاف إلى الاعتماد (الفصل 13، المعمارية الأمنية)
-
-في [صفحة عن الأداة](https://miyar.3li.info/about/) موضع كل إضافة من فصول الكتاب.
+معيار من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 

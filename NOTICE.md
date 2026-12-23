@@ -19,4 +19,4 @@ The other frameworks named in `data/jurisdictions.json` belong to the bodies tha
 
 - Readex Pro, SIL Open Font License 1.1. See `docs/fonts/OFL.txt`.
 - The digits and the percent sign of IBM Plex Sans, copyright IBM Corp., SIL Open Font License 1.1. See `docs/fonts/OFL-IBM-Plex-Sans.txt`.
-- Alexandria, on the About page, SIL Open Font License 1.1. See `docs/about/fonts/OFL.txt`.
+- Readex Pro and Spline Sans Mono, on the page that explains the tool, SIL Open Font License 1.1. See `docs/about/fonts/OFL.txt`.
