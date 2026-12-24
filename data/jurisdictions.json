@@ -17,7 +17,7 @@
    "members": [
     {"id": "ae", "en": "United Arab Emirates", "ar": "الإمارات", "frameworks": [
      {"id": "cbuae", "en": "CBUAE cyber and technology risk requirements", "ar": "متطلبات المخاطر السيبرانية والتقنية الصادرة عن مصرف الإمارات العربية المتحدة المركزي", "url": "https://www.centralbank.ae/", "role": "register"},
-     {"id": "uae-iar", "en": "UAE Information Assurance Regulation", "ar": "لائحة ضمان المعلومات في الإمارات", "url": "https://tdra.gov.ae/", "role": "register"},
+     {"id": "uae-iar", "en": "UAE Information Assurance Standard", "ar": "معيار ضمان المعلومات في الإمارات", "url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/cyber-safety-and-digital-security", "role": "register"},
      {"id": "ae-pdpl", "en": "Federal Decree Law No. 45 of 2021 on personal data protection", "ar": "المرسوم بقانون اتحادي رقم 45 لسنة 2021 بشأن حماية البيانات الشخصية", "url": "https://u.ae/", "role": "privacy"}
     ]},
     {"id": "qa", "en": "Qatar", "ar": "قطر", "frameworks": [
