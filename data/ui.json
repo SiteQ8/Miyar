@@ -5,7 +5,7 @@
  },
  "page_desc": {
   "en": "Checklists for an application, a cloud service or a vendor against the controls of the Central Bank of Kuwait, with a cover page that shows the coverage.",
-  "ar": "قوائم تحقق لتطبيق أو خدمة سحابية أو مورد وفق ضوابط بنك الكويت المركزي، وفيها صفحة غلاف تبين التغطية."
+  "ar": "قوائم تحقق لتطبيق أو خدمة سحابية أو مورد وفق ضوابط بنك الكويت المركزي، وفيها صفحة غلاف تبين نسبة الالتزام."
  },
  "lang_switch": {
   "en": "العربية",
@@ -41,7 +41,7 @@
  },
  "jurisdiction": {
   "en": "Jurisdiction",
-  "ar": "النطاق التنظيمي"
+  "ar": "الدولة أو اللائحة"
  },
  "planned": {
   "en": "later",
@@ -70,7 +70,7 @@
  "guide_steps": [
   {
    "en": "Pick the jurisdiction and the type of checklist: an application on your premises, an application in the cloud, or a vendor engagement.",
-   "ar": "اختر النطاق التنظيمي ونوع القائمة، أي تطبيق داخل المنشأة أو تطبيق في السحابة أو تعاقد مع مورد."
+   "ar": "اختر الدولة أو اللائحة ونوع القائمة، أي تطبيق داخل المنشأة أو تطبيق في السحابة أو تعاقد مع مورد."
   },
   {
    "en": "Fill in the cover page: the name, a short business description, the owners, the criticality and the data it handles.",
@@ -86,7 +86,7 @@
   },
   {
    "en": "Read the coverage and the approvals on the cover page, then close the gaps before go-live.",
-   "ar": "اقرأ التغطية والموافقات المطلوبة في صفحة الغلاف، ثم أغلق الفجوات قبل الإطلاق."
+   "ar": "راجع نسبة الالتزام والموافقات المطلوبة في صفحة الغلاف، ثم أغلق الفجوات قبل الإطلاق."
   },
   {
    "en": "Save the assessment as a file to pick it up later, export it for the assessor, or print the cover page.",
@@ -279,7 +279,7 @@
  },
  "cover_coverage": {
   "en": "Coverage",
-  "ar": "التغطية"
+  "ar": "نسبة الالتزام"
  },
  "cover_gates": {
   "en": "Approvals needed",
@@ -535,11 +535,11 @@
  },
  "compliant_line": {
   "en": "{A} of {B} compliant",
-  "ar": "الملتزم {A} من {B}"
+  "ar": "التزمت بـ {A} من {B}"
  },
  "coverage_line": {
   "en": "{A} of {B} applicable controls compliant",
-  "ar": "الملتزم {A} من أصل {B} من الضوابط المنطبقة"
+  "ar": "التزمت بـ {A} من أصل {B} من الضوابط المنطبقة"
  },
  "all": {
   "en": "All",
